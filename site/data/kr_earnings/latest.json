@@ -1,7 +1,7 @@
 {
  "as_of": "2026-11-23",
  "lookback_days": 14,
- "generated_at": "2026-11-23T11:03+09:00",
+ "generated_at": "2026-11-23T15:33+09:00",
  "results": [
   {
    "period": "26년 3Q",
@@ -6876,6 +6876,17 @@
   {
    "date": "2026-11-23",
    "time": "",
+   "name": "코미코",
+   "code": "183300",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123900356"
+  },
+  {
+   "date": "2026-11-23",
+   "time": "",
    "name": "나라스페이스테크놀로지",
    "code": "478340",
    "market": "KOSDAQ",
@@ -7026,6 +7037,17 @@
    "how": "대면 간담회",
    "earnings": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117800145"
+  },
+  {
+   "date": "2026-11-24",
+   "time": "",
+   "name": "네패스",
+   "code": "033640",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123900194"
   },
   {
    "date": "2026-11-24",
@@ -7228,6 +7250,17 @@
   {
    "date": "2026-11-25",
    "time": "",
+   "name": "케이앤에스아이앤씨",
+   "code": "487400",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123900282"
+  },
+  {
+   "date": "2026-11-25",
+   "time": "",
    "name": "에이유브랜즈",
    "code": "481070",
    "market": "KOSDAQ",
@@ -7293,6 +7326,17 @@
   },
   {
    "date": "2026-11-26",
+   "time": "13:00",
+   "name": "LG유플러스",
+   "code": "032640",
+   "market": "KOSPI",
+   "about": "주요 경영현황 설명 및 질의응답",
+   "how": "그룹 미팅",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800371"
+  },
+  {
+   "date": "2026-11-26",
    "time": "14:30",
    "name": "현대제철",
    "code": "004020",
@@ -7312,6 +7356,39 @@
    "how": "애널리스트 간담회",
    "earnings": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119800406"
+  },
+  {
+   "date": "2026-11-26",
+   "time": "16:30",
+   "name": "해성디에스",
+   "code": "195870",
+   "market": "KOSPI",
+   "about": "주요 경영현황 등",
+   "how": "대면 미팅",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800253"
+  },
+  {
+   "date": "2026-11-26",
+   "time": "",
+   "name": "세나테크놀로지",
+   "code": "061090",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123900190"
+  },
+  {
+   "date": "2026-11-26",
+   "time": "",
+   "name": "이엠텍",
+   "code": "091120",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123900171"
   },
   {
    "date": "2026-11-26",
@@ -7393,6 +7470,17 @@
   {
    "date": "2026-11-30",
    "time": "",
+   "name": "기아",
+   "code": "000270",
+   "market": "KOSPI",
+   "about": "2026년 3분기 경영실적 및 주요 경영현황 설명",
+   "how": "One-on-One 및 소규모 그룹 미팅",
+   "earnings": true,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800239"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "",
    "name": "인터로이드",
    "code": "311960",
    "market": "기타",
@@ -7418,6 +7506,6 @@
   "op_up": 3,
   "op_down": 1,
   "turnaround": 1,
-  "ir_upcoming": 54
+  "ir_upcoming": 62
  }
 }
