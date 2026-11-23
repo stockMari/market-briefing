@@ -56,7 +56,7 @@
       "company": "Jacobs Solutions Inc.",
       "date": "2026-11-23",
       "slot": "amc",
-      "mcap_b": 17.8,
+      "mcap_b": 17.6,
       "eps_est": 2.12,
       "eps_act": null,
       "surprise": null,
@@ -481,5 +481,5 @@
   "watchlist": 33,
   "logo_url": "https://financialmodelingprep.com/image-stock/{ticker}.png"
  },
- "generated_at": "2026-11-21T13:03+09:00"
+ "generated_at": "2026-11-23T11:01+09:00"
 }
