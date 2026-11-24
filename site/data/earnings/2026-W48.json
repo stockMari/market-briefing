@@ -2,51 +2,79 @@
  "label": "2026-W48",
  "start": "2026-11-23",
  "end": "2026-11-27",
- "total": 109,
- "headline": "실적 발표 109건 · 화요일 46건으로 최다 · PCE 물가, 한국은행 금통위 기준금리 결정",
+ "total": 110,
+ "headline": "실적 발표 110건 · 화요일 45건으로 최다 · PCE 물가, 한국은행 금통위 기준금리 결정",
  "days": [
   {
    "date": "2026-11-23",
    "dow": "월",
-   "total": 40,
+   "total": 41,
    "bmo": {
-    "total": 10,
+    "total": 0,
     "shown": [],
     "more": [],
-    "small": 10
+    "small": 0
    },
    "amc": {
-    "total": 26,
+    "total": 8,
+    "shown": [],
+    "more": [],
+    "small": 8
+   },
+   "tns": {
+    "total": 33,
     "shown": [
+     {
+      "ticker": "CRWD",
+      "company": "CrowdStrike Holdings, Inc.",
+      "date": "2026-11-23",
+      "slot": "tns",
+      "mcap_b": 214.0,
+      "eps_est": 0.31,
+      "eps_act": 0.34,
+      "surprise": 9.17,
+      "watch": false
+     },
      {
       "ticker": "HPE",
       "company": "Hewlett Packard Enterprise Company",
       "date": "2026-11-23",
-      "slot": "amc",
-      "mcap_b": 54.3,
+      "slot": "tns",
+      "mcap_b": 63.7,
       "eps_est": 1.29,
-      "eps_act": null,
-      "surprise": null,
+      "eps_act": 1.43,
+      "surprise": 11.01,
       "watch": false
      },
      {
       "ticker": "A",
       "company": "Agilent Technologies, Inc.",
       "date": "2026-11-23",
-      "slot": "amc",
-      "mcap_b": 48.0,
+      "slot": "tns",
+      "mcap_b": 49.6,
       "eps_est": 1.73,
-      "eps_act": null,
-      "surprise": null,
+      "eps_act": 1.86,
+      "surprise": 7.71,
+      "watch": false
+     },
+     {
+      "ticker": "ZS",
+      "company": "Zscaler, Inc.",
+      "date": "2026-11-23",
+      "slot": "tns",
+      "mcap_b": 37.4,
+      "eps_est": 1.16,
+      "eps_act": 1.23,
+      "surprise": 5.94,
       "watch": false
      },
      {
       "ticker": "ZM",
       "company": "Zoom Communications, Inc.",
       "date": "2026-11-23",
-      "slot": "amc",
-      "mcap_b": 23.7,
-      "eps_est": 1.5,
+      "slot": "tns",
+      "mcap_b": 25.1,
+      "eps_est": null,
       "eps_act": null,
       "surprise": null,
       "watch": false
@@ -55,33 +83,28 @@
       "ticker": "J",
       "company": "Jacobs Solutions Inc.",
       "date": "2026-11-23",
-      "slot": "amc",
-      "mcap_b": 17.6,
+      "slot": "tns",
+      "mcap_b": 18.4,
       "eps_est": 2.12,
-      "eps_act": null,
-      "surprise": null,
+      "eps_act": 2.2,
+      "surprise": 3.57,
       "watch": false
-     },
+     }
+    ],
+    "more": [
      {
       "ticker": "SMTC",
       "company": "Semtech Corporation",
       "date": "2026-11-23",
-      "slot": "amc",
-      "mcap_b": 8.2,
+      "slot": "tns",
+      "mcap_b": 9.7,
       "eps_est": 1.13,
-      "eps_act": null,
-      "surprise": null,
+      "eps_act": 1.17,
+      "surprise": 3.32,
       "watch": false
      }
     ],
-    "more": [],
-    "small": 21
-   },
-   "tns": {
-    "total": 4,
-    "shown": [],
-    "more": [],
-    "small": 4
+    "small": 26
    },
    "events": [],
    "checks": []
@@ -89,16 +112,16 @@
   {
    "date": "2026-11-24",
    "dow": "화",
-   "total": 46,
+   "total": 45,
    "bmo": {
-    "total": 29,
+    "total": 28,
     "shown": [
      {
       "ticker": "ADI",
       "company": "Analog Devices, Inc.",
       "date": "2026-11-24",
       "slot": "bmo",
-      "mcap_b": 167.6,
+      "mcap_b": 183.5,
       "eps_est": 3.88,
       "eps_act": null,
       "surprise": null,
@@ -109,7 +132,7 @@
       "company": "Medtronic plc",
       "date": "2026-11-24",
       "slot": "bmo",
-      "mcap_b": 127.8,
+      "mcap_b": 128.8,
       "eps_est": 1.33,
       "eps_act": null,
       "surprise": null,
@@ -120,7 +143,7 @@
       "company": "Dollar Tree, Inc.",
       "date": "2026-11-24",
       "slot": "bmo",
-      "mcap_b": 25.9,
+      "mcap_b": 26.1,
       "eps_est": 1.08,
       "eps_act": null,
       "surprise": null,
@@ -131,7 +154,7 @@
       "company": "Best Buy Co., Inc.",
       "date": "2026-11-24",
       "slot": "bmo",
-      "mcap_b": 20.5,
+      "mcap_b": 20.3,
       "eps_est": 1.49,
       "eps_act": null,
       "surprise": null,
@@ -142,7 +165,7 @@
       "company": "Burlington Stores, Inc.",
       "date": "2026-11-24",
       "slot": "bmo",
-      "mcap_b": 15.4,
+      "mcap_b": 14.8,
       "eps_est": 1.64,
       "eps_act": null,
       "surprise": null,
@@ -153,7 +176,7 @@
       "company": "The J. M. Smucker Company",
       "date": "2026-11-24",
       "slot": "bmo",
-      "mcap_b": 14.3,
+      "mcap_b": 14.2,
       "eps_est": 2.56,
       "eps_act": null,
       "surprise": null,
@@ -166,14 +189,14 @@
       "company": "DICK'S Sporting Goods, Inc.",
       "date": "2026-11-24",
       "slot": "bmo",
-      "mcap_b": 11.8,
+      "mcap_b": 11.9,
       "eps_est": 2.71,
       "eps_act": null,
       "surprise": null,
       "watch": false
      }
     ],
-    "small": 22
+    "small": 21
    },
    "amc": {
     "total": 15,
@@ -183,7 +206,7 @@
       "company": "Dell Technologies Inc.",
       "date": "2026-11-24",
       "slot": "amc",
-      "mcap_b": 176.8,
+      "mcap_b": 212.9,
       "eps_est": 6.55,
       "eps_act": null,
       "surprise": null,
@@ -194,7 +217,7 @@
       "company": "Autodesk, Inc.",
       "date": "2026-11-24",
       "slot": "amc",
-      "mcap_b": 51.1,
+      "mcap_b": 53.4,
       "eps_est": 3.07,
       "eps_act": null,
       "surprise": null,
@@ -205,7 +228,7 @@
       "company": "Workday, Inc.",
       "date": "2026-11-24",
       "slot": "amc",
-      "mcap_b": 42.1,
+      "mcap_b": 42.4,
       "eps_est": 2.74,
       "eps_act": null,
       "surprise": null,
@@ -216,7 +239,7 @@
       "company": "HP Inc.",
       "date": "2026-11-24",
       "slot": "amc",
-      "mcap_b": 25.2,
+      "mcap_b": 26.1,
       "eps_est": 0.74,
       "eps_act": null,
       "surprise": null,
@@ -227,7 +250,7 @@
       "company": "Nutanix, Inc.",
       "date": "2026-11-24",
       "slot": "amc",
-      "mcap_b": 14.8,
+      "mcap_b": 15.7,
       "eps_est": 0.61,
       "eps_act": null,
       "surprise": null,
@@ -259,16 +282,16 @@
   {
    "date": "2026-11-25",
    "dow": "수",
-   "total": 18,
+   "total": 19,
    "bmo": {
-    "total": 12,
+    "total": 13,
     "shown": [
      {
       "ticker": "DE",
       "company": "Deere & Company",
       "date": "2026-11-25",
       "slot": "bmo",
-      "mcap_b": 164.3,
+      "mcap_b": 170.7,
       "eps_est": 4.06,
       "eps_act": null,
       "surprise": null,
@@ -279,7 +302,7 @@
       "company": "Li Auto Inc.",
       "date": "2026-11-25",
       "slot": "bmo",
-      "mcap_b": 10.2,
+      "mcap_b": 10.5,
       "eps_est": -0.84,
       "eps_act": null,
       "surprise": null,
@@ -287,7 +310,7 @@
      }
     ],
     "more": [],
-    "small": 10
+    "small": 11
    },
    "amc": {
     "total": 6,
@@ -417,7 +440,6 @@
      "10:00 ISM 제조업 (Nov)"
     ],
     "earnings": [
-     "CRWD(장후)",
      "MRVL(장후)"
     ]
    },
@@ -481,5 +503,5 @@
   "watchlist": 33,
   "logo_url": "https://financialmodelingprep.com/image-stock/{ticker}.png"
  },
- "generated_at": "2026-11-23T15:44+09:00"
+ "generated_at": "2026-11-24T14:38+09:00"
 }
