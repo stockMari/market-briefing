@@ -2,13 +2,13 @@
  "label": "2026-W48",
  "start": "2026-11-23",
  "end": "2026-11-27",
- "total": 91,
- "headline": "실적 발표 91건 · 화요일 33건으로 최다 · PCE 물가, 한국은행 금통위 기준금리 결정",
+ "total": 80,
+ "headline": "실적 발표 80건 · 화요일 33건으로 최다 · PCE 물가, 한국은행 금통위 기준금리 결정",
  "days": [
   {
    "date": "2026-11-23",
    "dow": "월",
-   "total": 31,
+   "total": 32,
    "bmo": {
     "total": 0,
     "shown": [],
@@ -22,7 +22,7 @@
     "small": 0
    },
    "tns": {
-    "total": 31,
+    "total": 32,
     "shown": [
      {
       "ticker": "CRWD",
@@ -73,7 +73,7 @@
       "company": "Zoom Communications, Inc.",
       "date": "2026-11-23",
       "slot": "tns",
-      "mcap_b": 25.8,
+      "mcap_b": 25.6,
       "eps_est": null,
       "eps_act": null,
       "surprise": null,
@@ -104,7 +104,7 @@
       "watch": false
      }
     ],
-    "small": 24
+    "small": 25
    },
    "events": [],
    "checks": []
@@ -177,7 +177,7 @@
       "company": "Workday, Inc.",
       "date": "2026-11-24",
       "slot": "tns",
-      "mcap_b": 43.5,
+      "mcap_b": 42.9,
       "eps_est": 2.74,
       "eps_act": 2.82,
       "surprise": 2.76,
@@ -223,7 +223,7 @@
       "company": "Burlington Stores, Inc.",
       "date": "2026-11-24",
       "slot": "tns",
-      "mcap_b": 15.7,
+      "mcap_b": 15.6,
       "eps_est": 1.72,
       "eps_act": 1.7,
       "surprise": -1.12,
@@ -281,7 +281,7 @@
   {
    "date": "2026-11-25",
    "dow": "수",
-   "total": 20,
+   "total": 7,
    "bmo": {
     "total": 0,
     "shown": [],
@@ -289,13 +289,13 @@
     "small": 0
    },
    "amc": {
-    "total": 11,
+    "total": 0,
     "shown": [],
     "more": [],
-    "small": 11
+    "small": 0
    },
    "tns": {
-    "total": 9,
+    "total": 7,
     "shown": [
      {
       "ticker": "DE",
@@ -321,7 +321,7 @@
      }
     ],
     "more": [],
-    "small": 7
+    "small": 5
    },
    "events": [
     {
@@ -348,7 +348,7 @@
   {
    "date": "2026-11-26",
    "dow": "목",
-   "total": 0,
+   "total": 1,
    "bmo": {
     "total": 0,
     "shown": [],
@@ -362,10 +362,10 @@
     "small": 0
    },
    "tns": {
-    "total": 0,
+    "total": 1,
     "shown": [],
     "more": [],
-    "small": 0
+    "small": 1
    },
    "events": [
     {
@@ -502,5 +502,5 @@
   "watchlist": 33,
   "logo_url": "https://financialmodelingprep.com/image-stock/{ticker}.png"
  },
- "generated_at": "2026-11-26T12:50+09:00"
+ "generated_at": "2026-11-27T12:50+09:00"
 }
