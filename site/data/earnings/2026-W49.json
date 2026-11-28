@@ -1,0 +1,612 @@
+{
+ "label": "2026-W49",
+ "start": "2026-11-30",
+ "end": "2026-12-04",
+ "total": 121,
+ "headline": "실적 발표 121건 · 목요일 42건으로 최다 · 미국 11월 고용보고서",
+ "days": [
+  {
+   "date": "2026-11-30",
+   "dow": "월",
+   "total": 27,
+   "bmo": {
+    "total": 8,
+    "shown": [],
+    "more": [],
+    "small": 8
+   },
+   "amc": {
+    "total": 16,
+    "shown": [
+     {
+      "ticker": "RBRK",
+      "company": "Rubrik, Inc.",
+      "date": "2026-11-30",
+      "slot": "amc",
+      "mcap_b": 23.2,
+      "eps_est": 0.08,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [],
+    "small": 15
+   },
+   "tns": {
+    "total": 3,
+    "shown": [],
+    "more": [],
+    "small": 3
+   },
+   "events": [],
+   "checks": []
+  },
+  {
+   "date": "2026-12-01",
+   "dow": "화",
+   "total": 21,
+   "bmo": {
+    "total": 5,
+    "shown": [
+     {
+      "ticker": "CPRT",
+      "company": "Copart, Inc.",
+      "date": "2026-12-01",
+      "slot": "bmo",
+      "mcap_b": 30.8,
+      "eps_est": 0.39,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [],
+    "small": 4
+   },
+   "amc": {
+    "total": 16,
+    "shown": [
+     {
+      "ticker": "MRVL",
+      "company": "Marvell Technology, Inc.",
+      "date": "2026-12-01",
+      "slot": "amc",
+      "mcap_b": 126.5,
+      "eps_est": 1.1,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "OKTA",
+      "company": "Okta, Inc.",
+      "date": "2026-12-01",
+      "slot": "amc",
+      "mcap_b": 36.3,
+      "eps_est": 0.93,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "NTAP",
+      "company": "NetApp, Inc.",
+      "date": "2026-12-01",
+      "slot": "amc",
+      "mcap_b": 33.9,
+      "eps_est": 2.61,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "MDB",
+      "company": "MongoDB, Inc.",
+      "date": "2026-12-01",
+      "slot": "amc",
+      "mcap_b": 25.7,
+      "eps_est": 1.61,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "TCOM",
+      "company": "Trip.com Group Limited",
+      "date": "2026-12-01",
+      "slot": "amc",
+      "mcap_b": 25.6,
+      "eps_est": 8.22,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "CRDO",
+      "company": "Credo Technology Group Holding Ltd",
+      "date": "2026-12-01",
+      "slot": "amc",
+      "mcap_b": 21.7,
+      "eps_est": 1.28,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [
+     {
+      "ticker": "HQY",
+      "company": "HealthEquity, Inc.",
+      "date": "2026-12-01",
+      "slot": "amc",
+      "mcap_b": 8.0,
+      "eps_est": 1.15,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "small": 9
+   },
+   "tns": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "events": [
+    {
+     "date": "2026-12-01",
+     "time": "10:00",
+     "title": "ISM 제조업 (Nov)",
+     "importance": 2,
+     "key": "ISM 제조업",
+     "country": "US",
+     "tz": "ET"
+    }
+   ],
+   "checks": []
+  },
+  {
+   "date": "2026-12-02",
+   "dow": "수",
+   "total": 24,
+   "bmo": {
+    "total": 12,
+    "shown": [
+     {
+      "ticker": "BMO",
+      "company": "Bank of Montreal",
+      "date": "2026-12-02",
+      "slot": "bmo",
+      "mcap_b": 110.6,
+      "eps_est": 3.71,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "BNS",
+      "company": "The Bank of Nova Scotia",
+      "date": "2026-12-02",
+      "slot": "bmo",
+      "mcap_b": 103.5,
+      "eps_est": 2.16,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "DCI",
+      "company": "Donaldson Company, Inc.",
+      "date": "2026-12-02",
+      "slot": "bmo",
+      "mcap_b": 9.8,
+      "eps_est": 0.97,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [],
+    "small": 9
+   },
+   "amc": {
+    "total": 12,
+    "shown": [
+     {
+      "ticker": "CRM",
+      "company": "Salesforce, Inc.",
+      "date": "2026-12-02",
+      "slot": "amc",
+      "mcap_b": 163.1,
+      "eps_est": 3.45,
+      "eps_act": null,
+      "surprise": null,
+      "watch": true
+     },
+     {
+      "ticker": "SNOW",
+      "company": "Snowflake Inc.",
+      "date": "2026-12-02",
+      "slot": "amc",
+      "mcap_b": 97.5,
+      "eps_est": 0.6,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "FIVE",
+      "company": "Five Below, Inc.",
+      "date": "2026-12-02",
+      "slot": "amc",
+      "mcap_b": 11.8,
+      "eps_est": 0.26,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "NTSK",
+      "company": "Netskope, Inc.",
+      "date": "2026-12-02",
+      "slot": "amc",
+      "mcap_b": 11.6,
+      "eps_est": -0.03,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [],
+    "small": 8
+   },
+   "tns": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "events": [
+    {
+     "date": "2026-12-02",
+     "time": "08:15",
+     "title": "ADP 민간고용 (Nov)",
+     "importance": 2,
+     "key": "ADP",
+     "country": "US",
+     "tz": "ET"
+    }
+   ],
+   "checks": [
+    "CRM AI 에이전트 매출"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "dow": "목",
+   "total": 42,
+   "bmo": {
+    "total": 22,
+    "shown": [
+     {
+      "ticker": "RY",
+      "company": "Royal Bank of Canada",
+      "date": "2026-12-03",
+      "slot": "bmo",
+      "mcap_b": 262.1,
+      "eps_est": 4.15,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "TD",
+      "company": "The Toronto-Dominion Bank",
+      "date": "2026-12-03",
+      "slot": "bmo",
+      "mcap_b": 190.9,
+      "eps_est": 2.49,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "CM",
+      "company": "Canadian Imperial Bank of Commerce",
+      "date": "2026-12-03",
+      "slot": "bmo",
+      "mcap_b": 94.5,
+      "eps_est": 2.52,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "KR",
+      "company": "The Kroger Co.",
+      "date": "2026-12-03",
+      "slot": "bmo",
+      "mcap_b": 41.0,
+      "eps_est": 1.03,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "DG",
+      "company": "Dollar General Corporation",
+      "date": "2026-12-03",
+      "slot": "bmo",
+      "mcap_b": 30.6,
+      "eps_est": 0.93,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "BF-A",
+      "company": "Brown-Forman Corporation",
+      "date": "2026-12-03",
+      "slot": "bmo",
+      "mcap_b": 13.8,
+      "eps_est": null,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [
+     {
+      "ticker": "HRL",
+      "company": "Hormel Foods Corporation",
+      "date": "2026-12-03",
+      "slot": "bmo",
+      "mcap_b": 12.5,
+      "eps_est": 0.37,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "small": 15
+   },
+   "amc": {
+    "total": 20,
+    "shown": [
+     {
+      "ticker": "VEEV",
+      "company": "Veeva Systems Inc.",
+      "date": "2026-12-03",
+      "slot": "amc",
+      "mcap_b": 44.0,
+      "eps_est": 2.34,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "ULTA",
+      "company": "Ulta Beauty, Inc.",
+      "date": "2026-12-03",
+      "slot": "amc",
+      "mcap_b": 27.5,
+      "eps_est": 4.6,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "IOT",
+      "company": "Samsara Inc.",
+      "date": "2026-12-03",
+      "slot": "amc",
+      "mcap_b": 23.5,
+      "eps_est": 0.19,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "DOCU",
+      "company": "DocuSign, Inc.",
+      "date": "2026-12-03",
+      "slot": "amc",
+      "mcap_b": 15.1,
+      "eps_est": 1.18,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "GWRE",
+      "company": "Guidewire Software, Inc.",
+      "date": "2026-12-03",
+      "slot": "amc",
+      "mcap_b": 12.5,
+      "eps_est": 0.72,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "COO",
+      "company": "The Cooper Companies, Inc.",
+      "date": "2026-12-03",
+      "slot": "amc",
+      "mcap_b": 11.8,
+      "eps_est": 1.07,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [
+     {
+      "ticker": "S",
+      "company": "SentinelOne, Inc.",
+      "date": "2026-12-03",
+      "slot": "amc",
+      "mcap_b": 8.8,
+      "eps_est": 0.09,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "small": 13
+   },
+   "tns": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "events": [
+    {
+     "date": "2026-12-03",
+     "time": "10:00",
+     "title": "ISM 서비스업 (Nov)",
+     "importance": 2,
+     "key": "ISM 서비스업",
+     "country": "US",
+     "tz": "ET"
+    },
+    {
+     "date": "2026-12-03",
+     "time": "10:00",
+     "title": "내구재 주문 (Oct)",
+     "importance": 1,
+     "key": "내구재",
+     "country": "US",
+     "tz": "ET"
+    }
+   ],
+   "checks": []
+  },
+  {
+   "date": "2026-12-04",
+   "dow": "금",
+   "total": 7,
+   "bmo": {
+    "total": 5,
+    "shown": [],
+    "more": [],
+    "small": 5
+   },
+   "amc": {
+    "total": 1,
+    "shown": [],
+    "more": [],
+    "small": 1
+   },
+   "tns": {
+    "total": 1,
+    "shown": [],
+    "more": [],
+    "small": 1
+   },
+   "events": [
+    {
+     "date": "2026-12-04",
+     "time": "08:30",
+     "title": "미국 11월 고용보고서 (비농업 고용·실업률)",
+     "importance": 3,
+     "country": "US",
+     "tz": "ET",
+     "category": "경제지표",
+     "key": ""
+    },
+    {
+     "date": "2026-12-04",
+     "time": "10:00",
+     "title": "미시간대 소비심리 (Dec)",
+     "importance": 1,
+     "key": "소비심리",
+     "country": "US",
+     "tz": "ET"
+    }
+   ],
+   "checks": []
+  }
+ ],
+ "later": {
+  "start": "2026-12-07",
+  "end": "2026-12-18",
+  "days": [
+   {
+    "date": "2026-12-09",
+    "dow": "수",
+    "events": [
+     "14:00 FOMC 금리 결정 · 경제전망(점도표) · 기자회견"
+    ],
+    "earnings": [
+     "AVGO(장후)"
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "dow": "목",
+    "events": [
+     "08:30 미국 11월 소비자물가(CPI)"
+    ],
+    "earnings": [
+     "COST(장후)"
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "dow": "월",
+    "events": [],
+    "earnings": [
+     "ORCL(장후)"
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "dow": "화",
+    "events": [
+     "08:30 생산자물가(PPI) (Nov)"
+    ],
+    "earnings": []
+   },
+   {
+    "date": "2026-12-16",
+    "dow": "수",
+    "events": [
+     "08:30 소매판매 (Nov)"
+    ],
+    "earnings": []
+   },
+   {
+    "date": "2026-12-17",
+    "dow": "목",
+    "events": [
+     "22:15 ECB 통화정책회의 금리 결정 (한국시간)"
+    ],
+    "earnings": [
+     "MU(장후)",
+     "ACN(장전)"
+    ]
+   },
+   {
+    "date": "2026-12-18",
+    "dow": "금",
+    "events": [
+     "일본은행 금리 결정 (한국시간)"
+    ],
+    "earnings": []
+   }
+  ],
+  "min_mcap_b": 100
+ },
+ "filters": {
+  "min_mcap_b": 8,
+  "per_slot": 6,
+  "watchlist": 33,
+  "logo_url": "https://financialmodelingprep.com/image-stock/{ticker}.png"
+ },
+ "generated_at": "2026-11-28T13:48+09:00"
+}
