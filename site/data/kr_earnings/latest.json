@@ -1,7 +1,7 @@
 {
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "lookback_days": 14,
- "generated_at": "2026-11-27T12:51+09:00",
+ "generated_at": "2026-11-30T12:05+09:00",
  "results": [
   {
    "period": "26년 3Q",
@@ -48,7 +48,7 @@
    "date": "2026-11-16",
    "consolidated": true,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116801515",
-   "mcap_eok": 336848,
+   "mcap_eok": 364650,
    "op_margin": 8.7
   },
   {
@@ -87,7 +87,7 @@
    "date": "2026-11-24",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124800659",
-   "mcap_eok": 250333,
+   "mcap_eok": 262928,
    "op_margin": null
   },
   {
@@ -126,173 +126,8 @@
    "date": "2026-11-24",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124800670",
-   "mcap_eok": 157824,
+   "mcap_eok": 163132,
    "op_margin": null
-  },
-  {
-   "period": "26년 3Q",
-   "unit_src": "백만원",
-   "sales": {
-    "cur": 43973.6,
-    "prev_q": 45812.7,
-    "qoq": -4.0,
-    "yago": 42794.8,
-    "yoy": 2.8,
-    "yflag": "",
-    "qflag": ""
-   },
-   "op": {
-    "cur": 2372.0,
-    "prev_q": 5049.8,
-    "qoq": -53.0,
-    "yago": 2454.5,
-    "yoy": -3.4,
-    "yflag": "",
-    "qflag": ""
-   },
-   "net": {
-    "cur": 1656.9,
-    "prev_q": 3918.5,
-    "qoq": -57.7,
-    "yago": 1831.8,
-    "yoy": -9.6,
-    "yflag": "",
-    "qflag": ""
-   },
-   "name": "현대해상",
-   "code": "001450",
-   "market": "KOSPI",
-   "date": "2026-11-13",
-   "consolidated": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113800595",
-   "mcap_eok": 28857,
-   "op_margin": 5.4
-  },
-  {
-   "period": "26년 3Q",
-   "unit_src": "백만원",
-   "sales": {
-    "cur": 6819.3,
-    "prev_q": 6822.1,
-    "qoq": 0.0,
-    "yago": 6496.2,
-    "yoy": 5.0,
-    "yflag": "",
-    "qflag": ""
-   },
-   "op": {
-    "cur": 385.1,
-    "prev_q": 867.5,
-    "qoq": -55.6,
-    "yago": 800.6,
-    "yoy": -51.9,
-    "yflag": "",
-    "qflag": ""
-   },
-   "net": {
-    "cur": 383.5,
-    "prev_q": 654.8,
-    "qoq": -41.4,
-    "yago": 612.9,
-    "yoy": -37.4,
-    "yflag": "",
-    "qflag": ""
-   },
-   "name": "서울보증보험",
-   "code": "031210",
-   "market": "KOSPI",
-   "date": "2026-11-13",
-   "consolidated": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113800315",
-   "mcap_eok": 25275,
-   "op_margin": 5.6
-  },
-  {
-   "period": "26년 3Q",
-   "unit_src": "백만원",
-   "sales": {
-    "cur": 15132.2,
-    "prev_q": 37792.6,
-    "qoq": -59.96,
-    "yago": 12549.0,
-    "yoy": 20.58,
-    "yflag": "",
-    "qflag": ""
-   },
-   "op": {
-    "cur": -430.8,
-    "prev_q": 236.5,
-    "qoq": null,
-    "yago": 617.7,
-    "yoy": null,
-    "yflag": "적자전환",
-    "qflag": "적자전환"
-   },
-   "net": {
-    "cur": -338.7,
-    "prev_q": 179.7,
-    "qoq": null,
-    "yago": 497.6,
-    "yoy": null,
-    "yflag": "적자전환",
-    "qflag": "적자전환"
-   },
-   "ctrl": {
-    "cur": -338.7,
-    "prev_q": 179.7,
-    "qoq": null,
-    "yago": 497.6,
-    "yoy": null,
-    "yflag": "적자전환",
-    "qflag": "적자전환"
-   },
-   "name": "미래에셋생명",
-   "code": "085620",
-   "market": "KOSPI",
-   "date": "2026-11-13",
-   "consolidated": true,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113800328",
-   "mcap_eok": 21669,
-   "op_margin": -2.8
-  },
-  {
-   "period": "26년 3Q",
-   "unit_src": "백만원",
-   "sales": {
-    "cur": 14498.8,
-    "prev_q": 19539.9,
-    "qoq": -25.8,
-    "yago": 14360.7,
-    "yoy": 1.0,
-    "yflag": "",
-    "qflag": ""
-   },
-   "op": {
-    "cur": 719.9,
-    "prev_q": 1814.8,
-    "qoq": -60.3,
-    "yago": 1447.7,
-    "yoy": -50.3,
-    "yflag": "",
-    "qflag": ""
-   },
-   "net": {
-    "cur": 543.2,
-    "prev_q": 1377.8,
-    "qoq": -60.6,
-    "yago": 741.7,
-    "yoy": -26.8,
-    "yflag": "",
-    "qflag": ""
-   },
-   "name": "코리안리",
-   "code": "003690",
-   "market": "KOSPI",
-   "date": "2026-11-13",
-   "consolidated": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113800181",
-   "mcap_eok": 20535,
-   "op_margin": 5.0
   },
   {
    "period": "26년 4Q",
@@ -330,104 +165,8 @@
    "date": "2026-11-25",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800333",
-   "mcap_eok": 7376,
+   "mcap_eok": 7422,
    "op_margin": null
-  },
-  {
-   "period": "26년 3Q",
-   "unit_src": "백만원",
-   "sales": {
-    "cur": 2836.9,
-    "prev_q": 2718.6,
-    "qoq": 4.4,
-    "yago": 2302.7,
-    "yoy": 23.2,
-    "yflag": "",
-    "qflag": ""
-   },
-   "op": {
-    "cur": 444.3,
-    "prev_q": 308.7,
-    "qoq": 43.9,
-    "yago": 80.0,
-    "yoy": 455.3,
-    "yflag": "",
-    "qflag": ""
-   },
-   "net": {
-    "cur": 152.3,
-    "prev_q": 267.3,
-    "qoq": -43.0,
-    "yago": 25.9,
-    "yoy": 489.3,
-    "yflag": "",
-    "qflag": ""
-   },
-   "ctrl": {
-    "cur": 160.9,
-    "prev_q": 227.0,
-    "qoq": -29.1,
-    "yago": 65.0,
-    "yoy": 147.3,
-    "yflag": "",
-    "qflag": ""
-   },
-   "name": "원익QnC",
-   "code": "074600",
-   "market": "KOSDAQ",
-   "date": "2026-11-13",
-   "consolidated": true,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113900562",
-   "mcap_eok": 6138,
-   "op_margin": 15.7
-  },
-  {
-   "period": "26년 3Q",
-   "unit_src": "백만원",
-   "sales": {
-    "cur": 4112.0,
-    "prev_q": 3972.0,
-    "qoq": 3.5,
-    "yago": 2917.4,
-    "yoy": 40.9,
-    "yflag": "",
-    "qflag": ""
-   },
-   "op": {
-    "cur": 211.3,
-    "prev_q": 328.2,
-    "qoq": -35.6,
-    "yago": 264.0,
-    "yoy": -20.0,
-    "yflag": "",
-    "qflag": ""
-   },
-   "net": {
-    "cur": -1338.5,
-    "prev_q": 222.9,
-    "qoq": null,
-    "yago": 283.0,
-    "yoy": null,
-    "yflag": "적자전환",
-    "qflag": "적자전환"
-   },
-   "ctrl": {
-    "cur": -1331.3,
-    "prev_q": 234.3,
-    "qoq": null,
-    "yago": 284.8,
-    "yoy": null,
-    "yflag": "적자전환",
-    "qflag": "적자전환"
-   },
-   "name": "티케이지휴켐스",
-   "code": "069260",
-   "market": "KOSPI",
-   "date": "2026-11-13",
-   "consolidated": true,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113801408",
-   "mcap_eok": 4476,
-   "op_margin": 5.1
   },
   {
    "period": "26년 3Q",
@@ -474,104 +213,8 @@
    "date": "2026-11-16",
    "consolidated": true,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116801001",
-   "mcap_eok": 3495,
+   "mcap_eok": 3521,
    "op_margin": 0.2
-  },
-  {
-   "period": "26년 3Q",
-   "unit_src": "백만원",
-   "sales": {
-    "cur": 1345.3,
-    "prev_q": 1423.5,
-    "qoq": -5.5,
-    "yago": 1655.2,
-    "yoy": -18.7,
-    "yflag": "",
-    "qflag": ""
-   },
-   "op": {
-    "cur": 195.2,
-    "prev_q": 253.4,
-    "qoq": -23.0,
-    "yago": 163.3,
-    "yoy": 19.5,
-    "yflag": "",
-    "qflag": ""
-   },
-   "net": {
-    "cur": 89.8,
-    "prev_q": 353.2,
-    "qoq": -74.6,
-    "yago": 53.2,
-    "yoy": 68.8,
-    "yflag": "",
-    "qflag": ""
-   },
-   "ctrl": {
-    "cur": 55.5,
-    "prev_q": 316.2,
-    "qoq": -82.4,
-    "yago": 20.2,
-    "yoy": 175.4,
-    "yflag": "",
-    "qflag": ""
-   },
-   "name": "콜마홀딩스",
-   "code": "024720",
-   "market": "KOSPI",
-   "date": "2026-11-13",
-   "consolidated": true,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113801469",
-   "mcap_eok": 3172,
-   "op_margin": 14.5
-  },
-  {
-   "period": "26년 3Q",
-   "unit_src": "백만원",
-   "sales": {
-    "cur": 243.9,
-    "prev_q": 302.7,
-    "qoq": -19.43,
-    "yago": 119.2,
-    "yoy": 104.68,
-    "yflag": "",
-    "qflag": ""
-   },
-   "op": {
-    "cur": 50.8,
-    "prev_q": 62.7,
-    "qoq": -19.09,
-    "yago": 8.1,
-    "yoy": 524.35,
-    "yflag": "",
-    "qflag": ""
-   },
-   "net": {
-    "cur": 40.2,
-    "prev_q": 47.3,
-    "qoq": -15.09,
-    "yago": 7.9,
-    "yoy": 410.03,
-    "yflag": "",
-    "qflag": ""
-   },
-   "ctrl": {
-    "cur": 32.8,
-    "prev_q": 35.8,
-    "qoq": -8.31,
-    "yago": 7.3,
-    "yoy": 347.95,
-    "yflag": "",
-    "qflag": ""
-   },
-   "name": "에이유브랜즈",
-   "code": "481070",
-   "market": "KOSDAQ",
-   "date": "2026-11-13",
-   "consolidated": true,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113900296",
-   "mcap_eok": 1573,
-   "op_margin": 20.8
   },
   {
    "period": "26년 3Q",
@@ -618,221 +261,8 @@
    "date": "2026-11-16",
    "consolidated": true,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800465",
-   "mcap_eok": 1379,
+   "mcap_eok": 1423,
    "op_margin": 10.4
-  },
-  {
-   "period": "26년 3Q",
-   "unit_src": "백만원",
-   "sales": {
-    "cur": 1901.6,
-    "prev_q": 1936.7,
-    "qoq": -1.8,
-    "yago": 1556.1,
-    "yoy": 22.2,
-    "yflag": "",
-    "qflag": ""
-   },
-   "op": {
-    "cur": 352.0,
-    "prev_q": 144.2,
-    "qoq": 144.2,
-    "yago": 84.5,
-    "yoy": 316.5,
-    "yflag": "",
-    "qflag": ""
-   },
-   "net": {
-    "cur": 57.8,
-    "prev_q": 139.2,
-    "qoq": -58.5,
-    "yago": 98.5,
-    "yoy": -41.3,
-    "yflag": "",
-    "qflag": ""
-   },
-   "ctrl": {
-    "cur": 57.8,
-    "prev_q": 139.2,
-    "qoq": -58.5,
-    "yago": 98.5,
-    "yoy": -41.3,
-    "yflag": "",
-    "qflag": ""
-   },
-   "name": "동원모빌리티",
-   "code": "018500",
-   "market": "KOSPI",
-   "date": "2026-11-13",
-   "consolidated": true,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113800651",
-   "mcap_eok": 604,
-   "op_margin": 18.5
-  },
-  {
-   "period": "26년 3Q",
-   "unit_src": "백만원",
-   "sales": {
-    "cur": 55.6,
-    "prev_q": 65.8,
-    "qoq": -15.5,
-    "yago": 51.3,
-    "yoy": 8.3,
-    "yflag": "",
-    "qflag": ""
-   },
-   "op": {
-    "cur": 11.9,
-    "prev_q": 12.6,
-    "qoq": -5.7,
-    "yago": 7.5,
-    "yoy": 59.3,
-    "yflag": "",
-    "qflag": ""
-   },
-   "net": {
-    "cur": -13.0,
-    "prev_q": 18.8,
-    "qoq": null,
-    "yago": 12.7,
-    "yoy": null,
-    "yflag": "적자전환",
-    "qflag": "적자전환"
-   },
-   "name": "옵티시스",
-   "code": "109080",
-   "market": "KOSDAQ",
-   "date": "2026-11-13",
-   "consolidated": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113900971",
-   "mcap_eok": 396,
-   "op_margin": 21.4
-  },
-  {
-   "period": "26년 3Q",
-   "unit_src": "백만원",
-   "sales": {
-    "cur": 127.2,
-    "prev_q": 107.2,
-    "qoq": 18.6,
-    "yago": 36.3,
-    "yoy": 250.6,
-    "yflag": "",
-    "qflag": ""
-   },
-   "op": {
-    "cur": -13.9,
-    "prev_q": -10.4,
-    "qoq": -33.7,
-    "yago": -10.1,
-    "yoy": -37.4,
-    "yflag": "",
-    "qflag": ""
-   },
-   "net": {
-    "cur": -16.9,
-    "prev_q": -17.2,
-    "qoq": 1.7,
-    "yago": -11.1,
-    "yoy": -52.3,
-    "yflag": "",
-    "qflag": ""
-   },
-   "name": "키이스트",
-   "code": "054780",
-   "market": "KOSDAQ",
-   "date": "2026-11-13",
-   "consolidated": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113901139",
-   "mcap_eok": 313,
-   "op_margin": -10.9
-  },
-  {
-   "period": "26년 3Q",
-   "unit_src": "백만원",
-   "sales": {
-    "cur": 51.1,
-    "prev_q": 47.6,
-    "qoq": 7.4,
-    "yago": 46.2,
-    "yoy": 10.6,
-    "yflag": "",
-    "qflag": ""
-   },
-   "op": {
-    "cur": 12.0,
-    "prev_q": 10.5,
-    "qoq": 14.4,
-    "yago": -2.4,
-    "yoy": null,
-    "yflag": "흑자전환",
-    "qflag": ""
-   },
-   "net": {
-    "cur": -12.3,
-    "prev_q": 38.8,
-    "qoq": null,
-    "yago": 12.7,
-    "yoy": null,
-    "yflag": "적자전환",
-    "qflag": "적자전환"
-   },
-   "name": "인스피언",
-   "code": "465480",
-   "market": "KOSDAQ",
-   "date": "2026-11-13",
-   "consolidated": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113900629",
-   "mcap_eok": 308,
-   "op_margin": 23.5
-  },
-  {
-   "period": "26년 3Q",
-   "unit_src": "백만원",
-   "sales": {
-    "cur": 293.6,
-    "prev_q": 640.8,
-    "qoq": -54.2,
-    "yago": 198.9,
-    "yoy": 47.6,
-    "yflag": "",
-    "qflag": ""
-   },
-   "op": {
-    "cur": -1.7,
-    "prev_q": -5.0,
-    "qoq": 65.5,
-    "yago": -62.2,
-    "yoy": 97.3,
-    "yflag": "",
-    "qflag": ""
-   },
-   "net": {
-    "cur": -9.6,
-    "prev_q": 1.4,
-    "qoq": null,
-    "yago": -72.3,
-    "yoy": 86.7,
-    "yflag": "",
-    "qflag": "적자전환"
-   },
-   "ctrl": {
-    "cur": -3.1,
-    "prev_q": 5.2,
-    "qoq": null,
-    "yago": -54.6,
-    "yoy": 94.2,
-    "yflag": "",
-    "qflag": "적자전환"
-   },
-   "name": "라온피플",
-   "code": "300120",
-   "market": "KOSDAQ",
-   "date": "2026-11-13",
-   "consolidated": true,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113901235",
-   "mcap_eok": 236,
-   "op_margin": -0.6
   },
   {
    "period": "26년 3Q",
@@ -879,473 +309,11 @@
    "date": "2026-11-16",
    "consolidated": true,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116801028",
-   "mcap_eok": 161,
+   "mcap_eok": 167,
    "op_margin": 5.9
   }
  ],
  "events": [
-  {
-   "date": "2026-11-26",
-   "time": "09:00",
-   "name": "LG",
-   "code": "003550",
-   "market": "KOSPI",
-   "about": "3분기 실적 및 주요 경영현황 관련 질의응답",
-   "how": "주주/투자자 대면 미팅",
-   "earnings": true,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119800490"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "09:10",
-   "name": "현대그린푸드",
-   "code": "453340",
-   "market": "KOSPI",
-   "about": "주요 경영현황 설명 및 Q&A 진행",
-   "how": "국내 NDR (대면 미팅)",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800482"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "09:30",
-   "name": "LF",
-   "code": "093050",
-   "market": "KOSPI",
-   "about": "경영실적 설명 및 Q&A 진행",
-   "how": "기관투자자 NDR미팅(대면)",
-   "earnings": true,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800573"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "13:00",
-   "name": "LG유플러스",
-   "code": "032640",
-   "market": "KOSPI",
-   "about": "주요 경영현황 설명 및 질의응답",
-   "how": "그룹 미팅",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800371"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "13:10",
-   "name": "코스맥스",
-   "code": "192820",
-   "market": "KOSPI",
-   "about": "2026년 3분기 실적 및 주요 사업 현황 설명",
-   "how": "대면미팅",
-   "earnings": true,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800562"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "13:30",
-   "name": "한국콜마",
-   "code": "161890",
-   "market": "KOSPI",
-   "about": "주요 사업 현황 설명, Q&A",
-   "how": "대면미팅",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800103"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "14:10",
-   "name": "NH투자증권",
-   "code": "005940",
-   "market": "KOSPI",
-   "about": "2026년 3분기 경영실적 및 주요 관심사항",
-   "how": "그룹 미팅",
-   "earnings": true,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800415"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "14:30",
-   "name": "현대제철",
-   "code": "004020",
-   "market": "KOSPI",
-   "about": "2026년 3분기 실적 및 주요경영현황 질의응답 진행",
-   "how": "소규모 그룹 미팅",
-   "earnings": true,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112800718"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "15:00",
-   "name": "디앤디플랫폼리츠",
-   "code": "377190",
-   "market": "KOSPI",
-   "about": "당사 주요 영업현황 설명",
-   "how": "투자간담회 브리핑",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800509"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "15:00",
-   "name": "씨에스윈드",
-   "code": "112610",
-   "market": "KOSPI",
-   "about": "경영실적 및 산업전망",
-   "how": "그룹 컨퍼런스 콜",
-   "earnings": true,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800441"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "15:00",
-   "name": "한화리츠",
-   "code": "451800",
-   "market": "KOSPI",
-   "about": "당사 주요 영업 현황 및 투자운용 전략",
-   "how": "투자간담회 브리핑",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800338"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "15:00",
-   "name": "대신밸류리츠",
-   "code": "0030R0",
-   "market": "KOSPI",
-   "about": "당사 주요 경영현황 및 사업전략",
-   "how": "투자간담회 브리핑",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800291"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "15:00",
-   "name": "미래에셋맵스리츠",
-   "code": "357250",
-   "market": "KOSPI",
-   "about": "당사 주요 경영상황 설명 및 투자자의 당사 이해도 제고",
-   "how": "대면 발표",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800073"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "15:00",
-   "name": "미래에셋글로벌리츠",
-   "code": "396690",
-   "market": "KOSPI",
-   "about": "당사 주요 경영현황 설명 및 투자자의 당사 이해도 제고",
-   "how": "대면발표",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800070"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "15:00",
-   "name": "SK리츠",
-   "code": "395400",
-   "market": "KOSPI",
-   "about": "당사 주요 경영현황 및 투자자의 당사 이해도 제고",
-   "how": "대면 발표",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800669"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "16:00",
-   "name": "포스코인터내셔널",
-   "code": "047050",
-   "market": "KOSPI",
-   "about": "팜농장 현장 방문 및 당사 인니팜사업 Value Chain 단계별 추진현황·비전 설명, 질의응답",
-   "how": "애널리스트 간담회",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119800406"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "16:30",
-   "name": "해성디에스",
-   "code": "195870",
-   "market": "KOSPI",
-   "about": "주요 경영현황 등",
-   "how": "대면 미팅",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800253"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "",
-   "name": "노드메이슨",
-   "code": "317860",
-   "market": "기타",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127600241"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "",
-   "name": "엠엑스온",
-   "code": "347890",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126900144"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "",
-   "name": "태광산업",
-   "code": "003240",
-   "market": "KOSPI",
-   "about": "2026년 3분기 실적발표",
-   "how": "IR자료 우편 발송('26.09.30기준 보유주식수 1",
-   "earnings": true,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800412"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "",
-   "name": "루트락",
-   "code": "253610",
-   "market": "기타",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126600599"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "",
-   "name": "엘리비젼",
-   "code": "276240",
-   "market": "기타",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126600560"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "",
-   "name": "바이오인프라생명과학",
-   "code": "266470",
-   "market": "기타",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126600546"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "",
-   "name": "삼성E&A",
-   "code": "028050",
-   "market": "KOSPI",
-   "about": "주요 경영현황 설명 및 Q&A",
-   "how": "대면미팅",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800600"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "",
-   "name": "솔루엠",
-   "code": "248070",
-   "market": "KOSPI",
-   "about": "2026년 3분기 경영실적 리뷰 및 Q&A",
-   "how": "One-on-One 미팅",
-   "earnings": true,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800295"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "",
-   "name": "신한지주",
-   "code": "055550",
-   "market": "KOSPI",
-   "about": "2026년 3분기 경영실적 및 영업현황 등",
-   "how": "1:1 또는 그룹 미팅",
-   "earnings": true,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124800724"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "",
-   "name": "세나테크놀로지",
-   "code": "061090",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123900190"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "",
-   "name": "이엠텍",
-   "code": "091120",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123900171"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "",
-   "name": "우리금융지주",
-   "code": "316140",
-   "market": "KOSPI",
-   "about": "2026년 3분기 경영실적 및 투자자 주요 관심사항 등",
-   "how": "One-on-One 미팅 또는 소규모 그룹 미팅",
-   "earnings": true,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800471"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "",
-   "name": "엘앤케이바이오",
-   "code": "156100",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118900380"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "",
-   "name": "마키나락스",
-   "code": "477850",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113900389"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "",
-   "name": "이비테크",
-   "code": "208850",
-   "market": "기타",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261104600338"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "16:00",
-   "name": "한국콜마",
-   "code": "161890",
-   "market": "KOSPI",
-   "about": "주요 사업 현황 설명, Q&A",
-   "how": "대면미팅",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800168"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "name": "이비테크",
-   "code": "208850",
-   "market": "기타",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127600274"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "name": "지투파워",
-   "code": "388050",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126900217"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "name": "달바글로벌",
-   "code": "483650",
-   "market": "KOSPI",
-   "about": "당사 경영실적 설명 및 Q&A 진행",
-   "how": "국내외 Conference, Corporate Day ",
-   "earnings": true,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800680"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "name": "온코닉테라퓨틱스",
-   "code": "476060",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125900280"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "name": "티움바이오",
-   "code": "321550",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124900773"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "name": "이뮨온시아",
-   "code": "424870",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124900644"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "name": "이수스페셜티케미컬",
-   "code": "457190",
-   "market": "KOSPI",
-   "about": "주요 경영현황 설명 및 Q&A",
-   "how": "One-on-One 미팅(NDR)",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116802265"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "name": "씨이랩",
-   "code": "189330",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113900356"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "name": "진코스텍",
-   "code": "250030",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111900400"
-  },
   {
    "date": "2026-11-30",
    "time": "09:00",
@@ -1356,6 +324,50 @@
    "how": "기관투자자 방문 미팅(Non-Deal Roadshow)",
    "earnings": true,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120800350"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "",
+   "name": "글로벌테크놀로지",
+   "code": "486510",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127901122"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "",
+   "name": "메타바이오메드",
+   "code": "059210",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127901066"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "",
+   "name": "오름테라퓨틱",
+   "code": "475830",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127900960"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "",
+   "name": "나무가",
+   "code": "190510",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127900454"
   },
   {
    "date": "2026-11-30",
@@ -1411,6 +423,28 @@
    "how": "소규모 그룹 미팅",
    "earnings": true,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800050"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "15:30",
+   "name": "아이마켓코리아",
+   "code": "122900",
+   "market": "KOSPI",
+   "about": "26년 3분기 경영실적 및 주요 경영현황 설명, Q&A",
+   "how": "One-on-One 및 소규모 그룹 미팅",
+   "earnings": true,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800985"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "",
+   "name": "LG화학",
+   "code": "051910",
+   "market": "KOSPI",
+   "about": "회사실적, 주요 경영현황 및 전략",
+   "how": "주주/투자자 대면 미팅",
+   "earnings": true,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800620"
   },
   {
    "date": "2026-12-01",
@@ -1479,6 +513,28 @@
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117900331"
   },
   {
+   "date": "2026-12-02",
+   "time": "10:00",
+   "name": "유수홀딩스",
+   "code": "000700",
+   "market": "KOSPI",
+   "about": "2026년 3분기 경영실적 및 사업현황 등 설명 / Q&A",
+   "how": "온라인 화상회의",
+   "earnings": true,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800627"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "15:40",
+   "name": "LG씨엔에스",
+   "code": "064400",
+   "market": "KOSPI",
+   "about": "2026년 3분기 경영실적 및 Q&A",
+   "how": "Group Meeting",
+   "earnings": true,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800401"
+  },
+  {
    "date": "2026-12-07",
    "time": "",
    "name": "오로스테크놀로지",
@@ -1528,6 +584,6 @@
   "op_up": 0,
   "op_down": 0,
   "turnaround": 0,
-  "ir_upcoming": 26
+  "ir_upcoming": 24
  }
 }
