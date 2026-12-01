@@ -2,42 +2,42 @@
  "label": "2026-W49",
  "start": "2026-11-30",
  "end": "2026-12-04",
- "total": 121,
- "headline": "실적 발표 121건 · 목요일 42건으로 최다 · 미국 11월 고용보고서",
+ "total": 114,
+ "headline": "실적 발표 114건 · 목요일 45건으로 최다 · 미국 11월 고용보고서",
  "days": [
   {
    "date": "2026-11-30",
    "dow": "월",
-   "total": 27,
+   "total": 17,
    "bmo": {
-    "total": 8,
+    "total": 0,
     "shown": [],
     "more": [],
-    "small": 8
+    "small": 0
    },
    "amc": {
-    "total": 16,
+    "total": 10,
+    "shown": [],
+    "more": [],
+    "small": 10
+   },
+   "tns": {
+    "total": 7,
     "shown": [
      {
       "ticker": "RBRK",
       "company": "Rubrik, Inc.",
       "date": "2026-11-30",
-      "slot": "amc",
-      "mcap_b": 23.2,
+      "slot": "tns",
+      "mcap_b": 24.0,
       "eps_est": 0.08,
-      "eps_act": null,
-      "surprise": null,
+      "eps_act": 0.27,
+      "surprise": 228.19,
       "watch": false
      }
     ],
     "more": [],
-    "small": 15
-   },
-   "tns": {
-    "total": 3,
-    "shown": [],
-    "more": [],
-    "small": 3
+    "small": 6
    },
    "events": [],
    "checks": []
@@ -47,14 +47,14 @@
    "dow": "화",
    "total": 21,
    "bmo": {
-    "total": 5,
+    "total": 6,
     "shown": [
      {
       "ticker": "CPRT",
       "company": "Copart, Inc.",
       "date": "2026-12-01",
       "slot": "bmo",
-      "mcap_b": 30.8,
+      "mcap_b": 29.6,
       "eps_est": 0.39,
       "eps_act": null,
       "surprise": null,
@@ -62,17 +62,17 @@
      }
     ],
     "more": [],
-    "small": 4
+    "small": 5
    },
    "amc": {
-    "total": 16,
+    "total": 15,
     "shown": [
      {
       "ticker": "MRVL",
       "company": "Marvell Technology, Inc.",
       "date": "2026-12-01",
       "slot": "amc",
-      "mcap_b": 126.5,
+      "mcap_b": 130.4,
       "eps_est": 1.1,
       "eps_act": null,
       "surprise": null,
@@ -83,7 +83,7 @@
       "company": "Okta, Inc.",
       "date": "2026-12-01",
       "slot": "amc",
-      "mcap_b": 36.3,
+      "mcap_b": 37.8,
       "eps_est": 0.93,
       "eps_act": null,
       "surprise": null,
@@ -94,7 +94,7 @@
       "company": "NetApp, Inc.",
       "date": "2026-12-01",
       "slot": "amc",
-      "mcap_b": 33.9,
+      "mcap_b": 33.2,
       "eps_est": 2.61,
       "eps_act": null,
       "surprise": null,
@@ -105,7 +105,7 @@
       "company": "MongoDB, Inc.",
       "date": "2026-12-01",
       "slot": "amc",
-      "mcap_b": 25.7,
+      "mcap_b": 26.4,
       "eps_est": 1.61,
       "eps_act": null,
       "surprise": null,
@@ -116,7 +116,7 @@
       "company": "Trip.com Group Limited",
       "date": "2026-12-01",
       "slot": "amc",
-      "mcap_b": 25.6,
+      "mcap_b": 26.0,
       "eps_est": 8.22,
       "eps_act": null,
       "surprise": null,
@@ -127,26 +127,14 @@
       "company": "Credo Technology Group Holding Ltd",
       "date": "2026-12-01",
       "slot": "amc",
-      "mcap_b": 21.7,
+      "mcap_b": 22.6,
       "eps_est": 1.28,
       "eps_act": null,
       "surprise": null,
       "watch": false
      }
     ],
-    "more": [
-     {
-      "ticker": "HQY",
-      "company": "HealthEquity, Inc.",
-      "date": "2026-12-01",
-      "slot": "amc",
-      "mcap_b": 8.0,
-      "eps_est": 1.15,
-      "eps_act": null,
-      "surprise": null,
-      "watch": false
-     }
-    ],
+    "more": [],
     "small": 9
    },
    "tns": {
@@ -173,15 +161,15 @@
    "dow": "수",
    "total": 24,
    "bmo": {
-    "total": 12,
+    "total": 11,
     "shown": [
      {
       "ticker": "BMO",
       "company": "Bank of Montreal",
       "date": "2026-12-02",
       "slot": "bmo",
-      "mcap_b": 110.6,
-      "eps_est": 3.71,
+      "mcap_b": 110.3,
+      "eps_est": 3.72,
       "eps_act": null,
       "surprise": null,
       "watch": false
@@ -191,7 +179,7 @@
       "company": "The Bank of Nova Scotia",
       "date": "2026-12-02",
       "slot": "bmo",
-      "mcap_b": 103.5,
+      "mcap_b": 103.1,
       "eps_est": 2.16,
       "eps_act": null,
       "surprise": null,
@@ -210,17 +198,17 @@
      }
     ],
     "more": [],
-    "small": 9
+    "small": 8
    },
    "amc": {
-    "total": 12,
+    "total": 13,
     "shown": [
      {
       "ticker": "CRM",
       "company": "Salesforce, Inc.",
       "date": "2026-12-02",
       "slot": "amc",
-      "mcap_b": 163.1,
+      "mcap_b": 159.3,
       "eps_est": 3.45,
       "eps_act": null,
       "surprise": null,
@@ -231,7 +219,7 @@
       "company": "Snowflake Inc.",
       "date": "2026-12-02",
       "slot": "amc",
-      "mcap_b": 97.5,
+      "mcap_b": 102.7,
       "eps_est": 0.6,
       "eps_act": null,
       "surprise": null,
@@ -242,7 +230,7 @@
       "company": "Five Below, Inc.",
       "date": "2026-12-02",
       "slot": "amc",
-      "mcap_b": 11.8,
+      "mcap_b": 11.9,
       "eps_est": 0.26,
       "eps_act": null,
       "surprise": null,
@@ -253,7 +241,7 @@
       "company": "Netskope, Inc.",
       "date": "2026-12-02",
       "slot": "amc",
-      "mcap_b": 11.6,
+      "mcap_b": 11.7,
       "eps_est": -0.03,
       "eps_act": null,
       "surprise": null,
@@ -261,7 +249,7 @@
      }
     ],
     "more": [],
-    "small": 8
+    "small": 9
    },
    "tns": {
     "total": 0,
@@ -287,16 +275,16 @@
   {
    "date": "2026-12-03",
    "dow": "목",
-   "total": 42,
+   "total": 45,
    "bmo": {
-    "total": 22,
+    "total": 25,
     "shown": [
      {
       "ticker": "RY",
       "company": "Royal Bank of Canada",
       "date": "2026-12-03",
       "slot": "bmo",
-      "mcap_b": 262.1,
+      "mcap_b": 260.0,
       "eps_est": 4.15,
       "eps_act": null,
       "surprise": null,
@@ -307,7 +295,7 @@
       "company": "The Toronto-Dominion Bank",
       "date": "2026-12-03",
       "slot": "bmo",
-      "mcap_b": 190.9,
+      "mcap_b": 189.0,
       "eps_est": 2.49,
       "eps_act": null,
       "surprise": null,
@@ -318,7 +306,7 @@
       "company": "Canadian Imperial Bank of Commerce",
       "date": "2026-12-03",
       "slot": "bmo",
-      "mcap_b": 94.5,
+      "mcap_b": 94.4,
       "eps_est": 2.52,
       "eps_act": null,
       "surprise": null,
@@ -329,7 +317,7 @@
       "company": "The Kroger Co.",
       "date": "2026-12-03",
       "slot": "bmo",
-      "mcap_b": 41.0,
+      "mcap_b": 39.6,
       "eps_est": 1.03,
       "eps_act": null,
       "surprise": null,
@@ -340,7 +328,7 @@
       "company": "Dollar General Corporation",
       "date": "2026-12-03",
       "slot": "bmo",
-      "mcap_b": 30.6,
+      "mcap_b": 30.4,
       "eps_est": 0.93,
       "eps_act": null,
       "surprise": null,
@@ -351,7 +339,7 @@
       "company": "Brown-Forman Corporation",
       "date": "2026-12-03",
       "slot": "bmo",
-      "mcap_b": 13.4,
+      "mcap_b": 13.0,
       "eps_est": 0.46,
       "eps_act": null,
       "surprise": null,
@@ -364,14 +352,25 @@
       "company": "Hormel Foods Corporation",
       "date": "2026-12-03",
       "slot": "bmo",
-      "mcap_b": 12.5,
+      "mcap_b": 12.3,
       "eps_est": 0.37,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "VSXY",
+      "company": "Victoria's Secret & Co.",
+      "date": "2026-12-03",
+      "slot": "bmo",
+      "mcap_b": 8.2,
+      "eps_est": -0.59,
       "eps_act": null,
       "surprise": null,
       "watch": false
      }
     ],
-    "small": 15
+    "small": 17
    },
    "amc": {
     "total": 20,
@@ -381,7 +380,7 @@
       "company": "Veeva Systems Inc.",
       "date": "2026-12-03",
       "slot": "amc",
-      "mcap_b": 44.0,
+      "mcap_b": 42.9,
       "eps_est": 2.34,
       "eps_act": null,
       "surprise": null,
@@ -392,7 +391,7 @@
       "company": "Ulta Beauty, Inc.",
       "date": "2026-12-03",
       "slot": "amc",
-      "mcap_b": 27.5,
+      "mcap_b": 27.8,
       "eps_est": 4.6,
       "eps_act": null,
       "surprise": null,
@@ -403,7 +402,7 @@
       "company": "Samsara Inc.",
       "date": "2026-12-03",
       "slot": "amc",
-      "mcap_b": 23.5,
+      "mcap_b": 23.7,
       "eps_est": 0.19,
       "eps_act": null,
       "surprise": null,
@@ -414,7 +413,7 @@
       "company": "DocuSign, Inc.",
       "date": "2026-12-03",
       "slot": "amc",
-      "mcap_b": 15.1,
+      "mcap_b": 14.5,
       "eps_est": 1.18,
       "eps_act": null,
       "surprise": null,
@@ -425,7 +424,7 @@
       "company": "Guidewire Software, Inc.",
       "date": "2026-12-03",
       "slot": "amc",
-      "mcap_b": 12.5,
+      "mcap_b": 12.4,
       "eps_est": 0.72,
       "eps_act": null,
       "surprise": null,
@@ -436,7 +435,7 @@
       "company": "The Cooper Companies, Inc.",
       "date": "2026-12-03",
       "slot": "amc",
-      "mcap_b": 11.8,
+      "mcap_b": 11.6,
       "eps_est": 1.07,
       "eps_act": null,
       "surprise": null,
@@ -449,7 +448,7 @@
       "company": "SentinelOne, Inc.",
       "date": "2026-12-03",
       "slot": "amc",
-      "mcap_b": 8.8,
+      "mcap_b": 9.0,
       "eps_est": 0.09,
       "eps_act": null,
       "surprise": null,
@@ -608,5 +607,5 @@
   "watchlist": 33,
   "logo_url": "https://financialmodelingprep.com/image-stock/{ticker}.png"
  },
- "generated_at": "2026-11-30T12:00+09:00"
+ "generated_at": "2026-12-01T19:15+09:00"
 }
