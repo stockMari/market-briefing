@@ -19,7 +19,7 @@
       {%- for n in per.notes %}<span class="chip warn">휴장 반영 · {{ n }}</span>{% endfor %}
     </div>
     <nav class="toc" aria-label="목차">
-      <a href="#indices">주요 지수</a><a href="#flows">투자자 수급</a><a href="#sectors">업종</a>
+      <a href="#indices">주요 지수</a>{% if r.assets %}<a href="#assets">유동성 지표</a>{% endif %}<a href="#flows">투자자 수급</a><a href="#sectors">업종</a>
       <a href="#highs">52주 신고가·신저가</a><a href="#buyers">순매수 상위</a><a href="#credit">신용잔고</a>{% if r.us %}<a href="#nasdaq">나스닥 신고가·급등</a>{% endif %}{% if r.events %}<a href="#events">앞으로 2주 일정</a>{% endif %}
     </nav>
   </div>
@@ -81,6 +81,33 @@
     </div>
   {%- endif %}
   </section>
+
+  {%- if r.assets %}
+  <!-- 1-2. 유동성 지표 -->
+  <section class="panel" id="assets" aria-labelledby="h-assets">
+    <div class="panel-head">
+      <div><span class="kicker">Liquidity</span><h2 id="h-assets">유동성 지표</h2></div>
+      <span class="note">{{ '지난주 금요일 대비' if weekly else '전일 대비' }} · 그래프는 최근 3개월</span>
+    </div>
+    <div class="asset-grid">
+      {%- for a in r.assets %}
+      <div class="asset">
+        <div class="asset-top"><span class="note">{{ a.group }}</span><b>{{ a.name }}</b></div>
+        <div class="asset-val num">
+          {%- if a.close is none %}–{% else %}
+          {%- if a.unit == '$' or a.unit == '$/oz' %}${{ a.close | num(2) }}{% elif a.unit == '%' %}{{ '%.2f' | format(a.close) }}%{% elif a.unit == '원' %}{{ a.close | num(1) }}원{% else %}{{ a.close | num(2) }}{% endif %}
+          {%- endif %}
+        </div>
+        <div class="num">
+          {%- if a.kind == 'rate' and a.change_bp is not none %}<b class="{{ a.change_bp | sign }}">{{ '%+.1f' | format(a.change_bp) }}bp</b>
+          {%- elif a.change_pct is not none %}<b class="{{ a.change_pct | sign }}">{{ a.change_pct | pct }}</b>{% else %}<span class="note">자료 없음</span>{% endif %}
+        </div>
+        {{ a.spark | spark(140, 30) }}
+      </div>
+      {%- endfor %}
+    </div>
+  </section>
+  {%- endif %}
 
   <!-- 2. 투자자별 수급 -->
   <section class="panel" id="flows" aria-labelledby="h-flows">

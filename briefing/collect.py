@@ -88,6 +88,32 @@ def collect_intraday(cfg, per, indices, log, daily_closes):
     return out
 
 
+# ── 1-2. 유동성 지표 (비트코인·금·은·달러·금리 등) ──────
+def collect_assets(cfg, per, run_date, log):
+    rows = []
+    for a in cfg.get("assets", []):
+        row = {"name": a["name"], "group": a.get("group", ""), "unit": a.get("unit", ""),
+               "kind": a.get("kind", "price"), "close": None, "change_pct": None, "change_bp": None, "spark": []}
+        try:
+            s = overseas.closes(a["ticker"], per.target_base - timedelta(days=100), run_date)
+            if per.mode == "weekly":
+                end_d = max(d for d in s.index if d <= per.target_end)
+                base_d = max(d for d in s.index if d <= per.target_base)
+            else:  # 실행 전날까지 마감된 값
+                end_d = max(d for d in s.index if d < run_date)
+                base_d = max(d for d in s.index if d < end_d)
+            close, prev = float(s[end_d]), float(s[base_d])
+            row.update(close=_r(close, 4 if close < 10 else 2), change_pct=_r((close / prev - 1) * 100),
+                       base_date=base_d.isoformat(), end_date=end_d.isoformat(),
+                       spark=[_r(v, 4) for v in s[[d for d in s.index if d <= end_d]].tail(60)])
+            if row["kind"] == "rate":   # 금리는 %p 차이를 bp(0.01%p)로
+                row["change_bp"] = _r((close - prev) * 100, 1)
+        except Exception as e:  # noqa: BLE001
+            log(f"  ! {a['name']} 실패: {e}")
+        rows.append(row)
+    return rows
+
+
 # ── 2. 투자자별 수급 ───────────────────────────────────
 def collect_flows(cfg, per, cal, log):
     start = next(d for d in cal if d > per.base)
@@ -229,6 +255,8 @@ def build_report(mode: str, run_date: date, cfg: dict, log=print) -> dict:
     daily_closes = {}
     indices = collect_indices(cfg, per, run_date, log, daily_closes)
     intraday = collect_intraday(cfg, per, indices, log, daily_closes)
+    log("[+] 유동성 지표")
+    assets = collect_assets(cfg, per, run_date, log)
     log("[3/6] 투자자별 수급")
     flows = collect_flows(cfg, per, cal, log)
     log("[4/6] 업종")
@@ -261,6 +289,7 @@ def build_report(mode: str, run_date: date, cfg: dict, log=print) -> dict:
         "judgment": cfg["judgment"],
         "summary": None,
         "indices": indices,
+        "assets": assets,
         "intraday": intraday,
         "flows": flows,
         "sectors": sectors,

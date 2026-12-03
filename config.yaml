@@ -20,6 +20,17 @@ indices:
   - { name: "상해종합",  region: "아시아", ticker: "000001.SS" }
   - { name: "대만가권",  region: "아시아", ticker: "^TWII" }
 
+# 1-2. 유동성 지표 (야후 파이낸스 코드). kind: rate 는 금리라 변화를 bp 로 표시
+assets:
+  - { name: "비트코인",    group: "암호화폐", ticker: "BTC-USD",  unit: "$" }
+  - { name: "이더리움",    group: "암호화폐", ticker: "ETH-USD",  unit: "$" }
+  - { name: "금",         group: "귀금속",   ticker: "GC=F",     unit: "$/oz" }
+  - { name: "은",         group: "귀금속",   ticker: "SI=F",     unit: "$/oz" }
+  - { name: "달러인덱스",  group: "달러·금리", ticker: "DX-Y.NYB", unit: "" }
+  - { name: "원/달러",    group: "달러·금리", ticker: "KRW=X",    unit: "원" }
+  - { name: "미국 10년물", group: "달러·금리", ticker: "^TNX",     unit: "%", kind: rate }
+  - { name: "WTI 유가",   group: "원자재",   ticker: "CL=F",     unit: "$" }
+
 # 1-1. 지수 장중 차트 (지수를 누르면 보이는 캔들 차트)
 intraday:
   daily_interval: "30m"       # Daily: 30분봉
