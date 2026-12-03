@@ -215,6 +215,15 @@ tr.both td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
 .both-line { font-size: 13.5px; margin: 0 0 14px; padding: 10px 12px; border-radius: 8px; background: var(--accent-soft); border: 1px solid var(--accent-line); }
 .both-line b { color: var(--accent); }
 
+/* liquidity assets */
+.asset-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 860px) { .asset-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.asset { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; display: grid; gap: 2px; min-width: 0; }
+.asset-top { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; flex-direction: row-reverse; }
+.asset-top b { font-size: 14px; }
+.asset-val { font-size: 18px; font-weight: 600; }
+.asset .spark { margin-top: 4px; max-width: 100%; }
+
 /* intraday */
 .intraday { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
 .intraday-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 16px; }
@@ -386,7 +395,7 @@ table.us-fixed col.c-name { width: 40%; }
     <div><span class="note">최근 1주 잠정실적</span><b class="num">6건</b></div>
     <div><span class="note">영업이익 증가 / 감소</span><b class="num"><span class="up">0</span> / <span class="down">0</span></b></div>
     <div><span class="note">흑자전환</span><b class="num up">0건</b></div>
-    <div><span class="note">예정된 실적 IR</span><b class="num">18건</b></div>
+    <div><span class="note">예정된 실적 IR</span><b class="num">28건</b></div>
   </div>
 
   <section class="panel" id="ir" aria-labelledby="h-ir">
@@ -539,7 +548,7 @@ table.us-fixed col.c-name { width: 40%; }
 <footer class="site-foot">
   <div class="wrap">
     <span>데이터: 금융감독원 OpenDART</span>
-    <span>생성: 2026-12-03 02:06 KST</span>
+    <span>생성: 2026-12-03 17:35 KST</span>
   </div>
 </footer>
 <script>

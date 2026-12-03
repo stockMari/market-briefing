@@ -215,6 +215,15 @@ tr.both td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
 .both-line { font-size: 13.5px; margin: 0 0 14px; padding: 10px 12px; border-radius: 8px; background: var(--accent-soft); border: 1px solid var(--accent-line); }
 .both-line b { color: var(--accent); }
 
+/* liquidity assets */
+.asset-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 860px) { .asset-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.asset { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; display: grid; gap: 2px; min-width: 0; }
+.asset-top { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; flex-direction: row-reverse; }
+.asset-top b { font-size: 14px; }
+.asset-val { font-size: 18px; font-weight: 600; }
+.asset .spark { margin-top: 4px; max-width: 100%; }
+
 /* intraday */
 .intraday { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
 .intraday-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 16px; }
@@ -384,7 +393,7 @@ table.us-fixed col.c-name { width: 40%; }
 
 <main>
 <div class="wrap">
-  <p class="headline-bar">실적 발표 106건 · 목요일 43건으로 최다 · 미국 11월 고용보고서</p>
+  <p class="headline-bar">실적 발표 106건 · 목요일 44건으로 최다 · 미국 11월 고용보고서</p>
 
   <div class="ecal">
     <div class="eday" style="--col: 1">
@@ -392,7 +401,7 @@ table.us-fixed col.c-name { width: 40%; }
         <b>월요일</b>
         <span class="mono">2026-11-30</span>
         <span>전체 5건</span>
-        <i class="ebar" aria-hidden="true"><i style="width: 11.6%"></i></i>
+        <i class="ebar" aria-hidden="true"><i style="width: 11.4%"></i></i>
       </div>
       <div class="eslot eday-bmo">
         <div class="eslot-head">
@@ -420,7 +429,7 @@ table.us-fixed col.c-name { width: 40%; }
         <b>화요일</b>
         <span class="mono">2026-12-01</span>
         <span>전체 18건</span>
-        <i class="ebar" aria-hidden="true"><i style="width: 41.9%"></i></i>
+        <i class="ebar" aria-hidden="true"><i style="width: 40.9%"></i></i>
       </div>
       <div class="eslot eday-bmo">
         <div class="eslot-head">
@@ -448,8 +457,8 @@ table.us-fixed col.c-name { width: 40%; }
       <div class="eday-head">
         <b>수요일</b>
         <span class="mono">2026-12-02</span>
-        <span>전체 34건</span>
-        <i class="ebar" aria-hidden="true"><i style="width: 79.1%"></i></i>
+        <span>전체 31건</span>
+        <i class="ebar" aria-hidden="true"><i style="width: 70.5%"></i></i>
       </div>
       <div class="eslot eday-bmo">
         <div class="eslot-head">
@@ -461,37 +470,16 @@ table.us-fixed col.c-name { width: 40%; }
       <div class="eslot eday-amc">
         <div class="eslot-head">
           <h3><svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M10.5 1.8a6.5 6.5 0 1 0 3.7 10.6A5.5 5.5 0 0 1 10.5 1.8z" fill="currentColor"/></svg> 장후 발표</h3>
-          <span class="note">전체 24 · 표시 5</span>
+          <span class="note">전체 8 · 표시 0</span>
         </div>
-        <ul class="tiles">
-          <li class="tile watch" title="Salesforce, Inc. · 시총 $158.5B · EPS 예상 3.45">
-            <span class="logo" data-l="C"><img src="https://financialmodelingprep.com/image-stock/CRM.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('nologo');this.remove()"></span>
-            <b class="tk">CRM</b>
-          </li>
-          <li class="tile" title="Snowflake Inc. · 시총 $104.7B · EPS 예상 0.6">
-            <span class="logo" data-l="S"><img src="https://financialmodelingprep.com/image-stock/SNOW.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('nologo');this.remove()"></span>
-            <b class="tk">SNOW</b>
-          </li>
-          <li class="tile" title="Five Below, Inc. · 시총 $11.2B · EPS 예상 0.26">
-            <span class="logo" data-l="F"><img src="https://financialmodelingprep.com/image-stock/FIVE.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('nologo');this.remove()"></span>
-            <b class="tk">FIVE</b>
-          </li>
-          <li class="tile" title="Netskope, Inc. · 시총 $11.2B · EPS 예상 -0.03">
-            <span class="logo" data-l="N"><img src="https://financialmodelingprep.com/image-stock/NTSK.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('nologo');this.remove()"></span>
-            <b class="tk">NTSK</b>
-          </li>
-          <li class="tile" title="The Descartes Systems Group Inc. · 시총 $8.1B · EPS 예상 0.71">
-            <span class="logo" data-l="D"><img src="https://financialmodelingprep.com/image-stock/DSGX.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('nologo');this.remove()"></span>
-            <b class="tk">DSGX</b>
-          </li>
-        </ul><p class="note esmall">시총 $8B 미만 19건</p>
+        <p class="empty-s">발표 없음</p><p class="note esmall">시총 $8B 미만 8건</p>
       </div>
       <div class="eslot eday-ev">
         <h3>일정 · 체크포인트</h3>
         <ul class="echecks">
           <li class="ev imp-2"><span class="mono">08:15</span> ADP 민간고용 (Nov)</li>
           <li class="ck"><b class="tk">CRM</b> AI 에이전트 매출</li>
-          <li class="note">시간 미정 10건: BMO, BNS, TCOM, DCI</li>
+          <li class="note">시간 미정 23건: CRM, BMO, SNOW, BNS, TCOM, NTSK, FIVE, DCI, DSGX</li>
         </ul>
       </div>
     </div>
@@ -499,7 +487,7 @@ table.us-fixed col.c-name { width: 40%; }
       <div class="eday-head">
         <b>목요일</b>
         <span class="mono">2026-12-03</span>
-        <span>전체 43건</span>
+        <span>전체 44건</span>
         <i class="ebar" aria-hidden="true"><i style="width: 100.0%"></i></i>
       </div>
       <div class="eslot eday-bmo">
@@ -508,15 +496,15 @@ table.us-fixed col.c-name { width: 40%; }
           <span class="note">전체 24 · 표시 6</span>
         </div>
         <ul class="tiles">
-          <li class="tile" title="Royal Bank of Canada · 시총 $259.7B · EPS 예상 4.15">
+          <li class="tile" title="Royal Bank of Canada · 시총 $260.8B · EPS 예상 4.15">
             <span class="logo" data-l="R"><img src="https://financialmodelingprep.com/image-stock/RY.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('nologo');this.remove()"></span>
             <b class="tk">RY</b>
           </li>
-          <li class="tile" title="The Toronto-Dominion Bank · 시총 $191.2B · EPS 예상 2.49">
+          <li class="tile" title="The Toronto-Dominion Bank · 시총 $191.6B · EPS 예상 2.49">
             <span class="logo" data-l="T"><img src="https://financialmodelingprep.com/image-stock/TD.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('nologo');this.remove()"></span>
             <b class="tk">TD</b>
           </li>
-          <li class="tile" title="Canadian Imperial Bank of Commerce · 시총 $95.1B · EPS 예상 2.52">
+          <li class="tile" title="Canadian Imperial Bank of Commerce · 시총 $95.6B · EPS 예상 2.52">
             <span class="logo" data-l="C"><img src="https://financialmodelingprep.com/image-stock/CM.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('nologo');this.remove()"></span>
             <b class="tk">CM</b>
           </li>
@@ -524,13 +512,13 @@ table.us-fixed col.c-name { width: 40%; }
             <span class="logo" data-l="K"><img src="https://financialmodelingprep.com/image-stock/KR.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('nologo');this.remove()"></span>
             <b class="tk">KR</b>
           </li>
-          <li class="tile" title="Dollar General Corporation · 시총 $28.9B · EPS 예상 0.93">
+          <li class="tile" title="Dollar General Corporation · 시총 $29.4B · EPS 예상 0.93">
             <span class="logo" data-l="D"><img src="https://financialmodelingprep.com/image-stock/DG.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('nologo');this.remove()"></span>
             <b class="tk">DG</b>
           </li>
-          <li class="tile" title="Brown-Forman Corporation · 시총 $13.8B">
-            <span class="logo" data-l="B"><img src="https://financialmodelingprep.com/image-stock/BF-A.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('nologo');this.remove()"></span>
-            <b class="tk">BF-A</b>
+          <li class="tile" title="Brown-Forman Corporation · 시총 $13.4B · EPS 예상 0.46">
+            <span class="logo" data-l="B"><img src="https://financialmodelingprep.com/image-stock/BF-B.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('nologo');this.remove()"></span>
+            <b class="tk">BF-B</b>
           </li>
         </ul>
         <details class="emore"><summary>+1 더 보기</summary><p>HRL</p></details><p class="note esmall">시총 $8B 미만 17건</p>
@@ -538,10 +526,10 @@ table.us-fixed col.c-name { width: 40%; }
       <div class="eslot eday-amc">
         <div class="eslot-head">
           <h3><svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M10.5 1.8a6.5 6.5 0 1 0 3.7 10.6A5.5 5.5 0 0 1 10.5 1.8z" fill="currentColor"/></svg> 장후 발표</h3>
-          <span class="note">전체 19 · 표시 6</span>
+          <span class="note">전체 20 · 표시 6</span>
         </div>
         <ul class="tiles">
-          <li class="tile" title="Veeva Systems Inc. · 시총 $43.9B · EPS 예상 2.34">
+          <li class="tile" title="Veeva Systems Inc. · 시총 $44.1B · EPS 예상 2.34">
             <span class="logo" data-l="V"><img src="https://financialmodelingprep.com/image-stock/VEEV.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('nologo');this.remove()"></span>
             <b class="tk">VEEV</b>
           </li>
@@ -553,11 +541,11 @@ table.us-fixed col.c-name { width: 40%; }
             <span class="logo" data-l="I"><img src="https://financialmodelingprep.com/image-stock/IOT.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('nologo');this.remove()"></span>
             <b class="tk">IOT</b>
           </li>
-          <li class="tile" title="DocuSign, Inc. · 시총 $14.9B · EPS 예상 1.18">
+          <li class="tile" title="DocuSign, Inc. · 시총 $15.2B · EPS 예상 1.18">
             <span class="logo" data-l="D"><img src="https://financialmodelingprep.com/image-stock/DOCU.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('nologo');this.remove()"></span>
             <b class="tk">DOCU</b>
           </li>
-          <li class="tile" title="Guidewire Software, Inc. · 시총 $12.7B · EPS 예상 0.72">
+          <li class="tile" title="Guidewire Software, Inc. · 시총 $12.6B · EPS 예상 0.72">
             <span class="logo" data-l="G"><img src="https://financialmodelingprep.com/image-stock/GWRE.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('nologo');this.remove()"></span>
             <b class="tk">GWRE</b>
           </li>
@@ -566,7 +554,7 @@ table.us-fixed col.c-name { width: 40%; }
             <b class="tk">COO</b>
           </li>
         </ul>
-        <details class="emore"><summary>+1 더 보기</summary><p>S</p></details><p class="note esmall">시총 $8B 미만 12건</p>
+        <details class="emore"><summary>+1 더 보기</summary><p>S</p></details><p class="note esmall">시총 $8B 미만 13건</p>
       </div>
       <div class="eslot eday-ev">
         <h3>일정 · 체크포인트</h3>
@@ -580,8 +568,8 @@ table.us-fixed col.c-name { width: 40%; }
       <div class="eday-head">
         <b>금요일</b>
         <span class="mono">2026-12-04</span>
-        <span>전체 6건</span>
-        <i class="ebar" aria-hidden="true"><i style="width: 14.0%"></i></i>
+        <span>전체 8건</span>
+        <i class="ebar" aria-hidden="true"><i style="width: 18.2%"></i></i>
       </div>
       <div class="eslot eday-bmo">
         <div class="eslot-head">
@@ -593,9 +581,9 @@ table.us-fixed col.c-name { width: 40%; }
       <div class="eslot eday-amc">
         <div class="eslot-head">
           <h3><svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M10.5 1.8a6.5 6.5 0 1 0 3.7 10.6A5.5 5.5 0 0 1 10.5 1.8z" fill="currentColor"/></svg> 장후 발표</h3>
-          <span class="note">전체 1 · 표시 0</span>
+          <span class="note">전체 3 · 표시 0</span>
         </div>
-        <p class="empty-s">발표 없음</p><p class="note esmall">시총 $8B 미만 1건</p>
+        <p class="empty-s">발표 없음</p><p class="note esmall">시총 $8B 미만 3건</p>
       </div>
       <div class="eslot eday-ev">
         <h3>일정 · 체크포인트</h3>
@@ -679,7 +667,7 @@ table.us-fixed col.c-name { width: 40%; }
 <footer class="site-foot">
   <div class="wrap">
     <span>데이터: Yahoo Finance 실적·경제 캘린더, calendar.yaml</span>
-    <span>생성: 2026-12-03 02:04 KST</span>
+    <span>생성: 2026-12-03 17:33 KST</span>
   </div>
 </footer>
 </body>
