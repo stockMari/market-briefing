@@ -1,7 +1,7 @@
 {
  "as_of": "2026-12-04",
  "lookback_days": 14,
- "generated_at": "2026-12-04T06:15+09:00",
+ "generated_at": "2026-12-04T19:53+09:00",
  "results": [
   {
    "period": "26년 4Q",
@@ -520,6 +520,72 @@
   {
    "date": "2026-12-04",
    "time": "",
+   "name": "대양전기공업",
+   "code": "108380",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900305"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "",
+   "name": "엠엑스로보틱스",
+   "code": "007820",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900301"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "",
+   "name": "피엔케이피부임상연구센타",
+   "code": "347740",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900296"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "",
+   "name": "엠엑스온",
+   "code": "347890",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900183"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "",
+   "name": "대봉엘에스",
+   "code": "078140",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900143"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "",
+   "name": "와이즈넛",
+   "code": "096250",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900081"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "",
    "name": "DMS",
    "code": "068790",
    "market": "KOSDAQ",
@@ -564,6 +630,39 @@
   {
    "date": "2026-12-07",
    "time": "",
+   "name": "위너스일렉",
+   "code": "479960",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900204"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "",
+   "name": "인텔리빅스",
+   "code": "420610",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900133"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "",
+   "name": "LG화학",
+   "code": "051910",
+   "market": "KOSPI",
+   "about": "회사실적, 주요 경영현황 및 전략",
+   "how": "주주/투자자 대면 미팅",
+   "earnings": true,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800621"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "",
    "name": "한미반도체",
    "code": "042700",
    "market": "KOSPI",
@@ -593,6 +692,17 @@
    "how": "1on1, 소규모 그룹 미팅",
    "earnings": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800485"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "",
+   "name": "피엔티",
+   "code": "137400",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900485"
   },
   {
    "date": "2026-12-08",
@@ -674,6 +784,17 @@
   {
    "date": "2026-12-11",
    "time": "",
+   "name": "아이빔테크놀로지",
+   "code": "460470",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900107"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "",
    "name": "서부T&D",
    "code": "006730",
    "market": "KOSDAQ",
@@ -688,6 +809,6 @@
   "op_up": 0,
   "op_down": 0,
   "turnaround": 0,
-  "ir_upcoming": 16
+  "ir_upcoming": 27
  }
 }
