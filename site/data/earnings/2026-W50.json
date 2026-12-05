@@ -1,0 +1,385 @@
+{
+ "label": "2026-W50",
+ "start": "2026-12-07",
+ "end": "2026-12-11",
+ "total": 100,
+ "headline": "실적 발표 100건 · 화요일 35건으로 최다 · FOMC 금리 결정, 미국 11월 소비자물가(CPI)",
+ "days": [
+  {
+   "date": "2026-12-07",
+   "dow": "월",
+   "total": 17,
+   "bmo": {
+    "total": 3,
+    "shown": [],
+    "more": [],
+    "small": 3
+   },
+   "amc": {
+    "total": 13,
+    "shown": [
+     {
+      "ticker": "TOL",
+      "company": "Toll Brothers, Inc.",
+      "date": "2026-12-07",
+      "slot": "amc",
+      "mcap_b": 13.4,
+      "eps_est": 4.87,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [],
+    "small": 12
+   },
+   "tns": {
+    "total": 1,
+    "shown": [],
+    "more": [],
+    "small": 1
+   },
+   "events": [],
+   "checks": []
+  },
+  {
+   "date": "2026-12-08",
+   "dow": "화",
+   "total": 35,
+   "bmo": {
+    "total": 19,
+    "shown": [
+     {
+      "ticker": "AZO",
+      "company": "AutoZone, Inc.",
+      "date": "2026-12-08",
+      "slot": "bmo",
+      "mcap_b": 50.6,
+      "eps_est": 35.3,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "SUNB",
+      "company": "Sunbelt Rentals Holdings, Inc.",
+      "date": "2026-12-08",
+      "slot": "bmo",
+      "mcap_b": 33.7,
+      "eps_est": 1.27,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "SAIL",
+      "company": "SailPoint, Inc.",
+      "date": "2026-12-08",
+      "slot": "bmo",
+      "mcap_b": 15.0,
+      "eps_est": 0.08,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [],
+    "small": 16
+   },
+   "amc": {
+    "total": 14,
+    "shown": [
+     {
+      "ticker": "SNPS",
+      "company": "Synopsys, Inc.",
+      "date": "2026-12-08",
+      "slot": "amc",
+      "mcap_b": 77.9,
+      "eps_est": 4.13,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "CASY",
+      "company": "Casey's General Stores, Inc.",
+      "date": "2026-12-08",
+      "slot": "amc",
+      "mcap_b": 26.7,
+      "eps_est": 5.73,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "LULU",
+      "company": "lululemon athletica inc.",
+      "date": "2026-12-08",
+      "slot": "amc",
+      "mcap_b": 11.9,
+      "eps_est": 2.21,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [],
+    "small": 11
+   },
+   "tns": {
+    "total": 2,
+    "shown": [
+     {
+      "ticker": "GME",
+      "company": "GameStop Corp.",
+      "date": "2026-12-08",
+      "slot": "tns",
+      "mcap_b": 12.7,
+      "eps_est": 0.2,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [],
+    "small": 1
+   },
+   "events": [],
+   "checks": []
+  },
+  {
+   "date": "2026-12-09",
+   "dow": "수",
+   "total": 20,
+   "bmo": {
+    "total": 7,
+    "shown": [
+     {
+      "ticker": "CHWY",
+      "company": "Chewy, Inc.",
+      "date": "2026-12-09",
+      "slot": "bmo",
+      "mcap_b": 8.1,
+      "eps_est": 0.3,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [],
+    "small": 6
+   },
+   "amc": {
+    "total": 13,
+    "shown": [
+     {
+      "ticker": "AVGO",
+      "company": "Broadcom Inc.",
+      "date": "2026-12-09",
+      "slot": "amc",
+      "mcap_b": 1514.1,
+      "eps_est": 3.83,
+      "eps_act": null,
+      "surprise": null,
+      "watch": true
+     },
+     {
+      "ticker": "ADBE",
+      "company": "Adobe Inc.",
+      "date": "2026-12-09",
+      "slot": "amc",
+      "mcap_b": 85.1,
+      "eps_est": 6.33,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [],
+    "small": 11
+   },
+   "tns": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "events": [
+    {
+     "date": "2026-12-09",
+     "time": "14:00",
+     "title": "FOMC 금리 결정 · 경제전망(점도표) · 기자회견",
+     "importance": 3,
+     "country": "US",
+     "tz": "ET",
+     "category": "통화정책",
+     "key": ""
+    }
+   ],
+   "checks": [
+    "AVGO AI 반도체 매출"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "dow": "목",
+   "total": 23,
+   "bmo": {
+    "total": 13,
+    "shown": [
+     {
+      "ticker": "CIEN",
+      "company": "Ciena Corporation",
+      "date": "2026-12-10",
+      "slot": "bmo",
+      "mcap_b": 39.4,
+      "eps_est": 2.08,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [],
+    "small": 12
+   },
+   "amc": {
+    "total": 10,
+    "shown": [
+     {
+      "ticker": "COST",
+      "company": "Costco Wholesale Corporation",
+      "date": "2026-12-10",
+      "slot": "amc",
+      "mcap_b": 489.7,
+      "eps_est": 4.94,
+      "eps_act": null,
+      "surprise": null,
+      "watch": true
+     }
+    ],
+    "more": [],
+    "small": 9
+   },
+   "tns": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "events": [
+    {
+     "date": "2026-12-10",
+     "time": "08:30",
+     "title": "미국 11월 소비자물가(CPI)",
+     "importance": 3,
+     "country": "US",
+     "tz": "ET",
+     "category": "경제지표",
+     "key": ""
+    }
+   ],
+   "checks": [
+    "COST 동일점포 매출"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "dow": "금",
+   "total": 5,
+   "bmo": {
+    "total": 3,
+    "shown": [],
+    "more": [],
+    "small": 3
+   },
+   "amc": {
+    "total": 2,
+    "shown": [],
+    "more": [],
+    "small": 2
+   },
+   "tns": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "events": [],
+   "checks": []
+  }
+ ],
+ "later": {
+  "start": "2026-12-14",
+  "end": "2026-12-25",
+  "days": [
+   {
+    "date": "2026-12-14",
+    "dow": "월",
+    "events": [],
+    "earnings": [
+     "ORCL(장후)"
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "dow": "화",
+    "events": [
+     "08:30 생산자물가(PPI) (Nov)"
+    ],
+    "earnings": []
+   },
+   {
+    "date": "2026-12-16",
+    "dow": "수",
+    "events": [
+     "08:30 소매판매 (Nov)"
+    ],
+    "earnings": []
+   },
+   {
+    "date": "2026-12-17",
+    "dow": "목",
+    "events": [
+     "22:15 ECB 통화정책회의 금리 결정 (한국시간)"
+    ],
+    "earnings": [
+     "MU(장후)",
+     "ACN(장전)"
+    ]
+   },
+   {
+    "date": "2026-12-18",
+    "dow": "금",
+    "events": [
+     "일본은행 금리 결정 (한국시간)"
+    ],
+    "earnings": []
+   },
+   {
+    "date": "2026-12-22",
+    "dow": "화",
+    "events": [
+     "10:00 컨퍼런스보드 소비자신뢰 (Dec)"
+    ],
+    "earnings": []
+   },
+   {
+    "date": "2026-12-23",
+    "dow": "수",
+    "events": [
+     "08:30 GDP 확정치 (Q3)",
+     "08:30 PCE 물가 (Nov)"
+    ],
+    "earnings": []
+   }
+  ],
+  "min_mcap_b": 100
+ },
+ "filters": {
+  "min_mcap_b": 8,
+  "per_slot": 6,
+  "watchlist": 33,
+  "logo_url": "https://financialmodelingprep.com/image-stock/{ticker}.png"
+ },
+ "generated_at": "2026-12-05T13:29+09:00"
+}
