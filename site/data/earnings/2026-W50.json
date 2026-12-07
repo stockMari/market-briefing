@@ -2,13 +2,13 @@
  "label": "2026-W50",
  "start": "2026-12-07",
  "end": "2026-12-11",
- "total": 100,
- "headline": "실적 발표 100건 · 화요일 35건으로 최다 · FOMC 금리 결정, 미국 11월 소비자물가(CPI)",
+ "total": 104,
+ "headline": "실적 발표 104건 · 화요일 35건으로 최다 · FOMC 금리 결정, 미국 11월 소비자물가(CPI)",
  "days": [
   {
    "date": "2026-12-07",
    "dow": "월",
-   "total": 17,
+   "total": 21,
    "bmo": {
     "total": 3,
     "shown": [],
@@ -16,7 +16,7 @@
     "small": 3
    },
    "amc": {
-    "total": 13,
+    "total": 17,
     "shown": [
      {
       "ticker": "TOL",
@@ -24,14 +24,14 @@
       "date": "2026-12-07",
       "slot": "amc",
       "mcap_b": 13.4,
-      "eps_est": 4.87,
+      "eps_est": 4.85,
       "eps_act": null,
       "surprise": null,
       "watch": false
      }
     ],
     "more": [],
-    "small": 12
+    "small": 16
    },
    "tns": {
     "total": 1,
@@ -367,8 +367,8 @@
     "date": "2026-12-23",
     "dow": "수",
     "events": [
-     "08:30 GDP 확정치 (Q3)",
-     "08:30 PCE 물가 (Nov)"
+     "08:30 PCE 물가 (Nov)",
+     "08:30 GDP 확정치 (Q3)"
     ],
     "earnings": []
    }
@@ -381,5 +381,5 @@
   "watchlist": 33,
   "logo_url": "https://financialmodelingprep.com/image-stock/{ticker}.png"
  },
- "generated_at": "2026-12-05T13:29+09:00"
+ "generated_at": "2026-12-07T11:56+09:00"
 }

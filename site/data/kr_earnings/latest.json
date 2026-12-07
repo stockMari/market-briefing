@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "lookback_days": 14,
- "generated_at": "2026-12-04T19:53+09:00",
+ "generated_at": "2026-12-07T11:57+09:00",
  "results": [
   {
    "period": "26년 4Q",
@@ -39,7 +39,7 @@
    "date": "2026-12-01",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800598",
-   "mcap_eok": 569706,
+   "mcap_eok": 548342,
    "op_margin": null
   },
   {
@@ -78,7 +78,7 @@
    "date": "2026-12-01",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800588",
-   "mcap_eok": 386509,
+   "mcap_eok": 382214,
    "op_margin": null
   },
   {
@@ -117,7 +117,7 @@
    "date": "2026-11-24",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124800659",
-   "mcap_eok": 286019,
+   "mcap_eok": 266077,
    "op_margin": null
   },
   {
@@ -156,7 +156,7 @@
    "date": "2026-11-24",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124800670",
-   "mcap_eok": 178702,
+   "mcap_eok": 171625,
    "op_margin": null
   },
   {
@@ -204,7 +204,7 @@
    "date": "2026-12-02",
    "consolidated": true,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800363",
-   "mcap_eok": 9115,
+   "mcap_eok": 8874,
    "op_margin": null
   },
   {
@@ -243,7 +243,7 @@
    "date": "2026-11-25",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800333",
-   "mcap_eok": 7619,
+   "mcap_eok": 7491,
    "op_margin": null
   },
   {
@@ -291,7 +291,7 @@
    "date": "2026-12-01",
    "consolidated": true,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800869",
-   "mcap_eok": 7143,
+   "mcap_eok": 6960,
    "op_margin": null
   },
   {
@@ -330,7 +330,7 @@
    "date": "2026-12-02",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800313",
-   "mcap_eok": 4299,
+   "mcap_eok": 4181,
    "op_margin": null
   },
   {
@@ -369,242 +369,11 @@
    "date": "2026-12-01",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800606",
-   "mcap_eok": 4023,
+   "mcap_eok": 3920,
    "op_margin": null
   }
  ],
  "events": [
-  {
-   "date": "2026-12-03",
-   "time": "09:00",
-   "name": "한국석유공업",
-   "code": "004090",
-   "market": "KOSPI",
-   "about": "경영 실적 및 주요 경영현황 설명",
-   "how": "대면 1:1 또는 소규모 미팅",
-   "earnings": true,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800407"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "14:00",
-   "name": "금호건설",
-   "code": "002990",
-   "market": "KOSPI",
-   "about": "경영현황 설명 및 Q&A",
-   "how": "Zoom",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800983"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "",
-   "name": "코스메카코리아",
-   "code": "241710",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900519"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "",
-   "name": "잉글우드랩",
-   "code": "950140",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900512"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "",
-   "name": "에이디테크놀로지",
-   "code": "200710",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900369"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "",
-   "name": "태웅",
-   "code": "044490",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900362"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "",
-   "name": "피엔케이피부임상연구센타",
-   "code": "347740",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900302"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "",
-   "name": "클래시스",
-   "code": "214150",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900251"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "",
-   "name": "슈어소프트테크",
-   "code": "298830",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900234"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "",
-   "name": "메지온",
-   "code": "140410",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900612"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "",
-   "name": "케이피에프",
-   "code": "024880",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900087"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "",
-   "name": "에코글로우",
-   "code": "159910",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900454"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "14:00",
-   "name": "HL D&I",
-   "code": "014790",
-   "market": "KOSPI",
-   "about": "26.3분기 실적 등, Q&A",
-   "how": "대면미팅",
-   "earnings": true,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800254"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "",
-   "name": "대양전기공업",
-   "code": "108380",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900305"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "",
-   "name": "엠엑스로보틱스",
-   "code": "007820",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900301"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "",
-   "name": "피엔케이피부임상연구센타",
-   "code": "347740",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900296"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "",
-   "name": "엠엑스온",
-   "code": "347890",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900183"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "",
-   "name": "대봉엘에스",
-   "code": "078140",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900143"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "",
-   "name": "와이즈넛",
-   "code": "096250",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900081"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "",
-   "name": "DMS",
-   "code": "068790",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900253"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "",
-   "name": "에이직랜드",
-   "code": "445090",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900172"
-  },
   {
    "date": "2026-12-07",
    "time": "14:00",
@@ -626,6 +395,39 @@
    "how": "소규모 그룹 미팅",
    "earnings": true,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800547"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "",
+   "name": "덕산하이메탈",
+   "code": "077360",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900319"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "",
+   "name": "성광벤드",
+   "code": "014620",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900276"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "",
+   "name": "대봉엘에스",
+   "code": "078140",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900241"
   },
   {
    "date": "2026-12-07",
@@ -695,6 +497,17 @@
   },
   {
    "date": "2026-12-08",
+   "time": "09:10",
+   "name": "IPARK현대산업개발",
+   "code": "294870",
+   "market": "KOSPI",
+   "about": "주요 경영현황 설명, Q&A",
+   "how": "대면미팅, Q&A",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800285"
+  },
+  {
+   "date": "2026-12-08",
    "time": "",
    "name": "피엔티",
    "code": "137400",
@@ -736,6 +549,17 @@
    "how": "",
    "earnings": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119900165"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "",
+   "name": "네패스",
+   "code": "033640",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900324"
   },
   {
    "date": "2026-12-09",
@@ -809,6 +633,6 @@
   "op_up": 0,
   "op_down": 0,
   "turnaround": 0,
-  "ir_upcoming": 27
+  "ir_upcoming": 23
  }
 }
