@@ -1,7 +1,7 @@
 {
  "as_of": "2026-12-07",
  "lookback_days": 14,
- "generated_at": "2026-12-07T11:57+09:00",
+ "generated_at": "2026-12-07T15:40+09:00",
  "results": [
   {
    "period": "26년 4Q",
@@ -399,6 +399,50 @@
   {
    "date": "2026-12-07",
    "time": "",
+   "name": "피엔케이피부임상연구센타",
+   "code": "347740",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900479"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "",
+   "name": "월덱스",
+   "code": "101160",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900367"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "",
+   "name": "율촌",
+   "code": "146060",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900348"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "",
+   "name": "티엘비",
+   "code": "356860",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900347"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "",
    "name": "덕산하이메탈",
    "code": "077360",
    "market": "KOSDAQ",
@@ -505,6 +549,28 @@
    "how": "대면미팅, Q&A",
    "earnings": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800285"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "10:00",
+   "name": "대한제당",
+   "code": "001790",
+   "market": "KOSPI",
+   "about": "회사 사업 현황 및 성장전략 설명, Q&A",
+   "how": "1:1, 혹은 소규모 그룹미팅",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800409"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "15:00",
+   "name": "강원랜드",
+   "code": "035250",
+   "market": "KOSPI",
+   "about": "영업실적리뷰, 영업현황, 주요현안, 질의응답",
+   "how": "한화 4Q26 Corporate Day 참가",
+   "earnings": true,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800474"
   },
   {
    "date": "2026-12-08",
@@ -626,6 +692,17 @@
    "how": "",
    "earnings": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900509"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "",
+   "name": "안트로젠",
+   "code": "065660",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900512"
   }
  ],
  "stats": {
@@ -633,6 +710,6 @@
   "op_up": 0,
   "op_down": 0,
   "turnaround": 0,
-  "ir_upcoming": 23
+  "ir_upcoming": 30
  }
 }
