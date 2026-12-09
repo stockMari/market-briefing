@@ -2,13 +2,13 @@
  "label": "2026-W50",
  "start": "2026-12-07",
  "end": "2026-12-11",
- "total": 100,
- "headline": "실적 발표 100건 · 화요일 32건으로 최다 · FOMC 금리 결정, 미국 11월 소비자물가(CPI)",
+ "total": 101,
+ "headline": "실적 발표 101건 · 화요일 39건으로 최다 · FOMC 금리 결정, 미국 11월 소비자물가(CPI)",
  "days": [
   {
    "date": "2026-12-07",
    "dow": "월",
-   "total": 11,
+   "total": 3,
    "bmo": {
     "total": 0,
     "shown": [],
@@ -16,20 +16,20 @@
     "small": 0
    },
    "amc": {
-    "total": 7,
+    "total": 0,
     "shown": [],
     "more": [],
-    "small": 7
+    "small": 0
    },
    "tns": {
-    "total": 4,
+    "total": 3,
     "shown": [
      {
       "ticker": "TOL",
       "company": "Toll Brothers, Inc.",
       "date": "2026-12-07",
       "slot": "tns",
-      "mcap_b": 13.3,
+      "mcap_b": 12.6,
       "eps_est": 4.85,
       "eps_act": 4.11,
       "surprise": -15.33,
@@ -37,7 +37,7 @@
      }
     ],
     "more": [],
-    "small": 3
+    "small": 2
    },
    "events": [],
    "checks": []
@@ -45,104 +45,103 @@
   {
    "date": "2026-12-08",
    "dow": "화",
-   "total": 32,
+   "total": 39,
    "bmo": {
-    "total": 17,
+    "total": 1,
+    "shown": [],
+    "more": [],
+    "small": 1
+   },
+   "amc": {
+    "total": 5,
+    "shown": [],
+    "more": [],
+    "small": 5
+   },
+   "tns": {
+    "total": 33,
     "shown": [
+     {
+      "ticker": "SNPS",
+      "company": "Synopsys, Inc.",
+      "date": "2026-12-08",
+      "slot": "tns",
+      "mcap_b": 80.5,
+      "eps_est": 4.13,
+      "eps_act": 4.42,
+      "surprise": 6.96,
+      "watch": false
+     },
      {
       "ticker": "AZO",
       "company": "AutoZone, Inc.",
       "date": "2026-12-08",
-      "slot": "bmo",
-      "mcap_b": 52.1,
+      "slot": "tns",
+      "mcap_b": 48.6,
       "eps_est": 35.14,
-      "eps_act": null,
-      "surprise": null,
+      "eps_act": 37.51,
+      "surprise": 6.74,
       "watch": false
      },
      {
       "ticker": "SUNB",
       "company": "Sunbelt Rentals Holdings, Inc.",
       "date": "2026-12-08",
-      "slot": "bmo",
-      "mcap_b": 33.0,
+      "slot": "tns",
+      "mcap_b": 34.3,
       "eps_est": 1.27,
-      "eps_act": null,
-      "surprise": null,
-      "watch": false
-     },
-     {
-      "ticker": "SAIL",
-      "company": "SailPoint, Inc.",
-      "date": "2026-12-08",
-      "slot": "bmo",
-      "mcap_b": 13.5,
-      "eps_est": 0.08,
-      "eps_act": null,
-      "surprise": null,
-      "watch": false
-     }
-    ],
-    "more": [],
-    "small": 14
-   },
-   "amc": {
-    "total": 13,
-    "shown": [
-     {
-      "ticker": "SNPS",
-      "company": "Synopsys, Inc.",
-      "date": "2026-12-08",
-      "slot": "amc",
-      "mcap_b": 76.6,
-      "eps_est": 4.13,
-      "eps_act": null,
-      "surprise": null,
+      "eps_act": 1.42,
+      "surprise": 12.21,
       "watch": false
      },
      {
       "ticker": "CASY",
       "company": "Casey's General Stores, Inc.",
       "date": "2026-12-08",
-      "slot": "amc",
+      "slot": "tns",
       "mcap_b": 26.6,
       "eps_est": 5.73,
-      "eps_act": null,
-      "surprise": null,
+      "eps_act": 5.95,
+      "surprise": 3.79,
       "watch": false
      },
      {
-      "ticker": "LULU",
-      "company": "lululemon athletica inc.",
+      "ticker": "SAIL",
+      "company": "SailPoint, Inc.",
       "date": "2026-12-08",
-      "slot": "amc",
-      "mcap_b": 11.2,
-      "eps_est": 2.21,
-      "eps_act": null,
-      "surprise": null,
+      "slot": "tns",
+      "mcap_b": 15.0,
+      "eps_est": 0.08,
+      "eps_act": 0.08,
+      "surprise": -0.42,
       "watch": false
-     }
-    ],
-    "more": [],
-    "small": 10
-   },
-   "tns": {
-    "total": 2,
-    "shown": [
+     },
      {
       "ticker": "GME",
       "company": "GameStop Corp.",
       "date": "2026-12-08",
       "slot": "tns",
-      "mcap_b": 13.0,
-      "eps_est": 0.2,
-      "eps_act": null,
-      "surprise": null,
+      "mcap_b": 12.8,
+      "eps_est": 0.37,
+      "eps_act": 0.3,
+      "surprise": -18.92,
       "watch": false
      }
     ],
-    "more": [],
-    "small": 1
+    "more": [
+     {
+      "ticker": "LULU",
+      "company": "lululemon athletica inc.",
+      "date": "2026-12-08",
+      "slot": "tns",
+      "mcap_b": 11.1,
+      "eps_est": 1.05,
+      "eps_act": 1.74,
+      "surprise": 66.43,
+      "watch": false
+     }
+    ],
+    "small": 26
    },
    "events": [],
    "checks": []
@@ -152,14 +151,14 @@
    "dow": "수",
    "total": 27,
    "bmo": {
-    "total": 7,
+    "total": 8,
     "shown": [
      {
       "ticker": "CHWY",
       "company": "Chewy, Inc.",
       "date": "2026-12-09",
       "slot": "bmo",
-      "mcap_b": 8.2,
+      "mcap_b": 8.3,
       "eps_est": 0.3,
       "eps_act": null,
       "surprise": null,
@@ -167,17 +166,17 @@
      }
     ],
     "more": [],
-    "small": 6
+    "small": 7
    },
    "amc": {
-    "total": 20,
+    "total": 19,
     "shown": [
      {
       "ticker": "AVGO",
       "company": "Broadcom Inc.",
       "date": "2026-12-09",
       "slot": "amc",
-      "mcap_b": 1480.9,
+      "mcap_b": 1489.6,
       "eps_est": 3.83,
       "eps_act": null,
       "surprise": null,
@@ -188,7 +187,7 @@
       "company": "Adobe Inc.",
       "date": "2026-12-09",
       "slot": "amc",
-      "mcap_b": 83.6,
+      "mcap_b": 85.8,
       "eps_est": 6.33,
       "eps_act": null,
       "surprise": null,
@@ -196,7 +195,7 @@
      }
     ],
     "more": [],
-    "small": 18
+    "small": 17
    },
    "tns": {
     "total": 0,
@@ -225,14 +224,14 @@
    "dow": "목",
    "total": 24,
    "bmo": {
-    "total": 14,
+    "total": 13,
     "shown": [
      {
       "ticker": "CIEN",
       "company": "Ciena Corporation",
       "date": "2026-12-10",
       "slot": "bmo",
-      "mcap_b": 38.3,
+      "mcap_b": 37.4,
       "eps_est": 2.08,
       "eps_act": null,
       "surprise": null,
@@ -240,17 +239,17 @@
      }
     ],
     "more": [],
-    "small": 13
+    "small": 12
    },
    "amc": {
-    "total": 10,
+    "total": 11,
     "shown": [
      {
       "ticker": "COST",
       "company": "Costco Wholesale Corporation",
       "date": "2026-12-10",
       "slot": "amc",
-      "mcap_b": 486.0,
+      "mcap_b": 481.2,
       "eps_est": 4.94,
       "eps_act": null,
       "surprise": null,
@@ -258,7 +257,7 @@
      }
     ],
     "more": [],
-    "small": 9
+    "small": 10
    },
    "tns": {
     "total": 0,
@@ -285,7 +284,7 @@
   {
    "date": "2026-12-11",
    "dow": "금",
-   "total": 6,
+   "total": 8,
    "bmo": {
     "total": 3,
     "shown": [],
@@ -293,10 +292,10 @@
     "small": 3
    },
    "amc": {
-    "total": 3,
+    "total": 5,
     "shown": [],
     "more": [],
-    "small": 3
+    "small": 5
    },
    "tns": {
     "total": 0,
@@ -367,8 +366,8 @@
     "date": "2026-12-23",
     "dow": "수",
     "events": [
-     "08:30 GDP 확정치 (Q3)",
-     "08:30 PCE 물가 (Nov)"
+     "08:30 PCE 물가 (Nov)",
+     "08:30 GDP 확정치 (Q3)"
     ],
     "earnings": []
    }
@@ -381,5 +380,5 @@
   "watchlist": 33,
   "logo_url": "https://financialmodelingprep.com/image-stock/{ticker}.png"
  },
- "generated_at": "2026-12-08T16:21+09:00"
+ "generated_at": "2026-12-09T15:15+09:00"
 }
