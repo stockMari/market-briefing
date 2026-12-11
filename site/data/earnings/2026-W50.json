@@ -2,8 +2,8 @@
  "label": "2026-W50",
  "start": "2026-12-07",
  "end": "2026-12-11",
- "total": 103,
- "headline": "실적 발표 103건 · 화요일 33건으로 최다 · FOMC 금리 결정, 미국 11월 소비자물가(CPI)",
+ "total": 88,
+ "headline": "실적 발표 88건 · 화요일 33건으로 최다 · FOMC 금리 결정, 미국 11월 소비자물가(CPI)",
  "days": [
   {
    "date": "2026-12-07",
@@ -29,7 +29,7 @@
       "company": "Toll Brothers, Inc.",
       "date": "2026-12-07",
       "slot": "tns",
-      "mcap_b": 12.9,
+      "mcap_b": 12.5,
       "eps_est": 4.85,
       "eps_act": 4.11,
       "surprise": -15.33,
@@ -66,7 +66,7 @@
       "company": "Synopsys, Inc.",
       "date": "2026-12-08",
       "slot": "tns",
-      "mcap_b": 87.6,
+      "mcap_b": 84.3,
       "eps_est": 4.13,
       "eps_act": 4.42,
       "surprise": 6.96,
@@ -77,7 +77,7 @@
       "company": "AutoZone, Inc.",
       "date": "2026-12-08",
       "slot": "tns",
-      "mcap_b": 49.1,
+      "mcap_b": 50.4,
       "eps_est": 35.14,
       "eps_act": 37.51,
       "surprise": 6.74,
@@ -88,7 +88,7 @@
       "company": "Sunbelt Rentals Holdings, Inc.",
       "date": "2026-12-08",
       "slot": "tns",
-      "mcap_b": 34.9,
+      "mcap_b": 32.1,
       "eps_est": 1.27,
       "eps_act": 1.42,
       "surprise": 12.21,
@@ -110,7 +110,7 @@
       "company": "SailPoint, Inc.",
       "date": "2026-12-08",
       "slot": "tns",
-      "mcap_b": 13.7,
+      "mcap_b": 13.3,
       "eps_est": 0.08,
       "eps_act": 0.08,
       "surprise": -0.42,
@@ -121,7 +121,7 @@
       "company": "GameStop Corp.",
       "date": "2026-12-08",
       "slot": "tns",
-      "mcap_b": 12.8,
+      "mcap_b": 12.7,
       "eps_est": 0.33,
       "eps_act": 0.3,
       "surprise": -9.09,
@@ -134,7 +134,7 @@
       "company": "lululemon athletica inc.",
       "date": "2026-12-08",
       "slot": "tns",
-      "mcap_b": 11.5,
+      "mcap_b": 10.2,
       "eps_est": 1.05,
       "eps_act": 1.74,
       "surprise": 66.43,
@@ -145,7 +145,7 @@
       "company": "Navan, Inc.",
       "date": "2026-12-08",
       "slot": "tns",
-      "mcap_b": 8.8,
+      "mcap_b": 8.2,
       "eps_est": 0.12,
       "eps_act": 0.16,
       "surprise": 38.78,
@@ -160,7 +160,7 @@
   {
    "date": "2026-12-09",
    "dow": "수",
-   "total": 28,
+   "total": 22,
    "bmo": {
     "total": 0,
     "shown": [],
@@ -168,20 +168,20 @@
     "small": 0
    },
    "amc": {
-    "total": 5,
+    "total": 0,
     "shown": [],
     "more": [],
-    "small": 5
+    "small": 0
    },
    "tns": {
-    "total": 23,
+    "total": 22,
     "shown": [
      {
       "ticker": "AVGO",
       "company": "Broadcom Inc.",
       "date": "2026-12-09",
       "slot": "tns",
-      "mcap_b": 1510.2,
+      "mcap_b": 1540.3,
       "eps_est": 3.83,
       "eps_act": 3.91,
       "surprise": 2.14,
@@ -192,7 +192,7 @@
       "company": "Adobe Inc.",
       "date": "2026-12-09",
       "slot": "tns",
-      "mcap_b": 81.0,
+      "mcap_b": 79.4,
       "eps_est": 6.33,
       "eps_act": 6.38,
       "surprise": 0.81,
@@ -203,7 +203,7 @@
       "company": "Chewy, Inc.",
       "date": "2026-12-09",
       "slot": "tns",
-      "mcap_b": 10.6,
+      "mcap_b": 10.1,
       "eps_est": 0.39,
       "eps_act": 0.39,
       "surprise": 1.27,
@@ -211,7 +211,7 @@
      }
     ],
     "more": [],
-    "small": 20
+    "small": 19
    },
    "events": [
     {
@@ -232,48 +232,47 @@
   {
    "date": "2026-12-10",
    "dow": "목",
-   "total": 26,
+   "total": 17,
    "bmo": {
-    "total": 15,
-    "shown": [
-     {
-      "ticker": "CIEN",
-      "company": "Ciena Corporation",
-      "date": "2026-12-10",
-      "slot": "bmo",
-      "mcap_b": 37.5,
-      "eps_est": 2.08,
-      "eps_act": null,
-      "surprise": null,
-      "watch": false
-     }
-    ],
+    "total": 0,
+    "shown": [],
     "more": [],
-    "small": 14
+    "small": 0
    },
    "amc": {
-    "total": 11,
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "tns": {
+    "total": 17,
     "shown": [
      {
       "ticker": "COST",
       "company": "Costco Wholesale Corporation",
       "date": "2026-12-10",
-      "slot": "amc",
-      "mcap_b": 479.1,
+      "slot": "tns",
+      "mcap_b": 472.5,
       "eps_est": 4.94,
-      "eps_act": null,
-      "surprise": null,
+      "eps_act": 5.66,
+      "surprise": 14.51,
       "watch": true
+     },
+     {
+      "ticker": "CIEN",
+      "company": "Ciena Corporation",
+      "date": "2026-12-10",
+      "slot": "tns",
+      "mcap_b": 33.1,
+      "eps_est": 2.08,
+      "eps_act": 1.89,
+      "surprise": -8.99,
+      "watch": false
      }
     ],
     "more": [],
-    "small": 10
-   },
-   "tns": {
-    "total": 0,
-    "shown": [],
-    "more": [],
-    "small": 0
+    "small": 15
    },
    "events": [
     {
@@ -296,16 +295,16 @@
    "dow": "금",
    "total": 13,
    "bmo": {
-    "total": 3,
+    "total": 2,
     "shown": [],
     "more": [],
-    "small": 3
+    "small": 2
    },
    "amc": {
-    "total": 10,
+    "total": 11,
     "shown": [],
     "more": [],
-    "small": 10
+    "small": 11
    },
    "tns": {
     "total": 0,
@@ -390,5 +389,5 @@
   "watchlist": 33,
   "logo_url": "https://financialmodelingprep.com/image-stock/{ticker}.png"
  },
- "generated_at": "2026-12-10T19:01+09:00"
+ "generated_at": "2026-12-11T20:13+09:00"
 }
