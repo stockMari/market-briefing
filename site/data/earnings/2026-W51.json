@@ -1,0 +1,381 @@
+{
+ "label": "2026-W51",
+ "start": "2026-12-14",
+ "end": "2026-12-18",
+ "total": 75,
+ "headline": "실적 발표 75건 · 월요일 27건으로 최다",
+ "days": [
+  {
+   "date": "2026-12-14",
+   "dow": "월",
+   "total": 27,
+   "bmo": {
+    "total": 2,
+    "shown": [],
+    "more": [],
+    "small": 2
+   },
+   "amc": {
+    "total": 24,
+    "shown": [
+     {
+      "ticker": "ORCL",
+      "company": "Oracle Corporation",
+      "date": "2026-12-14",
+      "slot": "amc",
+      "mcap_b": 303.0,
+      "eps_est": 1.89,
+      "eps_act": null,
+      "surprise": null,
+      "watch": true
+     }
+    ],
+    "more": [],
+    "small": 23
+   },
+   "tns": {
+    "total": 1,
+    "shown": [],
+    "more": [],
+    "small": 1
+   },
+   "events": [],
+   "checks": [
+    "ORCL 클라우드 수주잔고"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "dow": "화",
+   "total": 9,
+   "bmo": {
+    "total": 5,
+    "shown": [],
+    "more": [],
+    "small": 5
+   },
+   "amc": {
+    "total": 4,
+    "shown": [
+     {
+      "ticker": "HEI",
+      "company": "HEICO Corporation",
+      "date": "2026-12-15",
+      "slot": "amc",
+      "mcap_b": 50.9,
+      "eps_est": 1.64,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "NDSN",
+      "company": "Nordson Corporation",
+      "date": "2026-12-15",
+      "slot": "amc",
+      "mcap_b": 18.2,
+      "eps_est": 3.46,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [],
+    "small": 2
+   },
+   "tns": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "events": [
+    {
+     "date": "2026-12-15",
+     "time": "08:30",
+     "title": "생산자물가(PPI) (Nov)",
+     "importance": 2,
+     "key": "PPI",
+     "country": "US",
+     "tz": "ET"
+    }
+   ],
+   "checks": []
+  },
+  {
+   "date": "2026-12-16",
+   "dow": "수",
+   "total": 9,
+   "bmo": {
+    "total": 5,
+    "shown": [
+     {
+      "ticker": "JBL",
+      "company": "Jabil Inc.",
+      "date": "2026-12-16",
+      "slot": "bmo",
+      "mcap_b": 24.0,
+      "eps_est": 4.05,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "TTC",
+      "company": "The Toro Company",
+      "date": "2026-12-16",
+      "slot": "bmo",
+      "mcap_b": 9.6,
+      "eps_est": 0.98,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [],
+    "small": 3
+   },
+   "amc": {
+    "total": 4,
+    "shown": [
+     {
+      "ticker": "LEN",
+      "company": "Lennar Corporation",
+      "date": "2026-12-16",
+      "slot": "amc",
+      "mcap_b": 18.1,
+      "eps_est": 1.44,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [],
+    "small": 3
+   },
+   "tns": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "events": [
+    {
+     "date": "2026-12-16",
+     "time": "08:30",
+     "title": "소매판매 (Nov)",
+     "importance": 2,
+     "key": "소매판매",
+     "country": "US",
+     "tz": "ET"
+    }
+   ],
+   "checks": []
+  },
+  {
+   "date": "2026-12-17",
+   "dow": "목",
+   "total": 23,
+   "bmo": {
+    "total": 11,
+    "shown": [
+     {
+      "ticker": "ACN",
+      "company": "Accenture plc",
+      "date": "2026-12-17",
+      "slot": "bmo",
+      "mcap_b": 141.1,
+      "eps_est": 3.94,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "CTAS",
+      "company": "Cintas Corporation",
+      "date": "2026-12-17",
+      "slot": "bmo",
+      "mcap_b": 88.6,
+      "eps_est": 1.36,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "GIS",
+      "company": "General Mills, Inc.",
+      "date": "2026-12-17",
+      "slot": "bmo",
+      "mcap_b": 16.9,
+      "eps_est": 0.93,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "FDS",
+      "company": "FactSet Research Systems Inc.",
+      "date": "2026-12-17",
+      "slot": "bmo",
+      "mcap_b": 10.9,
+      "eps_est": 5.01,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [],
+    "small": 7
+   },
+   "amc": {
+    "total": 12,
+    "shown": [
+     {
+      "ticker": "MU",
+      "company": "Micron Technology, Inc.",
+      "date": "2026-12-17",
+      "slot": "amc",
+      "mcap_b": 858.9,
+      "eps_est": 38.29,
+      "eps_act": null,
+      "surprise": null,
+      "watch": true
+     },
+     {
+      "ticker": "NKE",
+      "company": "NIKE, Inc.",
+      "date": "2026-12-17",
+      "slot": "amc",
+      "mcap_b": 50.7,
+      "eps_est": 0.37,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [],
+    "small": 10
+   },
+   "tns": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "events": [
+    {
+     "date": "2026-12-17",
+     "time": "22:15",
+     "title": "ECB 통화정책회의 금리 결정",
+     "importance": 2,
+     "country": "EU",
+     "tz": "KST",
+     "category": "통화정책",
+     "key": ""
+    }
+   ],
+   "checks": [
+    "MU HBM·메모리 가격"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "dow": "금",
+   "total": 7,
+   "bmo": {
+    "total": 7,
+    "shown": [
+     {
+      "ticker": "CCL",
+      "company": "Carnival Corporation Ltd.",
+      "date": "2026-12-18",
+      "slot": "bmo",
+      "mcap_b": 39.6,
+      "eps_est": 0.22,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "DRI",
+      "company": "Darden Restaurants, Inc.",
+      "date": "2026-12-18",
+      "slot": "bmo",
+      "mcap_b": 26.2,
+      "eps_est": 2.25,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [],
+    "small": 5
+   },
+   "amc": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "tns": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "events": [
+    {
+     "date": "2026-12-18",
+     "time": "10:00",
+     "title": "미시간대 소비심리 (Dec)",
+     "importance": 1,
+     "key": "소비심리",
+     "country": "US",
+     "tz": "ET"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "",
+     "title": "일본은행 금리 결정",
+     "importance": 2,
+     "country": "JP",
+     "tz": "KST",
+     "category": "통화정책",
+     "key": ""
+    }
+   ],
+   "checks": []
+  }
+ ],
+ "later": {
+  "start": "2026-12-21",
+  "end": "2027-01-01",
+  "days": [
+   {
+    "date": "2026-12-22",
+    "dow": "화",
+    "events": [
+     "10:00 컨퍼런스보드 소비자신뢰 (Dec)"
+    ],
+    "earnings": []
+   },
+   {
+    "date": "2026-12-23",
+    "dow": "수",
+    "events": [
+     "08:30 PCE 물가 (Nov)",
+     "08:30 GDP 확정치 (Q3)"
+    ],
+    "earnings": []
+   }
+  ],
+  "min_mcap_b": 100
+ },
+ "filters": {
+  "min_mcap_b": 8,
+  "per_slot": 6,
+  "watchlist": 33,
+  "logo_url": "https://financialmodelingprep.com/image-stock/{ticker}.png"
+ },
+ "generated_at": "2026-12-12T21:23+09:00"
+}
