@@ -114,7 +114,7 @@
       "company": "Jabil Inc.",
       "date": "2026-12-16",
       "slot": "bmo",
-      "mcap_b": 24.0,
+      "mcap_b": 23.9,
       "eps_est": 4.05,
       "eps_act": null,
       "surprise": null,
@@ -236,7 +236,7 @@
       "date": "2026-12-17",
       "slot": "amc",
       "mcap_b": 858.9,
-      "eps_est": 38.29,
+      "eps_est": 38.32,
       "eps_act": null,
       "surprise": null,
       "watch": true
@@ -363,8 +363,8 @@
     "date": "2026-12-23",
     "dow": "수",
     "events": [
-     "08:30 PCE 물가 (Nov)",
-     "08:30 GDP 확정치 (Q3)"
+     "08:30 GDP 확정치 (Q3)",
+     "08:30 PCE 물가 (Nov)"
     ],
     "earnings": []
    }
@@ -377,5 +377,5 @@
   "watchlist": 33,
   "logo_url": "https://financialmodelingprep.com/image-stock/{ticker}.png"
  },
- "generated_at": "2026-12-12T21:23+09:00"
+ "generated_at": "2026-12-14T18:45+09:00"
 }
