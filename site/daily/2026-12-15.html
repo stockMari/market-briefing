@@ -1,0 +1,2098 @@
+
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Market Briefing 2026-12-15</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: one 1120px reading column; sticky header with Daily/Weekly tabs;
+   each data block is a white panel on a cool-grey page, numbers set in mono. */
+:root {
+  --bg: #f2f4f7;
+  --surface: #ffffff;
+  --surface-2: #f6f7f9;
+  --ink: #111722;
+  --ink-2: #465063;
+  --muted: #737d8f;
+  --line: #e0e4ea;
+  --accent: #9a5b00;
+  --accent-soft: #fff1d6;
+  --accent-line: #f0c77a;
+  --up: #c92a35;
+  --down: #1d5bbf;
+  --up-fill: #e34948;
+  --down-fill: #2a78d6;
+  --s-foreign: #0f9d9a;
+  --s-inst: #6250d6;
+  --s-kospi: #465063;
+  --s-kosdaq: #c98500;
+  --v-together: #1baf7a;
+  --v-leader: #6250d6;
+  --v-solo: #e87ba4;
+  --v-mixed: #b3bac6;
+  --font-sans: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --radius: 10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e1116; --surface: #161a21; --surface-2: #1c2129; --ink: #e8ecf2; --ink-2: #b3bbc7;
+    --muted: #8a93a3; --line: #2a303a; --accent: #e3a43c; --accent-soft: #33270f; --accent-line: #6b4f1c;
+    --up: #f27474; --down: #6aa3f5; --up-fill: #e66767; --down-fill: #3987e5;
+    --s-foreign: #16a19c; --s-inst: #9085e9; --s-kospi: #b3bbc7; --s-kosdaq: #e3a43c;
+    --v-together: #199e70; --v-leader: #9085e9; --v-solo: #d55181; --v-mixed: #5d6574;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e1116; --surface: #161a21; --surface-2: #1c2129; --ink: #e8ecf2; --ink-2: #b3bbc7;
+  --muted: #8a93a3; --line: #2a303a; --accent: #e3a43c; --accent-soft: #33270f; --accent-line: #6b4f1c;
+  --up: #f27474; --down: #6aa3f5; --up-fill: #e66767; --down-fill: #3987e5;
+  --s-foreign: #16a19c; --s-inst: #9085e9; --s-kospi: #b3bbc7; --s-kosdaq: #e3a43c;
+  --v-together: #199e70; --v-leader: #9085e9; --v-solo: #d55181; --v-mixed: #5d6574;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: var(--font-sans); font-size: 15px; line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.mono, .num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.up { color: var(--up); } .down { color: var(--down); } .flat { color: var(--muted); }
+
+.wrap {
+  max-width: 1120px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+
+/* ── header ── */
+body::before {
+  content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px);
+  z-index: 10; background: var(--surface);
+}
+.site-head {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 9;
+  background: var(--surface); border-bottom: 1px solid var(--line);
+}
+.site-head .wrap { display: flex; align-items: center; gap: 16px; padding-block: 10px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; margin-right: auto; }
+.brand svg { flex: none; }
+.brand b { font-weight: 700; font-size: 16px; letter-spacing: -0.01em; }
+.brand small { color: var(--muted); font-size: 12px; }
+@media (max-width: 600px) { .tabs { max-width: 100%; overflow-x: auto; scrollbar-width: none; } .tabs::-webkit-scrollbar { display: none; } }
+.tabs a, .tabs span { white-space: nowrap; }
+.tabs { display: inline-flex; background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 3px; }
+.tabs a, .tabs span {
+  font-size: 13px; font-weight: 600; padding: 5px 14px; border-radius: 6px; text-decoration: none; color: var(--ink-2);
+}
+.tabs a:hover { color: var(--ink); }
+.tabs .on { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(0,0,0,.08), inset 0 -2px 0 var(--accent); }
+.tabs .off { color: var(--muted); opacity: .6; cursor: not-allowed; }
+.head-link { font-size: 13px; color: var(--ink-2); text-decoration: none; }
+.head-link:hover { color: var(--ink); text-decoration: underline; }
+
+.sample-bar { background: var(--accent-soft); border-bottom: 1px solid var(--accent-line); color: var(--ink); font-size: 13px; }
+.sample-bar .wrap { padding-block: 8px; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.sample-bar b { color: var(--accent); }
+
+/* ── hero ── */
+.hero .wrap { padding-block: 28px 8px; display: grid; gap: 10px; }
+.eyebrow { font-family: var(--font-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.eyebrow b { color: var(--accent); font-weight: 500; }
+.hero h1 { margin: 0; font-size: clamp(28px, 5vw, 40px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.15; text-wrap: balance; }
+.period { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; color: var(--ink-2); font-size: 14px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; font-size: 12px; padding: 3px 9px;
+  border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink-2); white-space: nowrap;
+}
+.chip.warn { border-color: var(--accent-line); background: var(--accent-soft); color: var(--ink); }
+.toc { display: flex; gap: 6px; overflow-x: auto; padding-block: 6px 2px; scrollbar-width: none; }
+.toc::-webkit-scrollbar { display: none; }
+.toc a { font-size: 13px; text-decoration: none; padding: 5px 11px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); color: var(--ink-2); white-space: nowrap; }
+.toc a:hover { color: var(--ink); border-color: var(--muted); }
+
+/* ── panels ── */
+main .wrap { display: grid; gap: 16px; padding-block: 16px 40px; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; min-width: 0; }
+.panel-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 8px 16px; margin-bottom: 14px; }
+.panel-head h2 { margin: 0; font-size: 19px; font-weight: 700; letter-spacing: -0.01em; text-wrap: balance; }
+.panel-head .kicker { display: block; font-family: var(--font-mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
+.note { font-size: 12.5px; color: var(--muted); }
+.grid-2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; }
+.grid-2 > * { min-width: 0; }
+@media (max-width: 760px) { .grid-2 { grid-template-columns: minmax(0, 1fr); } .panel { padding: 16px; } }
+.sub { font-size: 14px; font-weight: 700; margin: 0 0 8px; display: flex; gap: 8px; align-items: baseline; }
+.sub .note { font-weight: 400; }
+
+.chart { width: 100%; height: 300px; }
+.chart.tall { height: var(--h, 520px); }
+.chart.short { height: 240px; }
+
+/* segmented control */
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; padding: 2px; background: var(--surface-2); }
+.seg button {
+  font: inherit; font-size: 12.5px; font-weight: 600; border: 0; background: transparent; color: var(--ink-2);
+  padding: 4px 12px; border-radius: 6px; cursor: pointer;
+}
+.seg button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+
+/* summary */
+.summary { border-style: dashed; background: transparent; }
+.summary ol { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+.placeholder { color: var(--muted); font-size: 14px; margin: 0; }
+
+/* tables */
+.tbl-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th { font-size: 12px; font-weight: 600; color: var(--muted); text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+td { padding: 9px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+th.r, td.r { text-align: right; }
+td.num { font-size: 13.5px; }
+tr.group td { background: var(--surface-2); font-size: 12px; font-weight: 600; color: var(--ink-2); padding-block: 5px; }
+.code { font-family: var(--font-mono); font-size: 11.5px; color: var(--muted); }
+.mkt { font-size: 10.5px; font-weight: 600; letter-spacing: .02em; padding: 1px 5px; border-radius: 4px; border: 1px solid var(--line); color: var(--ink-2); vertical-align: 1px; }
+.stock { display: inline-flex; align-items: baseline; gap: 6px; }
+.stock b { font-weight: 600; }
+
+/* top/bottom 5 */
+.rank5 { display: grid; gap: 14px; grid-template-columns: 1fr 1fr; }
+@media (max-width: 420px) { .rank5 { grid-template-columns: 1fr; } }
+.rank5 ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.rank5 li { display: flex; justify-content: space-between; gap: 8px; font-size: 14px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.rank5 li:last-child { border-bottom: 0; }
+.rank5 li span:first-child { color: var(--ink-2); }
+.rank5 h3 { margin: 0 0 4px; font-size: 12px; color: var(--muted); font-weight: 600; letter-spacing: .02em; }
+
+/* verdict chips & legend */
+.vchip { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: var(--ink); }
+.vchip i, .legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; flex: none; }
+.k-together { background: var(--v-together); } .k-leader { background: var(--v-leader); }
+.k-solo { background: var(--v-solo); } .k-mixed { background: var(--v-mixed); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12.5px; color: var(--ink-2); margin-bottom: 8px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.criteria { font-size: 12.5px; color: var(--ink-2); background: var(--surface-2); border-radius: 8px; padding: 10px 12px; margin-top: 12px; line-height: 1.6; }
+.criteria code { font-family: var(--font-mono); font-size: 12px; color: var(--ink); }
+
+.sector-groups { display: grid; gap: 14px; margin-top: 16px; }
+.sgroup { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.sgroup summary {
+  list-style: none; cursor: pointer; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px;
+  padding: 10px 12px; background: var(--surface-2);
+}
+.sgroup summary::-webkit-details-marker { display: none; }
+.sgroup summary::before { content: "▸"; color: var(--muted); font-size: 12px; transition: transform .15s; }
+.sgroup[open] summary::before { transform: rotate(90deg); }
+.sgroup summary b { font-size: 15px; }
+.sgroup summary .cnt { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
+.sgroup summary .rates { margin-left: auto; font-size: 12.5px; color: var(--ink-2); display: flex; gap: 10px; }
+
+table.fixed { table-layout: fixed; min-width: 600px; }
+table.fixed col.c-name { width: 34%; }
+table.fixed col.c-v { width: 15%; }
+table.fixed col.c-verdict { width: 21%; }
+table.fixed td:first-child { white-space: normal; }
+
+@media (max-width: 480px) { .hide-sm { display: none; } }
+
+/* top buyers */
+tr.both td { background: var(--accent-soft); }
+tr.both td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
+.badge-both { font-size: 10.5px; font-weight: 700; color: var(--accent); border: 1px solid var(--accent-line); border-radius: 4px; padding: 0 4px; margin-left: 4px; }
+.both-line { font-size: 13.5px; margin: 0 0 14px; padding: 10px 12px; border-radius: 8px; background: var(--accent-soft); border: 1px solid var(--accent-line); }
+.both-line b { color: var(--accent); }
+
+/* liquidity assets */
+.asset-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 860px) { .asset-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.asset { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; display: grid; gap: 2px; min-width: 0; }
+.asset-top { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; flex-direction: row-reverse; }
+.asset-top b { font-size: 14px; }
+.asset-val { font-size: 18px; font-weight: 600; }
+.asset .spark { margin-top: 4px; max-width: 100%; }
+
+/* intraday */
+.intraday { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
+.intraday-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 16px; }
+.ix-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.ix-chips button, .ix-btn {
+  font: inherit; font-size: 12.5px; font-weight: 600; cursor: pointer; color: var(--ink-2);
+  background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px;
+}
+.ix-chips button:hover, .ix-btn:hover { color: var(--ink); border-color: var(--muted); }
+.ix-chips button[aria-pressed="true"] { color: var(--ink); border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.ix-btn { font-size: 14px; font-weight: 700; color: var(--ink); padding: 2px 10px; }
+#c-intraday { height: 320px; }
+
+/* nasdaq */
+.tk { font-family: var(--font-mono); font-weight: 600; font-size: 13.5px; }
+.co { font-size: 12px; color: var(--muted); }
+.badge-high { font-size: 10.5px; font-weight: 700; color: var(--up); border: 1px solid currentColor; border-radius: 4px; padding: 0 4px; margin-left: 6px; vertical-align: 1px; }
+.badge-small { font-size: 10.5px; font-weight: 600; color: var(--ink-2); background: var(--surface-2); border: 1px dashed var(--muted); border-radius: 4px; padding: 0 4px; margin-left: 6px; vertical-align: 1px; }
+.legend .k-big { background: var(--up-fill); }
+.legend .k-small { background: transparent; border: 1.5px dashed var(--up-fill); box-sizing: border-box; }
+.us-table td { vertical-align: middle; }
+.us-table td:nth-child(2) { white-space: normal; min-width: 170px; }
+.spark { display: block; }
+table.fixed col.c-spark { width: 110px; }
+table.us-fixed col.c-name { width: 40%; }
+.us-highs-title { margin-top: 22px; }
+
+/* upcoming events */
+.cal-days { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.cal-day { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.cal-day:last-child { border-bottom: 0; }
+.cal-date { display: flex; flex-direction: column; line-height: 1.25; }
+.cal-date b { font-size: 15px; }
+.cal-date span { font-size: 12px; color: var(--muted); }
+.cal-events { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; min-width: 0; }
+.cal-events li { display: grid; grid-template-columns: 10px 42px 30px minmax(0, 1fr); align-items: baseline; gap: 2px 8px; font-size: 14px; }
+.cal-time { font-size: 12.5px; color: var(--ink-2); }
+.ctry { font-family: var(--font-mono); font-size: 10.5px; font-weight: 500; color: var(--ink-2); border: 1px solid var(--line); border-radius: 4px; text-align: center; padding: 0 2px; }
+.cal-title { min-width: 0; }
+.cal-cat { grid-column: 4; font-size: 11.5px; color: var(--muted); margin-top: -2px; }
+.dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; align-self: center; box-sizing: border-box; }
+.imp-3 .dot, .dot.d3 { background: var(--accent); }
+.imp-2 .dot, .dot.d2 { border: 2px solid var(--accent); }
+.imp-1 .dot, .dot.d1 { border: 1px solid var(--muted); }
+.imp-3 .cal-title { font-weight: 700; }
+.imp-1 .cal-title { color: var(--ink-2); }
+.cal-legend { margin: 12px 0 0; align-items: center; }
+.cal-legend i.dot { width: 8px; height: 8px; border-radius: 50%; }
+.cal-legend span.note { display: block; flex-basis: 100%; }
+.cal-legend code { font-family: var(--font-mono); font-size: 12px; color: var(--ink); }
+
+/* earnings calendar */
+.headline-bar { margin: 0; padding: 12px 16px; border-radius: var(--radius); background: var(--ink); color: var(--surface); font-weight: 700; font-size: 15.5px; text-wrap: balance; }
+.ecal { display: grid; gap: 12px; }
+.eday { display: grid; gap: 8px; }
+@media (min-width: 1000px) {
+  .ecal { grid-template-columns: repeat(5, minmax(0, 1fr)); column-gap: 10px; row-gap: 10px; }
+  .eday { display: contents; }
+  .eday > * { grid-column: var(--col); min-width: 0; }
+  .eday-head { grid-row: 1; } .eday-bmo { grid-row: 2; } .eday-amc { grid-row: 3; } .eday-ev { grid-row: 4; }
+}
+.eday-head { background: var(--ink); color: var(--surface); border-radius: var(--radius); padding: 12px 14px; display: grid; gap: 2px; }
+.eday-head b { font-size: 18px; }
+.eday-head span { font-size: 13px; opacity: .85; }
+.ebar { display: block; height: 4px; border-radius: 2px; background: color-mix(in srgb, var(--surface) 25%, transparent); margin-top: 6px; overflow: hidden; }
+.ebar i { display: block; height: 100%; background: var(--accent); border-radius: 2px; }
+.eslot { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; display: grid; gap: 8px; align-content: start; }
+.eslot h3 { margin: 0; font-size: 14px; display: inline-flex; align-items: center; gap: 6px; }
+.eslot-head { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+.tiles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 6px; }
+.tile { display: grid; justify-items: center; gap: 3px; padding: 8px 4px 6px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); min-width: 0; }
+.tile.watch { border: 2px solid var(--accent); padding: 7px 3px 5px; }
+.tile .tk { font-size: 12.5px; }
+/* 로고가 오기 전·실패했을 때는 첫 글자가 보이고, 로고가 오면 그 위를 덮음 */
+.logo { position: relative; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 6px; overflow: hidden; background: var(--surface-2); }
+.logo::before { content: attr(data-l); font-family: var(--font-mono); font-weight: 600; font-size: 13px; color: var(--ink-2); }
+.logo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #fff; }
+.sur { font-family: var(--font-mono); font-size: 10.5px; }
+.empty-s { margin: 0; font-size: 13px; color: var(--muted); }
+.emore summary { cursor: pointer; font-size: 12.5px; color: var(--ink-2); }
+.emore p { margin: 6px 0 0; font-family: var(--font-mono); font-size: 12px; color: var(--ink-2); line-height: 1.7; word-break: break-word; }
+.esmall { margin: 0; }
+.echecks { list-style: none; margin: 0; padding: 0; display: grid; gap: 5px; font-size: 13px; }
+.echecks .ev { font-weight: 600; }
+.echecks .ev.imp-3 { color: var(--accent); }
+.echecks .ck .tk { font-size: 12px; }
+.legend .k-watch { background: transparent; border: 2px solid var(--accent); box-sizing: border-box; }
+.ecal-legend { margin: 12px 0 0; }
+.ecal-legend code { font-family: var(--font-mono); font-size: 12px; }
+.later { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.later li { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+.later li:last-child { border-bottom: 0; }
+
+/* buyback */
+.bb-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 700px) { .bb-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.bb-stats > div { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; display: grid; gap: 2px; }
+.bb-stats b { font-size: 22px; }
+.bb-table td { vertical-align: middle; }
+.bb-table td:first-child { white-space: normal; min-width: 180px; }
+.bb-table a { text-decoration: none; }
+.bb-table a:hover { text-decoration: underline; }
+.pbar { width: 120px; height: 6px; border-radius: 3px; background: var(--surface-2); border: 1px solid var(--line); overflow: hidden; }
+.pbar i { display: block; height: 100%; background: var(--muted); }
+.pbar.acc i { background: var(--accent); }
+.bst { font-size: 12px; font-weight: 600; padding: 1px 7px; border-radius: 999px; border: 1px solid var(--line); white-space: nowrap; }
+.st-진행중 { color: var(--accent); border-color: var(--accent-line); background: var(--accent-soft); }
+.st-완료, .st-기간종료, .st-해지 { color: var(--muted); }
+.bb-note { margin: 12px 0 0; line-height: 1.7; }
+.bb-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: 14px; }
+.bb-list a { text-decoration: none; } .bb-list a:hover { text-decoration: underline; }
+
+/* kr earnings */
+.kr-table td:first-child { white-space: normal; min-width: 130px; }
+.kr-table a { text-decoration: none; } .kr-table a:hover { text-decoration: underline; }
+.flag { font-size: 11.5px; font-weight: 700; padding: 0 5px; border-radius: 4px; border: 1px solid currentColor; white-space: nowrap; }
+.later a { text-decoration: none; } .later a:hover { text-decoration: underline; }
+
+/* archive */
+.archive { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+@media (max-width: 760px) { .archive { grid-template-columns: 1fr; } }
+.archive ul { list-style: none; margin: 0; padding: 0; }
+.archive li a, .archive li .cur {
+  display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: baseline;
+  padding: 10px 6px; border-bottom: 1px solid var(--line); text-decoration: none;
+}
+.archive li a:hover { background: var(--surface-2); }
+.archive li .cur { background: var(--accent-soft); border-radius: 6px; }
+.archive .lbl { font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); }
+.archive .ttl { font-weight: 600; font-size: 14px; }
+.archive .ttl small { font-weight: 400; color: var(--muted); margin-left: 6px; }
+.empty { color: var(--muted); font-size: 13.5px; padding: 12px 6px; border: 1px dashed var(--line); border-radius: 8px; }
+
+.site-foot { color: var(--muted); font-size: 12.5px; }
+.site-foot .wrap { padding-block: 0 32px; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Market Briefing 첫 화면">
+      <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
+        <rect x="0.5" y="0.5" width="25" height="25" rx="6" fill="var(--ink)"/>
+        <line x1="8" y1="6" x2="8" y2="20" stroke="var(--surface)" stroke-width="1.5"/>
+        <rect x="5.5" y="9" width="5" height="7" rx="1" fill="var(--up-fill)"/>
+        <line x1="18" y1="5" x2="18" y2="19" stroke="var(--surface)" stroke-width="1.5"/>
+        <rect x="15.5" y="8" width="5" height="8" rx="1" fill="var(--down-fill)"/>
+      </svg>
+      <span><b>Market Briefing</b> <small>마켓 브리핑</small></span>
+    </a>
+    <nav class="tabs" aria-label="리포트 종류"><span class="on" aria-current="page">Daily</span><a href="../weekly/2026-W50.html">Weekly</a><a href="../earnings/2026-W51.html">미국 실적</a><a href="../kr_earnings/index.html">국내 실적</a><a href="../buyback/index.html">자사주</a>
+    </nav>
+    <a class="head-link" href="#archive">지난 리포트</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow"><b>Daily Briefing</b> · 2026-12-15</div>
+    <h1>12월 15일(화) 마켓 브리핑</h1>
+    <div class="period">
+      <span>전일 종가 <b class="mono">12/14</b> → 당일 종가 <b class="mono">12/15</b> 기준</span>
+    </div>
+    <nav class="toc" aria-label="목차">
+      <a href="#indices">주요 지수</a><a href="#assets">유동성 지표</a><a href="#flows">투자자 수급</a><a href="#sectors">업종</a>
+      <a href="#highs">52주 신고가·신저가</a><a href="#buyers">순매수 상위</a><a href="#credit">신용잔고</a><a href="#nasdaq">나스닥 신고가·급등</a>
+    </nav>
+  </div>
+</section>
+
+<main>
+<div class="wrap">
+
+  <section class="panel summary" aria-labelledby="h-summary">
+    <div class="panel-head"><h2 id="h-summary">당일 시장 요약</h2><span class="note">데이터 자동 작성</span></div>
+    <ol><li>KOSPI 2.36% 급락(5,010), KOSDAQ 0.86% 상승 · 해외 다우 -0.91%, 대만가권 -2.50%</li><li>KOSPI 외국인 2.8조 순매도, 기관 2,974억 순매수 · 외국인 8거래일 연속 순매도</li><li>업종 강세 의료·정밀기기 +5.48%, 약세 제약 -5.09% · 52주 신고가 15개(화학 5개 최다)</li></ol>
+  </section>
+
+  <!-- 1. 주요 지수 -->
+  <section class="panel" id="indices" aria-labelledby="h-indices">
+    <div class="panel-head">
+      <div><span class="kicker">Indices</span><h2 id="h-indices">주요 지수 등락률</h2></div>
+      <span class="note">전 거래일 종가 대비</span>
+    </div>
+    <div class="grid-2">
+      <div class="chart" id="c-indices" role="img" aria-label="주요 지수 등락률 막대그래프"></div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>지수</th><th class="r">종가</th><th class="r hide-sm">등락</th><th class="r">등락률</th><th class="r">비교 구간</th></tr></thead>
+          <tbody>
+            <tr class="group"><td colspan="5">한국</td></tr>
+            <tr>
+              <td><button type="button" class="ix-btn" data-ix="KOSPI" aria-controls="intraday">KOSPI</button></td>
+              <td class="r num">5,010.04</td>
+              <td class="r num hide-sm down">-121.20</td>
+              <td class="r num down"><b>-2.36%</b></td>
+              <td class="r num note">12/14→12/15</td>
+            </tr>
+            <tr>
+              <td><button type="button" class="ix-btn" data-ix="KOSDAQ" aria-controls="intraday">KOSDAQ</button></td>
+              <td class="r num">740.52</td>
+              <td class="r num hide-sm up">+6.35</td>
+              <td class="r num up"><b>+0.86%</b></td>
+              <td class="r num note">12/14→12/15</td>
+            </tr>
+            <tr class="group"><td colspan="5">미국</td></tr>
+            <tr>
+              <td><button type="button" class="ix-btn" data-ix="다우" aria-controls="intraday">다우</button></td>
+              <td class="r num">48,060.60</td>
+              <td class="r num hide-sm down">-438.95</td>
+              <td class="r num down"><b>-0.91%</b></td>
+              <td class="r num note">12/14→12/15</td>
+            </tr>
+            <tr>
+              <td><button type="button" class="ix-btn" data-ix="나스닥" aria-controls="intraday">나스닥</button></td>
+              <td class="r num">23,294.04</td>
+              <td class="r num hide-sm down">-14.71</td>
+              <td class="r num down"><b>-0.06%</b></td>
+              <td class="r num note">12/14→12/15</td>
+            </tr>
+            <tr>
+              <td><button type="button" class="ix-btn" data-ix="S&amp;P500" aria-controls="intraday">S&amp;P500</button></td>
+              <td class="r num">6,951.86</td>
+              <td class="r num hide-sm down">-32.72</td>
+              <td class="r num down"><b>-0.47%</b></td>
+              <td class="r num note">12/14→12/15</td>
+            </tr>
+            <tr class="group"><td colspan="5">아시아</td></tr>
+            <tr>
+              <td><button type="button" class="ix-btn" data-ix="닛케이225" aria-controls="intraday">닛케이225</button></td>
+              <td class="r num">58,209.17</td>
+              <td class="r num hide-sm down">-474.39</td>
+              <td class="r num down"><b>-0.81%</b></td>
+              <td class="r num note">12/14→12/15</td>
+            </tr>
+            <tr>
+              <td><button type="button" class="ix-btn" data-ix="상해종합" aria-controls="intraday">상해종합</button></td>
+              <td class="r num">3,627.56</td>
+              <td class="r num hide-sm down">-5.02</td>
+              <td class="r num down"><b>-0.14%</b></td>
+              <td class="r num note">12/14→12/15</td>
+            </tr>
+            <tr>
+              <td><button type="button" class="ix-btn" data-ix="대만가권" aria-controls="intraday">대만가권</button></td>
+              <td class="r num">36,102.06</td>
+              <td class="r num hide-sm down">-926.11</td>
+              <td class="r num down"><b>-2.50%</b></td>
+              <td class="r num note">12/14→12/15</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="intraday" id="intraday">
+      <div class="intraday-head">
+        <h3 class="sub"><span id="intra-name">KOSPI</span> 30분봉
+          <span class="note" id="intra-tz">한국 시간</span></h3>
+        <div class="ix-chips" role="group" aria-label="장중 차트 지수 선택"><button type="button" data-ix="KOSPI" aria-pressed="true">KOSPI</button><button type="button" data-ix="KOSDAQ" aria-pressed="false">KOSDAQ</button><button type="button" data-ix="다우" aria-pressed="false">다우</button><button type="button" data-ix="나스닥" aria-pressed="false">나스닥</button><button type="button" data-ix="S&amp;P500" aria-pressed="false">S&amp;P500</button><button type="button" data-ix="닛케이225" aria-pressed="false">닛케이225</button><button type="button" data-ix="상해종합" aria-pressed="false">상해종합</button><button type="button" data-ix="대만가권" aria-pressed="false">대만가권</button>
+        </div>
+      </div>
+      <div class="chart" id="c-intraday" role="img" aria-label="지수 장중 캔들 차트"></div>
+      <p class="note">표의 지수 이름이나 막대를 눌러도 바뀝니다. 점선은 전일 종가, 시간은 각 시장 현지 시간입니다.</p>
+    </div>
+  </section>
+  <!-- 1-2. 유동성 지표 -->
+  <section class="panel" id="assets" aria-labelledby="h-assets">
+    <div class="panel-head">
+      <div><span class="kicker">Liquidity</span><h2 id="h-assets">유동성 지표</h2></div>
+      <span class="note">전일 대비 · 그래프는 최근 3개월</span>
+    </div>
+    <div class="asset-grid">
+      <div class="asset">
+        <div class="asset-top"><span class="note">암호화폐</span><b>비트코인</b></div>
+        <div class="asset-val num">$44,951.79
+        </div>
+        <div class="num"><b class="down">-1.63%</b>
+        </div>
+        <svg class="spark" viewBox="0 0 140 30" width="140" height="30" role="img" aria-label="최근 60거래일 -44.8%"><title>최근 60거래일 -44.8%</title><polyline points="2.0,3.7 4.3,3.3 6.6,3.4 8.9,2.7 11.2,2.0 13.5,3.7 15.8,3.9 18.1,4.0 20.4,4.5 22.7,4.5 25.1,4.0 27.4,3.7 29.7,6.0 32.0,6.3 34.3,6.2 36.6,5.7 38.9,6.7 41.2,6.2 43.5,4.3 45.8,7.1 48.1,7.2 50.4,7.2 52.7,8.0 55.0,7.6 57.3,8.5 59.6,8.4 61.9,10.0 64.2,12.0 66.5,14.6 68.8,13.9 71.2,14.1 73.5,14.1 75.8,15.3 78.1,16.0 80.4,18.0 82.7,17.2 85.0,16.5 87.3,16.5 89.6,17.4 91.9,17.0 94.2,16.9 96.5,17.3 98.8,17.7 101.1,17.3 103.4,17.5 105.7,17.5 108.0,17.9 110.3,21.8 112.6,26.5 114.9,28.0 117.3,25.8 119.6,25.2 121.9,25.3 124.2,23.3 126.5,25.6 128.8,25.5 131.1,25.1 133.4,25.1 135.7,26.3 138.0,26.8" fill="none" stroke="var(--down-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="138.0" cy="26.8" r="2.2" fill="var(--down-fill)"/></svg>
+      </div>
+      <div class="asset">
+        <div class="asset-top"><span class="note">암호화폐</span><b>이더리움</b></div>
+        <div class="asset-val num">$1,380.32
+        </div>
+        <div class="num"><b class="down">-0.23%</b>
+        </div>
+        <svg class="spark" viewBox="0 0 140 30" width="140" height="30" role="img" aria-label="최근 60거래일 -42.5%"><title>최근 60거래일 -42.5%</title><polyline points="2.0,3.6 4.3,3.4 6.6,3.5 8.9,2.5 11.2,2.0 13.5,3.9 15.8,4.0 18.1,4.6 20.4,5.3 22.7,5.4 25.1,4.8 27.4,4.6 29.7,7.0 32.0,7.2 34.3,7.0 36.6,6.5 38.9,7.0 41.2,6.5 43.5,3.1 45.8,7.4 48.1,7.4 50.4,7.3 52.7,10.0 55.0,9.7 57.3,11.6 59.6,11.4 61.9,12.3 64.2,14.4 66.5,18.0 68.8,16.5 71.2,16.8 73.5,16.7 75.8,17.8 78.1,18.3 80.4,21.4 82.7,19.9 85.0,19.1 87.3,19.3 89.6,20.0 91.9,19.7 94.2,19.8 96.5,20.4 98.8,20.8 101.1,20.6 103.4,20.4 105.7,20.4 108.0,20.8 110.3,21.6 112.6,26.1 114.9,28.0 117.3,25.6 119.6,25.4 121.9,25.7 124.2,23.9 126.5,25.3 128.8,25.3 131.1,25.0 133.4,24.8 135.7,26.7 138.0,26.8" fill="none" stroke="var(--down-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="138.0" cy="26.8" r="2.2" fill="var(--down-fill)"/></svg>
+      </div>
+      <div class="asset">
+        <div class="asset-top"><span class="note">귀금속</span><b>금</b></div>
+        <div class="asset-val num">$3,708.20
+        </div>
+        <div class="num"><b class="up">+0.50%</b>
+        </div>
+        <svg class="spark" viewBox="0 0 140 30" width="140" height="30" role="img" aria-label="최근 60거래일 -14.1%"><title>최근 60거래일 -14.1%</title><polyline points="2.0,2.1 4.3,2.7 6.6,2.0 8.9,6.9 11.2,6.6 13.5,6.3 15.8,5.8 18.1,7.1 20.4,7.3 22.7,6.3 25.1,7.8 27.4,7.3 29.7,5.4 32.0,6.2 34.3,6.6 36.6,8.9 38.9,6.9 41.2,6.5 43.5,7.2 45.8,7.8 48.1,7.5 50.4,10.4 52.7,12.1 55.0,11.1 57.3,10.0 59.6,10.7 61.9,11.4 64.2,15.6 66.5,13.3 68.8,14.3 71.2,10.0 73.5,8.7 75.8,9.9 78.1,8.7 80.4,11.4 82.7,12.3 85.0,16.1 87.3,16.0 89.6,17.1 91.9,16.7 94.2,20.7 96.5,22.5 98.8,28.0 101.1,23.6 103.4,26.5 105.7,27.3 108.0,24.0 110.3,23.1 112.6,24.4 114.9,22.7 117.3,19.8 119.6,19.4 121.9,19.3 124.2,18.9 126.5,18.8 128.8,20.6 131.1,20.6 133.4,21.3 135.7,22.4 138.0,21.8" fill="none" stroke="var(--down-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="138.0" cy="21.8" r="2.2" fill="var(--down-fill)"/></svg>
+      </div>
+      <div class="asset">
+        <div class="asset-top"><span class="note">귀금속</span><b>은</b></div>
+        <div class="asset-val num">$42.90
+        </div>
+        <div class="num"><b class="up">+2.80%</b>
+        </div>
+        <svg class="spark" viewBox="0 0 140 30" width="140" height="30" role="img" aria-label="최근 60거래일 -33.4%"><title>최근 60거래일 -33.4%</title><polyline points="2.0,2.0 4.3,3.0 6.6,2.1 8.9,5.4 11.2,6.0 13.5,6.6 15.8,5.9 18.1,6.7 20.4,5.8 22.7,5.4 25.1,6.8 27.4,7.7 29.7,6.0 32.0,6.5 34.3,7.6 36.6,11.4 38.9,10.1 41.2,9.9 43.5,9.9 45.8,9.1 48.1,9.4 50.4,12.3 52.7,13.4 55.0,13.0 57.3,12.8 59.6,13.7 61.9,15.0 64.2,18.3 66.5,16.6 68.8,17.8 71.2,15.1 73.5,15.0 75.8,15.4 78.1,14.6 80.4,16.2 82.7,15.4 85.0,17.4 87.3,18.4 89.6,20.8 91.9,20.3 94.2,22.7 96.5,23.4 98.8,26.9 101.1,24.7 103.4,27.2 105.7,28.0 108.0,24.7 110.3,24.9 112.6,25.1 114.9,23.5 117.3,21.7 119.6,22.0 121.9,23.1 124.2,22.8 126.5,22.2 128.8,23.9 131.1,24.5 133.4,24.5 135.7,26.2 138.0,25.0" fill="none" stroke="var(--down-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="138.0" cy="25.0" r="2.2" fill="var(--down-fill)"/></svg>
+      </div>
+      <div class="asset">
+        <div class="asset-top"><span class="note">달러·금리</span><b>달러인덱스</b></div>
+        <div class="asset-val num">105.93
+        </div>
+        <div class="num"><b class="up">+0.01%</b>
+        </div>
+        <svg class="spark" viewBox="0 0 140 30" width="140" height="30" role="img" aria-label="최근 60거래일 +4.8%"><title>최근 60거래일 +4.8%</title><polyline points="2.0,27.3 4.3,26.3 6.6,28.0 8.9,26.8 11.2,25.9 13.5,25.5 15.8,22.1 18.1,23.0 20.4,21.7 22.7,23.5 25.1,21.3 27.4,21.9 29.7,21.5 32.0,19.6 34.3,21.7 36.6,19.7 38.9,22.6 41.2,23.4 43.5,22.7 45.8,24.0 48.1,23.8 50.4,24.6 52.7,23.6 55.0,22.8 57.3,20.9 59.6,21.6 61.9,22.4 64.2,23.2 66.5,23.9 68.8,23.3 71.2,25.2 73.5,25.0 75.8,21.0 78.1,24.4 80.4,21.4 82.7,17.8 85.0,16.5 87.3,15.2 89.6,14.5 91.9,14.8 94.2,12.8 96.5,12.6 98.8,13.1 101.1,10.4 103.4,13.1 105.7,13.8 108.0,12.1 110.3,10.1 112.6,8.3 114.9,7.7 117.3,6.7 119.6,7.4 121.9,8.8 124.2,8.2 126.5,8.7 128.8,3.4 131.1,4.2 133.4,4.3 135.7,2.0 138.0,2.0" fill="none" stroke="var(--up-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="138.0" cy="2.0" r="2.2" fill="var(--up-fill)"/></svg>
+      </div>
+      <div class="asset">
+        <div class="asset-top"><span class="note">달러·금리</span><b>원/달러</b></div>
+        <div class="asset-val num">1,340.6원
+        </div>
+        <div class="num"><b class="up">+1.31%</b>
+        </div>
+        <svg class="spark" viewBox="0 0 140 30" width="140" height="30" role="img" aria-label="최근 60거래일 -0.7%"><title>최근 60거래일 -0.7%</title><polyline points="2.0,9.9 4.3,4.3 6.6,2.0 8.9,8.0 11.2,5.6 13.5,9.9 15.8,6.9 18.1,5.2 20.4,13.6 22.7,13.0 25.1,14.9 27.4,15.2 29.7,13.4 32.0,14.4 34.3,17.5 36.6,14.6 38.9,15.1 41.2,14.3 43.5,17.9 45.8,19.5 48.1,22.3 50.4,21.5 52.7,21.3 55.0,23.3 57.3,21.9 59.6,20.9 61.9,14.6 64.2,15.7 66.5,21.5 68.8,12.5 71.2,13.4 73.5,14.8 75.8,7.1 78.1,4.2 80.4,13.0 82.7,13.9 85.0,16.5 87.3,17.7 89.6,17.9 91.9,16.8 94.2,18.0 96.5,19.3 98.8,17.2 101.1,12.8 103.4,14.3 105.7,13.5 108.0,13.4 110.3,13.1 112.6,18.8 114.9,22.3 117.3,20.6 119.6,21.5 121.9,25.8 124.2,26.0 126.5,28.0 128.8,25.4 131.1,25.5 133.4,21.4 135.7,22.6 138.0,14.5" fill="none" stroke="var(--down-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="138.0" cy="14.5" r="2.2" fill="var(--down-fill)"/></svg>
+      </div>
+      <div class="asset">
+        <div class="asset-top"><span class="note">달러·금리</span><b>미국 10년물</b></div>
+        <div class="asset-val num">4.86%
+        </div>
+        <div class="num"><b class="flat">+0.0bp</b>
+        </div>
+        <svg class="spark" viewBox="0 0 140 30" width="140" height="30" role="img" aria-label="최근 60거래일 -2.2%"><title>최근 60거래일 -2.2%</title><polyline points="2.0,20.8 4.3,12.8 6.6,10.2 8.9,9.0 11.2,5.9 13.5,5.1 15.8,3.0 18.1,6.1 20.4,3.9 22.7,2.0 25.1,4.3 27.4,3.9 29.7,6.4 32.0,5.7 34.3,5.9 36.6,7.2 38.9,8.6 41.2,14.2 43.5,13.7 45.8,11.6 48.1,12.6 50.4,11.1 52.7,21.6 55.0,19.7 57.3,19.8 59.6,19.4 61.9,16.6 64.2,19.7 66.5,23.0 68.8,24.9 71.2,21.7 73.5,24.9 75.8,28.0 78.1,26.8 80.4,26.5 82.7,20.0 85.0,19.2 87.3,13.4 89.6,10.6 91.9,12.4 94.2,13.4 96.5,15.4 98.8,16.2 101.1,23.9 103.4,23.6 105.7,24.3 108.0,27.4 110.3,22.6 112.6,23.3 114.9,16.1 117.3,14.9 119.6,14.9 121.9,17.9 124.2,18.8 126.5,18.8 128.8,22.5 131.1,23.0 133.4,25.5 135.7,26.8 138.0,26.8" fill="none" stroke="var(--down-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="138.0" cy="26.8" r="2.2" fill="var(--down-fill)"/></svg>
+      </div>
+      <div class="asset">
+        <div class="asset-top"><span class="note">원자재</span><b>WTI 유가</b></div>
+        <div class="asset-val num">$76.20
+        </div>
+        <div class="num"><b class="down">-1.70%</b>
+        </div>
+        <svg class="spark" viewBox="0 0 140 30" width="140" height="30" role="img" aria-label="최근 60거래일 -17.3%"><title>최근 60거래일 -17.3%</title><polyline points="2.0,13.1 4.3,10.9 6.6,12.9 8.9,12.7 11.2,15.7 13.5,14.8 15.8,12.5 18.1,14.1 20.4,15.7 22.7,15.7 25.1,16.8 27.4,13.8 29.7,13.4 32.0,11.7 34.3,11.3 36.6,10.4 38.9,7.7 41.2,4.5 43.5,2.4 45.8,4.2 48.1,8.5 50.4,6.3 52.7,2.8 55.0,4.2 57.3,5.9 59.6,3.2 61.9,4.0 64.2,2.0 66.5,9.1 68.8,9.5 71.2,16.9 73.5,14.7 75.8,14.4 78.1,18.1 80.4,18.8 82.7,18.4 85.0,16.3 87.3,16.5 89.6,19.1 91.9,18.9 94.2,21.4 96.5,21.5 98.8,20.8 101.1,24.3 103.4,22.6 105.7,21.0 108.0,21.6 110.3,22.2 112.6,18.5 114.9,18.0 117.3,20.4 119.6,21.5 121.9,23.0 124.2,22.3 126.5,22.6 128.8,22.7 131.1,27.1 133.4,26.4 135.7,26.8 138.0,28.0" fill="none" stroke="var(--down-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="138.0" cy="28.0" r="2.2" fill="var(--down-fill)"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. 투자자별 수급 -->
+  <section class="panel" id="flows" aria-labelledby="h-flows">
+    <div class="panel-head">
+      <div><span class="kicker">Investor flows</span><h2 id="h-flows">투자자별 수급</h2></div>
+      <span class="note">순매수 금액 · 단위 억원</span>
+    </div>
+    <div class="grid-2">
+      <div>
+        <h3 class="sub">당일 순매수</h3>
+        <div class="chart short" id="c-flows" role="img" aria-label="KOSPI, KOSDAQ 외국인·기관 순매수 막대그래프"></div>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th>시장</th><th class="r">외국인</th><th class="r">기관</th><th class="r">개인</th></tr></thead>
+            <tbody>
+              <tr><td><b>KOSPI</b></td><td class="r num down">-28,082</td><td class="r num up">+2,974</td><td class="r num up">+16,974</td>
+              </tr>
+              <tr><td><b>KOSDAQ</b></td><td class="r num down">-1,340</td><td class="r num up">+1,118</td><td class="r num up">+383</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div>
+        <h3 class="sub" style="justify-content:space-between;flex-wrap:wrap">
+          <span>최근 20거래일 추이</span>
+          <span class="seg" role="group" aria-label="추이 보기 방식">
+            <button type="button" id="flow-cum" aria-pressed="true">누적</button>
+            <button type="button" id="flow-each" aria-pressed="false">일별</button>
+          </span>
+        </h3>
+        <div class="chart short" id="c-flow-kospi" role="img" aria-label="KOSPI 수급 추이"></div>
+        <div class="chart short" id="c-flow-kosdaq" role="img" aria-label="KOSDAQ 수급 추이"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 업종 -->
+  <section class="panel" id="sectors" aria-labelledby="h-sectors">
+    <div class="panel-head">
+      <div><span class="kicker">Sectors</span><h2 id="h-sectors">강세·약세 업종</h2></div>
+      <span class="seg" role="group" aria-label="시장 선택">
+        <button type="button" data-market="KOSPI" aria-pressed="true">KOSPI</button>
+        <button type="button" data-market="KOSDAQ" aria-pressed="false">KOSDAQ</button>
+      </span>
+    </div>
+    <div class="grid-2">
+      <div>
+        <div class="rank5" data-sector-market="KOSPI" >
+          <div><h3>상위 5 · KOSPI</h3><ol><li><span>의료·정밀기기</span><b class="num up">+5.48%</b></li><li><span>통신</span><b class="num up">+0.36%</b></li><li><span>종이·목재</span><b class="num up">+0.04%</b></li><li><span>일반서비스</span><b class="num down">-0.25%</b></li><li><span>IT 서비스</span><b class="num down">-0.26%</b></li>
+          </ol></div>
+          <div><h3>하위 5 · KOSPI</h3><ol><li><span>제약</span><b class="num down">-5.09%</b></li><li><span>보험</span><b class="num down">-4.27%</b></li><li><span>증권</span><b class="num down">-4.09%</b></li><li><span>유통</span><b class="num down">-3.52%</b></li><li><span>섬유·의류</span><b class="num down">-3.38%</b></li>
+          </ol></div>
+        </div>
+        <div class="rank5" data-sector-market="KOSDAQ" hidden>
+          <div><h3>상위 5 · KOSDAQ</h3><ol><li><span>기계·장비</span><b class="num up">+2.16%</b></li><li><span>통신</span><b class="num up">+1.90%</b></li><li><span>운송장비·부품</span><b class="num up">+1.77%</b></li><li><span>기타제조</span><b class="num up">+1.70%</b></li><li><span>의료·정밀기기</span><b class="num up">+1.69%</b></li>
+          </ol></div>
+          <div><h3>하위 5 · KOSDAQ</h3><ol><li><span>운송·창고</span><b class="num down">-2.05%</b></li><li><span>오락·문화</span><b class="num down">-1.40%</b></li><li><span>건설</span><b class="num down">-1.13%</b></li><li><span>섬유·의류</span><b class="num down">-1.10%</b></li><li><span>출판·매체복제</span><b class="num down">-0.94%</b></li>
+          </ol></div>
+        </div>
+        <p class="note">KRX 업종지수 기준. 막대그래프는 전체 업종을 등락률 순으로 정렬한 것입니다.</p>
+      </div>
+      <div class="chart tall" id="c-sectors" style="--h: 524px" role="img" aria-label="전체 업종 등락률 가로 막대그래프"></div>
+    </div>
+  </section>
+
+  <!-- 4. 52주 신고가 / 신저가 -->
+  <section class="panel" id="highs" aria-labelledby="h-highs">
+    <div class="panel-head">
+      <div><span class="kicker">52-week high / low</span><h2 id="h-highs">52주 신고가·신저가</h2></div>
+      <span class="seg" role="group" aria-label="신고가 신저가 선택">
+        <button type="button" data-hl="high" aria-pressed="true">신고가 15</button>
+        <button type="button" data-hl="low" aria-pressed="false">신저가 17</button>
+      </span>
+    </div>
+    <div data-hl-panel="high" >
+      <h3 class="sub">섹터별 신고가 종목 수 <span class="note">어느 섹터에 몰렸는지</span></h3>
+      <div class="legend"><span><i class="k-together"></i>섹터 동반</span><span><i class="k-leader"></i>섹터 동반 + 주도주</span><span><i class="k-solo"></i>개별 강세(개인기)</span><span><i class="k-mixed"></i>혼조</span></div>
+      <div class="chart tall" id="c-highs" style="--h: 240px" role="img" aria-label="섹터별 종목 수 막대그래프"></div>
+
+      <div class="sector-groups">
+        <details class="sgroup" open>
+          <summary>
+            <b>화학</b><span class="cnt">5종목</span>
+            <span class="rates"><span>섹터(KOSPI) <b class="num down">-1.08%</b></span><span>섹터(KOSDAQ) <b class="num up">+1.46%</b></span></span>
+          </summary>
+          <div class="tbl-wrap">
+            <table class="fixed">
+              <colgroup><col class="c-name"><col class="c-v"><col class="c-v"><col class="c-v"><col class="c-verdict"></colgroup>
+              <thead><tr><th>종목</th><th class="r">종목 등락률</th><th class="r">섹터 등락률</th><th class="r">섹터 대비</th><th>판정</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><span class="stock"><b>진양화학</b><span class="code">051630</span></span></td>
+                  <td class="r num up"><b>+15.99%</b></td>
+                  <td class="r num down">-1.08%</td>
+                  <td class="r num up">+17.1%p</td>
+                  <td><span class="vchip"><i class="k-solo"></i>개별 강세(개인기)</span></td>
+                </tr>
+                <tr>
+                  <td><span class="stock"><b>진양폴리</b><span class="code">010640</span></span></td>
+                  <td class="r num up"><b>+7.97%</b></td>
+                  <td class="r num down">-1.08%</td>
+                  <td class="r num up">+9.1%p</td>
+                  <td><span class="vchip"><i class="k-solo"></i>개별 강세(개인기)</span></td>
+                </tr>
+                <tr>
+                  <td><span class="stock"><b>바이오비쥬</b><span class="code">489460</span><span class="mkt">KQ</span></span></td>
+                  <td class="r num up"><b>+1.86%</b></td>
+                  <td class="r num up">+1.46%</td>
+                  <td class="r num up">+0.4%p</td>
+                  <td><span class="vchip"><i class="k-together"></i>섹터 동반</span></td>
+                </tr>
+                <tr>
+                  <td><span class="stock"><b>코스맥스</b><span class="code">192820</span></span></td>
+                  <td class="r num up"><b>+1.72%</b></td>
+                  <td class="r num down">-1.08%</td>
+                  <td class="r num up">+2.8%p</td>
+                  <td><span class="vchip"><i class="k-mixed"></i>혼조</span></td>
+                </tr>
+                <tr>
+                  <td><span class="stock"><b>진양산업</b><span class="code">003780</span></span></td>
+                  <td class="r num up"><b>+1.52%</b></td>
+                  <td class="r num down">-1.08%</td>
+                  <td class="r num up">+2.6%p</td>
+                  <td><span class="vchip"><i class="k-mixed"></i>혼조</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <details class="sgroup" open>
+          <summary>
+            <b>운송장비·부품</b><span class="cnt">3종목</span>
+            <span class="rates"><span>섹터(KOSDAQ) <b class="num up">+1.77%</b></span><span>섹터(KOSPI) <b class="num down">-1.15%</b></span></span>
+          </summary>
+          <div class="tbl-wrap">
+            <table class="fixed">
+              <colgroup><col class="c-name"><col class="c-v"><col class="c-v"><col class="c-v"><col class="c-verdict"></colgroup>
+              <thead><tr><th>종목</th><th class="r">종목 등락률</th><th class="r">섹터 등락률</th><th class="r">섹터 대비</th><th>판정</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><span class="stock"><b>삼현</b><span class="code">437730</span><span class="mkt">KQ</span></span></td>
+                  <td class="r num up"><b>+4.76%</b></td>
+                  <td class="r num up">+1.77%</td>
+                  <td class="r num up">+3.0%p</td>
+                  <td><span class="vchip"><i class="k-together"></i>섹터 동반</span></td>
+                </tr>
+                <tr>
+                  <td><span class="stock"><b>네오오토</b><span class="code">212560</span><span class="mkt">KQ</span></span></td>
+                  <td class="r num up"><b>+4.20%</b></td>
+                  <td class="r num up">+1.77%</td>
+                  <td class="r num up">+2.4%p</td>
+                  <td><span class="vchip"><i class="k-together"></i>섹터 동반</span></td>
+                </tr>
+                <tr>
+                  <td><span class="stock"><b>태양금속</b><span class="code">004100</span></span></td>
+                  <td class="r num up"><b>+1.57%</b></td>
+                  <td class="r num down">-1.15%</td>
+                  <td class="r num up">+2.7%p</td>
+                  <td><span class="vchip"><i class="k-mixed"></i>혼조</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <details class="sgroup" open>
+          <summary>
+            <b>IT 서비스</b><span class="cnt">2종목</span>
+            <span class="rates"><span>섹터(KOSDAQ) <b class="num up">+1.46%</b></span></span>
+          </summary>
+          <div class="tbl-wrap">
+            <table class="fixed">
+              <colgroup><col class="c-name"><col class="c-v"><col class="c-v"><col class="c-v"><col class="c-verdict"></colgroup>
+              <thead><tr><th>종목</th><th class="r">종목 등락률</th><th class="r">섹터 등락률</th><th class="r">섹터 대비</th><th>판정</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><span class="stock"><b>윈스테크넷</b><span class="code">136540</span><span class="mkt">KQ</span></span></td>
+                  <td class="r num up"><b>+5.81%</b></td>
+                  <td class="r num up">+1.46%</td>
+                  <td class="r num up">+4.3%p</td>
+                  <td><span class="vchip"><i class="k-together"></i>섹터 동반</span></td>
+                </tr>
+                <tr>
+                  <td><span class="stock"><b>안랩</b><span class="code">053800</span><span class="mkt">KQ</span></span></td>
+                  <td class="r num up"><b>+3.19%</b></td>
+                  <td class="r num up">+1.46%</td>
+                  <td class="r num up">+1.7%p</td>
+                  <td><span class="vchip"><i class="k-together"></i>섹터 동반</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <details class="sgroup" >
+          <summary>
+            <b>일반서비스</b><span class="cnt">2종목</span>
+            <span class="rates"><span>섹터(KOSPI) <b class="num down">-0.25%</b></span><span>섹터(KOSDAQ) <b class="num up">+0.60%</b></span></span>
+          </summary>
+          <div class="tbl-wrap">
+            <table class="fixed">
+              <colgroup><col class="c-name"><col class="c-v"><col class="c-v"><col class="c-v"><col class="c-verdict"></colgroup>
+              <thead><tr><th>종목</th><th class="r">종목 등락률</th><th class="r">섹터 등락률</th><th class="r">섹터 대비</th><th>판정</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><span class="stock"><b>유수홀딩스</b><span class="code">000700</span></span></td>
+                  <td class="r num up"><b>+29.91%</b></td>
+                  <td class="r num down">-0.25%</td>
+                  <td class="r num up">+30.2%p</td>
+                  <td><span class="vchip"><i class="k-solo"></i>개별 강세(개인기)</span></td>
+                </tr>
+                <tr>
+                  <td><span class="stock"><b>와이즈버즈</b><span class="code">273060</span><span class="mkt">KQ</span></span></td>
+                  <td class="r num up"><b>+14.94%</b></td>
+                  <td class="r num up">+0.60%</td>
+                  <td class="r num up">+14.3%p</td>
+                  <td><span class="vchip"><i class="k-leader"></i>섹터 동반 + 주도주</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <details class="sgroup" >
+          <summary>
+            <b>기타금융</b><span class="cnt">1종목</span>
+            <span class="rates"><span>섹터(KOSPI) <b class="num down">-4.01%*</b></span></span>
+          </summary>
+          <div class="tbl-wrap">
+            <table class="fixed">
+              <colgroup><col class="c-name"><col class="c-v"><col class="c-v"><col class="c-v"><col class="c-verdict"></colgroup>
+              <thead><tr><th>종목</th><th class="r">종목 등락률</th><th class="r">섹터 등락률</th><th class="r">섹터 대비</th><th>판정</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><span class="stock"><b>코스맥스비티아이</b><span class="code">044820</span></span></td>
+                  <td class="r num up"><b>+1.41%</b></td>
+                  <td class="r num down">-4.01%*</td>
+                  <td class="r num up">+5.4%p</td>
+                  <td><span class="vchip"><i class="k-solo"></i>개별 강세(개인기)</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <details class="sgroup" >
+          <summary>
+            <b>의료·정밀기기</b><span class="cnt">1종목</span>
+            <span class="rates"><span>섹터(KOSDAQ) <b class="num up">+1.69%</b></span></span>
+          </summary>
+          <div class="tbl-wrap">
+            <table class="fixed">
+              <colgroup><col class="c-name"><col class="c-v"><col class="c-v"><col class="c-v"><col class="c-verdict"></colgroup>
+              <thead><tr><th>종목</th><th class="r">종목 등락률</th><th class="r">섹터 등락률</th><th class="r">섹터 대비</th><th>판정</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><span class="stock"><b>이엘씨</b><span class="code">041520</span><span class="mkt">KQ</span></span></td>
+                  <td class="r num up"><b>+2.27%</b></td>
+                  <td class="r num up">+1.69%</td>
+                  <td class="r num up">+0.6%p</td>
+                  <td><span class="vchip"><i class="k-together"></i>섹터 동반</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <details class="sgroup" >
+          <summary>
+            <b>제약</b><span class="cnt">1종목</span>
+            <span class="rates"><span>섹터(KOSDAQ) <b class="num up">+0.77%</b></span></span>
+          </summary>
+          <div class="tbl-wrap">
+            <table class="fixed">
+              <colgroup><col class="c-name"><col class="c-v"><col class="c-v"><col class="c-v"><col class="c-verdict"></colgroup>
+              <thead><tr><th>종목</th><th class="r">종목 등락률</th><th class="r">섹터 등락률</th><th class="r">섹터 대비</th><th>판정</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><span class="stock"><b>신일제약</b><span class="code">012790</span><span class="mkt">KQ</span></span></td>
+                  <td class="r num up"><b>+0.43%</b></td>
+                  <td class="r num up">+0.77%</td>
+                  <td class="r num down">-0.3%p</td>
+                  <td><span class="vchip"><i class="k-together"></i>섹터 동반</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+      </div>
+    </div>
+    <div data-hl-panel="low" hidden>
+      <h3 class="sub">섹터별 신저가 종목 수 <span class="note">어느 섹터에 몰렸는지</span></h3>
+      <div class="legend"><span><i class="k-together"></i>섹터 동반 약세</span><span><i class="k-leader"></i>섹터 약세 + 낙폭 과대</span><span><i class="k-solo"></i>개별 약세</span><span><i class="k-mixed"></i>혼조</span></div>
+      <div class="chart tall" id="c-lows" style="--h: 300px" role="img" aria-label="섹터별 종목 수 막대그래프"></div>
+
+      <div class="sector-groups">
+        <details class="sgroup" open>
+          <summary>
+            <b>유통</b><span class="cnt">4종목</span>
+            <span class="rates"><span>섹터(KOSPI) <b class="num down">-3.52%</b></span></span>
+          </summary>
+          <div class="tbl-wrap">
+            <table class="fixed">
+              <colgroup><col class="c-name"><col class="c-v"><col class="c-v"><col class="c-v"><col class="c-verdict"></colgroup>
+              <thead><tr><th>종목</th><th class="r">종목 등락률</th><th class="r">섹터 등락률</th><th class="r">섹터 대비</th><th>판정</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><span class="stock"><b>한샘</b><span class="code">009240</span></span></td>
+                  <td class="r num down"><b>-2.93%</b></td>
+                  <td class="r num down">-3.52%</td>
+                  <td class="r num up">+0.6%p</td>
+                  <td><span class="vchip"><i class="k-together"></i>섹터 동반 약세</span></td>
+                </tr>
+                <tr>
+                  <td><span class="stock"><b>우양피앤엘</b><span class="code">002420</span></span></td>
+                  <td class="r num down"><b>-3.87%</b></td>
+                  <td class="r num down">-3.52%</td>
+                  <td class="r num down">-0.3%p</td>
+                  <td><span class="vchip"><i class="k-together"></i>섹터 동반 약세</span></td>
+                </tr>
+                <tr>
+                  <td><span class="stock"><b>KG모빌리티플랫폼</b><span class="code">381970</span></span></td>
+                  <td class="r num down"><b>-5.25%</b></td>
+                  <td class="r num down">-3.52%</td>
+                  <td class="r num down">-1.7%p</td>
+                  <td><span class="vchip"><i class="k-together"></i>섹터 동반 약세</span></td>
+                </tr>
+                <tr>
+                  <td><span class="stock"><b>영원무역</b><span class="code">111770</span></span></td>
+                  <td class="r num down"><b>-6.46%</b></td>
+                  <td class="r num down">-3.52%</td>
+                  <td class="r num down">-2.9%p</td>
+                  <td><span class="vchip"><i class="k-together"></i>섹터 동반 약세</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <details class="sgroup" open>
+          <summary>
+            <b>화학</b><span class="cnt">4종목</span>
+            <span class="rates"><span>섹터(KOSPI) <b class="num down">-1.08%</b></span><span>섹터(KOSDAQ) <b class="num up">+1.46%</b></span></span>
+          </summary>
+          <div class="tbl-wrap">
+            <table class="fixed">
+              <colgroup><col class="c-name"><col class="c-v"><col class="c-v"><col class="c-v"><col class="c-verdict"></colgroup>
+              <thead><tr><th>종목</th><th class="r">종목 등락률</th><th class="r">섹터 등락률</th><th class="r">섹터 대비</th><th>판정</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><span class="stock"><b>백산</b><span class="code">035150</span></span></td>
+                  <td class="r num down"><b>-0.46%</b></td>
+                  <td class="r num down">-1.08%</td>
+                  <td class="r num up">+0.6%p</td>
+                  <td><span class="vchip"><i class="k-together"></i>섹터 동반 약세</span></td>
+                </tr>
+                <tr>
+                  <td><span class="stock"><b>라파스</b><span class="code">214260</span><span class="mkt">KQ</span></span></td>
+                  <td class="r num down"><b>-2.03%</b></td>
+                  <td class="r num up">+1.46%</td>
+                  <td class="r num down">-3.5%p</td>
+                  <td><span class="vchip"><i class="k-mixed"></i>혼조</span></td>
+                </tr>
+                <tr>
+                  <td><span class="stock"><b>휴비스</b><span class="code">079980</span></span></td>
+                  <td class="r num down"><b>-3.62%</b></td>
+                  <td class="r num down">-1.08%</td>
+                  <td class="r num down">-2.5%p</td>
+                  <td><span class="vchip"><i class="k-together"></i>섹터 동반 약세</span></td>
+                </tr>
+                <tr>
+                  <td><span class="stock"><b>TKG휴켐스</b><span class="code">069260</span></span></td>
+                  <td class="r num down"><b>-4.24%</b></td>
+                  <td class="r num down">-1.08%</td>
+                  <td class="r num down">-3.2%p</td>
+                  <td><span class="vchip"><i class="k-together"></i>섹터 동반 약세</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <details class="sgroup" open>
+          <summary>
+            <b>기타금융</b><span class="cnt">2종목</span>
+            <span class="rates"><span>섹터(KOSPI) <b class="num down">-4.01%*</b></span></span>
+          </summary>
+          <div class="tbl-wrap">
+            <table class="fixed">
+              <colgroup><col class="c-name"><col class="c-v"><col class="c-v"><col class="c-v"><col class="c-verdict"></colgroup>
+              <thead><tr><th>종목</th><th class="r">종목 등락률</th><th class="r">섹터 등락률</th><th class="r">섹터 대비</th><th>판정</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><span class="stock"><b>맥쿼리인프라</b><span class="code">088980</span></span></td>
+                  <td class="r num down"><b>-1.98%</b></td>
+                  <td class="r num down">-4.01%*</td>
+                  <td class="r num up">+2.0%p</td>
+                  <td><span class="vchip"><i class="k-together"></i>섹터 동반 약세</span></td>
+                </tr>
+                <tr>
+                  <td><span class="stock"><b>JB금융지주</b><span class="code">175330</span></span></td>
+                  <td class="r num down"><b>-6.62%</b></td>
+                  <td class="r num down">-4.01%*</td>
+                  <td class="r num down">-2.6%p</td>
+                  <td><span class="vchip"><i class="k-together"></i>섹터 동반 약세</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <details class="sgroup" >
+          <summary>
+            <b>부동산</b><span class="cnt">2종목</span>
+            <span class="rates"><span>섹터(KOSPI) <b class="num down">-1.32%</b></span></span>
+          </summary>
+          <div class="tbl-wrap">
+            <table class="fixed">
+              <colgroup><col class="c-name"><col class="c-v"><col class="c-v"><col class="c-v"><col class="c-verdict"></colgroup>
+              <thead><tr><th>종목</th><th class="r">종목 등락률</th><th class="r">섹터 등락률</th><th class="r">섹터 대비</th><th>판정</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><span class="stock"><b>NH프라임리츠</b><span class="code">338100</span></span></td>
+                  <td class="r num down"><b>-2.05%</b></td>
+                  <td class="r num down">-1.32%</td>
+                  <td class="r num down">-0.7%p</td>
+                  <td><span class="vchip"><i class="k-together"></i>섹터 동반 약세</span></td>
+                </tr>
+                <tr>
+                  <td><span class="stock"><b>롯데리츠</b><span class="code">330590</span></span></td>
+                  <td class="r num down"><b>-4.66%</b></td>
+                  <td class="r num down">-1.32%</td>
+                  <td class="r num down">-3.3%p</td>
+                  <td><span class="vchip"><i class="k-together"></i>섹터 동반 약세</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <details class="sgroup" >
+          <summary>
+            <b>보험</b><span class="cnt">1종목</span>
+            <span class="rates"><span>섹터(KOSPI) <b class="num down">-4.27%</b></span></span>
+          </summary>
+          <div class="tbl-wrap">
+            <table class="fixed">
+              <colgroup><col class="c-name"><col class="c-v"><col class="c-v"><col class="c-v"><col class="c-verdict"></colgroup>
+              <thead><tr><th>종목</th><th class="r">종목 등락률</th><th class="r">섹터 등락률</th><th class="r">섹터 대비</th><th>판정</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><span class="stock"><b>서울보증보험</b><span class="code">031210</span></span></td>
+                  <td class="r num down"><b>-3.02%</b></td>
+                  <td class="r num down">-4.27%</td>
+                  <td class="r num up">+1.2%p</td>
+                  <td><span class="vchip"><i class="k-together"></i>섹터 동반 약세</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <details class="sgroup" >
+          <summary>
+            <b>은행</b><span class="cnt">1종목</span>
+            <span class="rates"><span>섹터(KOSPI) <b class="num down">-4.47%*</b></span></span>
+          </summary>
+          <div class="tbl-wrap">
+            <table class="fixed">
+              <colgroup><col class="c-name"><col class="c-v"><col class="c-v"><col class="c-v"><col class="c-verdict"></colgroup>
+              <thead><tr><th>종목</th><th class="r">종목 등락률</th><th class="r">섹터 등락률</th><th class="r">섹터 대비</th><th>판정</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><span class="stock"><b>기업은행</b><span class="code">024110</span></span></td>
+                  <td class="r num down"><b>-4.32%</b></td>
+                  <td class="r num down">-4.47%*</td>
+                  <td class="r num up">+0.1%p</td>
+                  <td><span class="vchip"><i class="k-together"></i>섹터 동반 약세</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <details class="sgroup" >
+          <summary>
+            <b>일반서비스</b><span class="cnt">1종목</span>
+            <span class="rates"><span>섹터(KOSPI) <b class="num down">-0.25%</b></span></span>
+          </summary>
+          <div class="tbl-wrap">
+            <table class="fixed">
+              <colgroup><col class="c-name"><col class="c-v"><col class="c-v"><col class="c-v"><col class="c-verdict"></colgroup>
+              <thead><tr><th>종목</th><th class="r">종목 등락률</th><th class="r">섹터 등락률</th><th class="r">섹터 대비</th><th>판정</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><span class="stock"><b>롯데관광개발</b><span class="code">032350</span></span></td>
+                  <td class="r num down"><b>-3.13%</b></td>
+                  <td class="r num down">-0.25%</td>
+                  <td class="r num down">-2.9%p</td>
+                  <td><span class="vchip"><i class="k-together"></i>섹터 동반 약세</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <details class="sgroup" >
+          <summary>
+            <b>전기·전자</b><span class="cnt">1종목</span>
+            <span class="rates"><span>섹터(KOSDAQ) <b class="num up">+0.18%</b></span></span>
+          </summary>
+          <div class="tbl-wrap">
+            <table class="fixed">
+              <colgroup><col class="c-name"><col class="c-v"><col class="c-v"><col class="c-v"><col class="c-verdict"></colgroup>
+              <thead><tr><th>종목</th><th class="r">종목 등락률</th><th class="r">섹터 등락률</th><th class="r">섹터 대비</th><th>판정</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><span class="stock"><b>광무</b><span class="code">029480</span><span class="mkt">KQ</span></span></td>
+                  <td class="r num down"><b>-0.60%</b></td>
+                  <td class="r num up">+0.18%</td>
+                  <td class="r num down">-0.8%p</td>
+                  <td><span class="vchip"><i class="k-mixed"></i>혼조</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <details class="sgroup" >
+          <summary>
+            <b>제약</b><span class="cnt">1종목</span>
+            <span class="rates"><span>섹터(KOSDAQ) <b class="num up">+0.77%</b></span></span>
+          </summary>
+          <div class="tbl-wrap">
+            <table class="fixed">
+              <colgroup><col class="c-name"><col class="c-v"><col class="c-v"><col class="c-v"><col class="c-verdict"></colgroup>
+              <thead><tr><th>종목</th><th class="r">종목 등락률</th><th class="r">섹터 등락률</th><th class="r">섹터 대비</th><th>판정</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><span class="stock"><b>프레스티지바이오로직스</b><span class="code">334970</span><span class="mkt">KQ</span></span></td>
+                  <td class="r num down"><b>-2.80%</b></td>
+                  <td class="r num up">+0.77%</td>
+                  <td class="r num down">-3.6%p</td>
+                  <td><span class="vchip"><i class="k-mixed"></i>혼조</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <div class="criteria">
+      판정 기준 (<code>config.yaml</code> → <code>judgment</code>에서 변경):
+      섹터 대비 초과수익 <b class="num">5.0%p</b> 이상이면 "강한 종목",
+      섹터 등락률 <b class="num">0.0%</b> 이하면 "약한 섹터"로 봅니다.
+      약한 섹터 속 강한 종목은 <b>개별 강세(개인기)</b>, 오른 섹터 속 강한 종목은 <b>섹터 동반 + 주도주</b>입니다.
+      <br>* 표시: KRX 업종지수가 없는 업종(은행 등)이라 소속 종목의 시가총액 가중 평균으로 계산한 값입니다.
+    </div>
+  </section>
+
+  <!-- 5·6. 외국인 / 기관 순매수 상위 -->
+  <section class="panel" id="buyers" aria-labelledby="h-buyers">
+    <div class="panel-head">
+      <div><span class="kicker">Top net buying</span><h2 id="h-buyers">외국인·기관 순매수 상위 10</h2></div>
+      <span class="note">KOSPI+KOSDAQ · 단위 억원</span>
+    </div>
+    <div class="grid-2">
+      <div>
+        <h3 class="sub">외국인 순매수 상위</h3>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th>#</th><th>종목</th><th class="r">순매수</th><th class="r">등락률</th></tr></thead>
+            <tbody>
+              <tr >
+                <td class="num note">1</td>
+                <td><span class="stock"><b>삼성화재</b></span></td>
+                <td class="r num">547</td>
+                <td class="r num down">-3.58%</td>
+              </tr>
+              <tr >
+                <td class="num note">2</td>
+                <td><span class="stock"><b>DB손해보험</b></span></td>
+                <td class="r num">475</td>
+                <td class="r num down">-4.53%</td>
+              </tr>
+              <tr >
+                <td class="num note">3</td>
+                <td><span class="stock"><b>레인보우로보틱스</b><span class="mkt">KQ</span></span></td>
+                <td class="r num">422</td>
+                <td class="r num up">+7.98%</td>
+              </tr>
+              <tr >
+                <td class="num note">4</td>
+                <td><span class="stock"><b>GS</b></span></td>
+                <td class="r num">380</td>
+                <td class="r num down">-7.62%</td>
+              </tr>
+              <tr >
+                <td class="num note">5</td>
+                <td><span class="stock"><b>제일기획</b></span></td>
+                <td class="r num">263</td>
+                <td class="r num down">-3.92%</td>
+              </tr>
+              <tr >
+                <td class="num note">6</td>
+                <td><span class="stock"><b>SK스퀘어</b></span></td>
+                <td class="r num">233</td>
+                <td class="r num down">-1.31%</td>
+              </tr>
+              <tr >
+                <td class="num note">7</td>
+                <td><span class="stock"><b>하나금융지주</b></span></td>
+                <td class="r num">166</td>
+                <td class="r num down">-7.77%</td>
+              </tr>
+              <tr >
+                <td class="num note">8</td>
+                <td><span class="stock"><b>JB금융지주</b></span></td>
+                <td class="r num">157</td>
+                <td class="r num down">-6.62%</td>
+              </tr>
+              <tr >
+                <td class="num note">9</td>
+                <td><span class="stock"><b>세아베스틸지주</b></span></td>
+                <td class="r num">135</td>
+                <td class="r num up">+4.59%</td>
+              </tr>
+              <tr >
+                <td class="num note">10</td>
+                <td><span class="stock"><b>가온전선</b></span></td>
+                <td class="r num">115</td>
+                <td class="r num down">-4.18%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div>
+        <h3 class="sub">기관 순매수 상위</h3>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th>#</th><th>종목</th><th class="r">순매수</th><th class="r">등락률</th></tr></thead>
+            <tbody>
+              <tr >
+                <td class="num note">1</td>
+                <td><span class="stock"><b>삼성전자</b></span></td>
+                <td class="r num">1,587</td>
+                <td class="r num down">-2.17%</td>
+              </tr>
+              <tr >
+                <td class="num note">2</td>
+                <td><span class="stock"><b>S-Oil</b></span></td>
+                <td class="r num">743</td>
+                <td class="r num up">+0.94%</td>
+              </tr>
+              <tr >
+                <td class="num note">3</td>
+                <td><span class="stock"><b>HD한국조선해양</b></span></td>
+                <td class="r num">680</td>
+                <td class="r num down">-1.34%</td>
+              </tr>
+              <tr >
+                <td class="num note">4</td>
+                <td><span class="stock"><b>한국타이어앤테크놀로지</b></span></td>
+                <td class="r num">501</td>
+                <td class="r num up">+1.76%</td>
+              </tr>
+              <tr >
+                <td class="num note">5</td>
+                <td><span class="stock"><b>키움증권</b></span></td>
+                <td class="r num">462</td>
+                <td class="r num down">-2.61%</td>
+              </tr>
+              <tr >
+                <td class="num note">6</td>
+                <td><span class="stock"><b>한국금융지주</b></span></td>
+                <td class="r num">440</td>
+                <td class="r num down">-3.81%</td>
+              </tr>
+              <tr >
+                <td class="num note">7</td>
+                <td><span class="stock"><b>기아</b></span></td>
+                <td class="r num">413</td>
+                <td class="r num down">-0.50%</td>
+              </tr>
+              <tr >
+                <td class="num note">8</td>
+                <td><span class="stock"><b>HD현대일렉트릭</b></span></td>
+                <td class="r num">405</td>
+                <td class="r num down">-0.78%</td>
+              </tr>
+              <tr >
+                <td class="num note">9</td>
+                <td><span class="stock"><b>삼성에스디에스</b></span></td>
+                <td class="r num">360</td>
+                <td class="r num up">+3.06%</td>
+              </tr>
+              <tr >
+                <td class="num note">10</td>
+                <td><span class="stock"><b>현대모비스</b></span></td>
+                <td class="r num">352</td>
+                <td class="r num down">-0.13%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. 신용잔고 -->
+  <section class="panel" id="credit" aria-labelledby="h-credit">
+    <div class="panel-head">
+      <div><span class="kicker">Margin balance</span><h2 id="h-credit">주요 종목 신용잔고</h2></div>
+      <span class="note">KOSPI 시가총액 상위 20 · 12/15 기준</span>
+    </div>
+    <p class="placeholder">데이터 출처를 확정하는 중입니다. 종목별 신용잔고를 받을 곳이 정해지면 이 자리에 표와 추이 그래프가 들어갑니다.</p>
+  </section>
+  <!-- 나스닥 52주 신고가 · 급등주 -->
+  <section class="panel" id="nasdaq" aria-labelledby="h-nasdaq">
+    <div class="panel-head">
+      <div><span class="kicker">Nasdaq</span><h2 id="h-nasdaq">나스닥 52주 신고가 · 급등주</h2></div>
+      <span class="note">미국 12/14 → 12/15 종가 · 대상 769종목 (주가 $5↑, 거래대금 $10M↑)</span>
+    </div>
+
+    <h3 class="sub">전일 급등 상위 15</h3>
+    <div class="legend">
+      <span><i class="k-big"></i>시가총액 $20B 이상</span>
+      <span><i class="k-small"></i>중소형 ($20B 미만)</span>
+    </div>
+    <div class="chart tall" id="c-us-gainers" style="--h: 346px" role="img" aria-label="나스닥 급등 상위 종목 등락률 막대그래프"></div>
+    <div class="tbl-wrap">
+      <table class="us-table">
+        <thead><tr><th>#</th><th>종목</th><th class="r">등락률</th><th class="r">종가</th><th class="r hide-sm">시총</th><th>3개월</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="num note">1</td>
+            <td><span class="tk">BYND</span><span class="badge-small">중소형</span> <span class="co">Beyond Meat, Inc. · 필수소비재</span></td>
+            <td class="r num up"><b>+13.31%</b></td>
+            <td class="r num">$8.90</td>
+            <td class="r num note hide-sm">0.2B</td>
+            <td><svg class="spark" viewBox="0 0 96 26" width="96" height="26" role="img" aria-label="최근 60거래일 -22.7%"><title>최근 60거래일 -22.7%</title><polyline points="2.0,2.0 3.6,6.2 5.1,8.5 6.7,10.9 8.2,10.4 9.8,11.2 11.4,11.2 12.9,11.2 14.5,11.2 16.0,11.7 17.6,11.9 19.2,12.8 20.7,12.6 22.3,12.7 23.8,13.8 25.4,14.1 26.9,15.3 28.5,14.2 30.1,15.1 31.6,15.9 33.2,15.2 34.7,15.2 36.3,13.9 37.9,14.3 39.4,15.1 41.0,14.7 42.5,14.3 44.1,13.6 45.7,15.0 47.2,14.6 48.8,13.9 50.3,14.3 51.9,17.4 53.5,17.4 55.0,17.2 56.6,18.5 58.1,17.7 59.7,19.2 61.3,19.3 62.8,20.5 64.4,21.2 65.9,21.4 67.5,21.8 69.1,23.7 70.6,23.7 72.2,24.0 73.7,21.9 75.3,21.4 76.8,21.3 78.4,19.0 80.0,17.0 81.5,16.1 83.1,12.0 84.6,13.5 86.2,14.4 87.8,9.7 89.3,11.4 90.9,12.3 92.4,12.3 94.0,9.4" fill="none" stroke="var(--down-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="94.0" cy="9.4" r="2.2" fill="var(--down-fill)"/></svg></td>
+          </tr>
+          <tr>
+            <td class="num note">2</td>
+            <td><span class="tk">PLAY</span><span class="badge-small">중소형</span> <span class="co">Dave &amp; Buster&#39;s Entertainment,  · 경기소비재</span></td>
+            <td class="r num up"><b>+9.38%</b></td>
+            <td class="r num">$5.58</td>
+            <td class="r num note hide-sm">0.2B</td>
+            <td><svg class="spark" viewBox="0 0 96 26" width="96" height="26" role="img" aria-label="최근 60거래일 -21.6%"><title>최근 60거래일 -21.6%</title><polyline points="2.0,11.9 3.6,13.8 5.1,14.9 6.7,14.9 8.2,16.2 9.8,15.7 11.4,16.3 12.9,16.0 14.5,14.1 16.0,14.1 17.6,13.5 19.2,15.3 20.7,12.8 22.3,13.2 23.8,12.1 25.4,10.3 26.9,11.7 28.5,6.9 30.1,9.1 31.6,8.4 33.2,7.9 34.7,11.3 36.3,9.9 37.9,12.9 39.4,12.2 41.0,9.2 42.5,8.4 44.1,5.9 45.7,7.7 47.2,3.6 48.8,5.3 50.3,2.0 51.9,5.8 53.5,7.8 55.0,5.5 56.6,6.3 58.1,6.5 59.7,7.6 61.3,6.5 62.8,9.5 64.4,10.7 65.9,9.9 67.5,14.0 69.1,17.1 70.6,17.6 72.2,19.2 73.7,19.2 75.3,16.8 76.8,14.6 78.4,17.9 80.0,18.0 81.5,18.1 83.1,18.6 84.6,20.4 86.2,19.7 87.8,17.0 89.3,19.6 90.9,21.8 92.4,24.0 94.0,21.1" fill="none" stroke="var(--down-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="94.0" cy="21.1" r="2.2" fill="var(--down-fill)"/></svg></td>
+          </tr>
+          <tr>
+            <td class="num note">3</td>
+            <td><span class="tk">HSAI</span><span class="badge-small">중소형</span> <span class="co">Hesai Group · 경기소비재</span></td>
+            <td class="r num up"><b>+9.02%</b></td>
+            <td class="r num">$14.87</td>
+            <td class="r num note hide-sm">1.9B</td>
+            <td><svg class="spark" viewBox="0 0 96 26" width="96" height="26" role="img" aria-label="최근 60거래일 -13.0%"><title>최근 60거래일 -13.0%</title><polyline points="2.0,2.0 3.6,5.3 5.1,5.0 6.7,5.5 8.2,8.3 9.8,8.6 11.4,6.8 12.9,6.9 14.5,9.2 16.0,7.0 17.6,5.5 19.2,6.6 20.7,8.2 22.3,6.6 23.8,10.3 25.4,13.0 26.9,15.2 28.5,17.6 30.1,21.5 31.6,19.4 33.2,15.0 34.7,18.3 36.3,22.7 37.9,18.6 39.4,16.2 41.0,17.7 42.5,15.7 44.1,19.2 45.7,22.5 47.2,22.0 48.8,23.0 50.3,18.8 51.9,19.8 53.5,13.6 55.0,13.6 56.6,13.3 58.1,12.2 59.7,14.2 61.3,13.2 62.8,18.2 64.4,20.8 65.9,19.1 67.5,20.1 69.1,24.0 70.6,20.7 72.2,20.3 73.7,21.7 75.3,18.3 76.8,16.4 78.4,16.3 80.0,18.0 81.5,17.1 83.1,19.2 84.6,22.2 86.2,20.8 87.8,18.4 89.3,20.0 90.9,17.8 92.4,16.4 94.0,11.3" fill="none" stroke="var(--down-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="94.0" cy="11.3" r="2.2" fill="var(--down-fill)"/></svg></td>
+          </tr>
+          <tr>
+            <td class="num note">4</td>
+            <td><span class="tk">VSAT</span><span class="badge-small">중소형</span> <span class="co">ViaSat, Inc. · 기술</span></td>
+            <td class="r num up"><b>+8.36%</b></td>
+            <td class="r num">$67.77</td>
+            <td class="r num note hide-sm">9.4B</td>
+            <td><svg class="spark" viewBox="0 0 96 26" width="96" height="26" role="img" aria-label="최근 60거래일 -9.6%"><title>최근 60거래일 -9.6%</title><polyline points="2.0,5.3 3.6,6.6 5.1,6.5 6.7,7.2 8.2,8.6 9.8,11.2 11.4,9.9 12.9,9.9 14.5,8.3 16.0,10.5 17.6,5.9 19.2,9.4 20.7,12.9 22.3,8.2 23.8,12.6 25.4,13.4 26.9,18.5 28.5,18.8 30.1,21.4 31.6,20.0 33.2,20.1 34.7,17.7 36.3,21.3 37.9,18.8 39.4,13.9 41.0,10.0 42.5,2.0 44.1,2.3 45.7,3.2 47.2,6.2 48.8,5.0 50.3,13.5 51.9,20.9 53.5,16.3 55.0,5.9 56.6,5.4 58.1,5.1 59.7,9.0 61.3,12.5 62.8,16.4 64.4,16.3 65.9,14.6 67.5,18.8 69.1,24.0 70.6,19.2 72.2,19.8 73.7,19.2 75.3,15.7 76.8,6.4 78.4,3.6 80.0,7.1 81.5,5.3 83.1,8.9 84.6,8.7 86.2,7.9 87.8,9.9 89.3,12.5 90.9,16.0 92.4,17.7 94.0,12.5" fill="none" stroke="var(--down-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="94.0" cy="12.5" r="2.2" fill="var(--down-fill)"/></svg></td>
+          </tr>
+          <tr>
+            <td class="num note">5</td>
+            <td><span class="tk">SWBI</span><span class="badge-high">신고가</span><span class="badge-small">중소형</span> <span class="co">Smith &amp; Wesson Brands, Inc. · 산업재</span></td>
+            <td class="r num up"><b>+6.57%</b></td>
+            <td class="r num">$17.85</td>
+            <td class="r num note hide-sm">1.0B</td>
+            <td><svg class="spark" viewBox="0 0 96 26" width="96" height="26" role="img" aria-label="최근 60거래일 +27.0%"><title>최근 60거래일 +27.0%</title><polyline points="2.0,19.8 3.6,20.2 5.1,19.7 6.7,18.9 8.2,20.0 9.8,19.8 11.4,19.8 12.9,18.2 14.5,17.1 16.0,16.8 17.6,17.7 19.2,17.7 20.7,18.6 22.3,20.2 23.8,19.0 25.4,19.1 26.9,19.3 28.5,19.3 30.1,19.4 31.6,16.4 33.2,16.4 34.7,14.9 36.3,18.5 37.9,21.5 39.4,20.9 41.0,20.7 42.5,20.6 44.1,21.7 45.7,24.0 47.2,23.6 48.8,24.0 50.3,17.8 51.9,18.5 53.5,17.9 55.0,15.2 56.6,12.6 58.1,11.5 59.7,12.7 61.3,12.2 62.8,11.1 64.4,10.2 65.9,9.8 67.5,11.7 69.1,14.0 70.6,12.2 72.2,14.2 73.7,16.9 75.3,15.1 76.8,12.9 78.4,12.2 80.0,11.5 81.5,8.7 83.1,8.4 84.6,11.5 86.2,16.4 87.8,11.6 89.3,12.9 90.9,9.9 92.4,7.2 94.0,2.0" fill="none" stroke="var(--up-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="94.0" cy="2.0" r="2.2" fill="var(--up-fill)"/></svg></td>
+          </tr>
+          <tr>
+            <td class="num note">6</td>
+            <td><span class="tk">FDMT</span><span class="badge-small">중소형</span> <span class="co">4D Molecular Therapeutics, Inc. · 헬스케어</span></td>
+            <td class="r num up"><b>+6.13%</b></td>
+            <td class="r num">$10.81</td>
+            <td class="r num note hide-sm">0.6B</td>
+            <td><svg class="spark" viewBox="0 0 96 26" width="96" height="26" role="img" aria-label="최근 60거래일 -31.9%"><title>최근 60거래일 -31.9%</title><polyline points="2.0,2.0 3.6,5.4 5.1,6.5 6.7,7.4 8.2,7.1 9.8,7.3 11.4,8.0 12.9,9.8 14.5,10.5 16.0,13.3 17.6,14.7 19.2,14.6 20.7,14.2 22.3,11.8 23.8,13.0 25.4,15.5 26.9,16.1 28.5,13.5 30.1,16.3 31.6,15.7 33.2,12.6 34.7,14.5 36.3,17.4 37.9,21.4 39.4,20.6 41.0,17.0 42.5,13.3 44.1,13.9 45.7,17.2 47.2,19.3 48.8,17.0 50.3,15.8 51.9,19.7 53.5,15.9 55.0,15.0 56.6,15.1 58.1,13.1 59.7,16.4 61.3,16.0 62.8,19.6 64.4,21.5 65.9,22.7 67.5,21.7 69.1,23.6 70.6,21.7 72.2,19.0 73.7,17.6 75.3,18.8 76.8,15.7 78.4,16.8 80.0,17.2 81.5,19.6 83.1,18.7 84.6,22.6 86.2,23.2 87.8,22.5 89.3,22.9 90.9,24.0 92.4,23.8 94.0,21.4" fill="none" stroke="var(--down-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="94.0" cy="21.4" r="2.2" fill="var(--down-fill)"/></svg></td>
+          </tr>
+          <tr>
+            <td class="num note">7</td>
+            <td><span class="tk">AMBA</span><span class="badge-small">중소형</span> <span class="co">Ambarella, Inc. · 기술</span></td>
+            <td class="r num up"><b>+6.01%</b></td>
+            <td class="r num">$31.59</td>
+            <td class="r num note hide-sm">1.4B</td>
+            <td><svg class="spark" viewBox="0 0 96 26" width="96" height="26" role="img" aria-label="최근 60거래일 -52.9%"><title>최근 60거래일 -52.9%</title><polyline points="2.0,4.9 3.6,4.6 5.1,3.4 6.7,2.0 8.2,4.1 9.8,4.0 11.4,3.6 12.9,3.2 14.5,4.1 16.0,4.3 17.6,4.4 19.2,5.8 20.7,7.0 22.3,4.7 23.8,6.0 25.4,6.3 26.9,7.8 28.5,6.8 30.1,7.6 31.6,7.1 33.2,6.9 34.7,5.4 36.3,6.9 37.9,5.2 39.4,5.0 41.0,4.9 42.5,5.3 44.1,6.2 45.7,6.9 47.2,7.6 48.8,7.5 50.3,8.0 51.9,11.0 53.5,9.2 55.0,7.7 56.6,8.3 58.1,7.2 59.7,8.0 61.3,8.4 62.8,11.1 64.4,11.8 65.9,11.3 67.5,9.1 69.1,12.1 70.6,10.8 72.2,16.5 73.7,21.0 75.3,21.2 76.8,20.6 78.4,19.7 80.0,19.9 81.5,19.7 83.1,21.1 84.6,23.0 86.2,22.8 87.8,22.9 89.3,23.5 90.9,23.4 92.4,24.0 94.0,23.1" fill="none" stroke="var(--down-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="94.0" cy="23.1" r="2.2" fill="var(--down-fill)"/></svg></td>
+          </tr>
+          <tr>
+            <td class="num note">8</td>
+            <td><span class="tk">ARM</span> <span class="co">Arm Holdings plc · 기술</span></td>
+            <td class="r num up"><b>+5.80%</b></td>
+            <td class="r num">$160.71</td>
+            <td class="r num note hide-sm">172.0B</td>
+            <td><svg class="spark" viewBox="0 0 96 26" width="96" height="26" role="img" aria-label="최근 60거래일 -51.8%"><title>최근 60거래일 -51.8%</title><polyline points="2.0,2.0 3.6,2.1 5.1,5.3 6.7,4.8 8.2,8.1 9.8,6.8 11.4,7.3 12.9,7.0 14.5,5.1 16.0,5.7 17.6,5.7 19.2,6.7 20.7,9.0 22.3,10.1 23.8,11.5 25.4,11.4 26.9,13.6 28.5,12.7 30.1,14.8 31.6,14.8 33.2,15.6 34.7,14.9 36.3,16.9 37.9,16.9 39.4,15.3 41.0,14.9 42.5,13.8 44.1,14.7 45.7,17.4 47.2,18.6 48.8,17.9 50.3,19.2 51.9,22.2 53.5,21.2 55.0,19.8 56.6,20.4 58.1,17.8 59.7,18.2 61.3,19.3 62.8,21.2 64.4,20.2 65.9,20.3 67.5,20.9 69.1,24.0 70.6,21.0 72.2,22.8 73.7,22.8 75.3,21.6 76.8,21.6 78.4,20.7 80.0,21.3 81.5,20.6 83.1,22.8 84.6,23.8 86.2,23.8 87.8,22.9 89.3,24.0 90.9,23.4 92.4,24.0 94.0,22.9" fill="none" stroke="var(--down-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="94.0" cy="22.9" r="2.2" fill="var(--down-fill)"/></svg></td>
+          </tr>
+          <tr>
+            <td class="num note">9</td>
+            <td><span class="tk">RKLB</span> <span class="co">Rocket Lab Corporation · 산업재</span></td>
+            <td class="r num up"><b>+5.08%</b></td>
+            <td class="r num">$59.81</td>
+            <td class="r num note hide-sm">37.8B</td>
+            <td><svg class="spark" viewBox="0 0 96 26" width="96" height="26" role="img" aria-label="최근 60거래일 -16.9%"><title>최근 60거래일 -16.9%</title><polyline points="2.0,4.3 3.6,5.5 5.1,3.1 6.7,2.8 8.2,4.1 9.8,6.0 11.4,6.0 12.9,5.4 14.5,2.8 16.0,3.5 17.6,2.0 19.2,4.3 20.7,6.9 22.3,7.1 23.8,8.9 25.4,10.0 26.9,13.8 28.5,16.7 30.1,20.0 31.6,19.6 33.2,19.9 34.7,17.9 36.3,19.7 37.9,18.7 39.4,17.8 41.0,14.4 42.5,14.2 44.1,13.8 45.7,17.1 47.2,19.1 48.8,17.3 50.3,18.8 51.9,23.6 53.5,18.3 55.0,14.0 56.6,11.2 58.1,8.6 59.7,10.2 61.3,12.0 62.8,15.1 64.4,16.9 65.9,18.3 67.5,19.9 69.1,24.0 70.6,20.9 72.2,23.6 73.7,22.8 75.3,19.9 76.8,17.4 78.4,14.5 80.0,14.2 81.5,13.1 83.1,16.2 84.6,17.3 86.2,15.3 87.8,14.6 89.3,15.6 90.9,16.3 92.4,15.5 94.0,13.3" fill="none" stroke="var(--down-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="94.0" cy="13.3" r="2.2" fill="var(--down-fill)"/></svg></td>
+          </tr>
+          <tr>
+            <td class="num note">10</td>
+            <td><span class="tk">RDWR</span><span class="badge-small">중소형</span> <span class="co">Radware Ltd. · 기술</span></td>
+            <td class="r num up"><b>+5.05%</b></td>
+            <td class="r num">$42.45</td>
+            <td class="r num note hide-sm">1.8B</td>
+            <td><svg class="spark" viewBox="0 0 96 26" width="96" height="26" role="img" aria-label="최근 60거래일 +43.2%"><title>최근 60거래일 +43.2%</title><polyline points="2.0,20.6 3.6,19.5 5.1,20.4 6.7,20.7 8.2,20.8 9.8,21.1 11.4,20.4 12.9,19.9 14.5,19.1 16.0,19.2 17.6,19.2 19.2,19.9 20.7,20.9 22.3,18.8 23.8,20.6 25.4,21.0 26.9,21.9 28.5,22.3 30.1,24.0 31.6,22.1 33.2,21.0 34.7,19.7 36.3,20.4 37.9,18.6 39.4,17.0 41.0,12.6 42.5,10.3 44.1,11.0 45.7,13.8 47.2,16.5 48.8,15.2 50.3,16.0 51.9,19.9 53.5,20.3 55.0,17.3 56.6,17.1 58.1,16.9 59.7,17.6 61.3,18.2 62.8,18.7 64.4,18.7 65.9,15.9 67.5,15.0 69.1,17.1 70.6,14.6 72.2,12.8 73.7,11.6 75.3,10.2 76.8,9.3 78.4,9.5 80.0,9.5 81.5,5.4 83.1,2.8 84.6,4.6 86.2,2.0 87.8,5.1 89.3,6.6 90.9,5.2 92.4,5.8 94.0,3.0" fill="none" stroke="var(--up-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="94.0" cy="3.0" r="2.2" fill="var(--up-fill)"/></svg></td>
+          </tr>
+          <tr>
+            <td class="num note">11</td>
+            <td><span class="tk">ILMN</span> <span class="co">Illumina, Inc. · 헬스케어</span></td>
+            <td class="r num up"><b>+4.56%</b></td>
+            <td class="r num">$210.01</td>
+            <td class="r num note hide-sm">31.8B</td>
+            <td><svg class="spark" viewBox="0 0 96 26" width="96" height="26" role="img" aria-label="최근 60거래일 -15.1%"><title>최근 60거래일 -15.1%</title><polyline points="2.0,12.1 3.6,10.4 5.1,6.3 6.7,7.2 8.2,6.8 9.8,6.7 11.4,6.4 12.9,8.1 14.5,6.5 16.0,2.0 17.6,6.4 19.2,7.7 20.7,8.4 22.3,5.4 23.8,5.7 25.4,6.9 26.9,6.8 28.5,7.6 30.1,8.8 31.6,8.8 33.2,7.6 34.7,4.4 36.3,7.3 37.9,7.3 39.4,6.9 41.0,5.1 42.5,3.1 44.1,2.8 45.7,14.6 47.2,16.6 48.8,14.1 50.3,16.6 51.9,20.7 53.5,19.6 55.0,17.9 56.6,19.2 58.1,19.6 59.7,20.4 61.3,20.9 62.8,22.9 64.4,21.9 65.9,20.3 67.5,22.3 69.1,24.0 70.6,21.3 72.2,21.4 73.7,22.3 75.3,21.2 76.8,19.6 78.4,20.6 80.0,19.0 81.5,18.6 83.1,20.1 84.6,19.8 86.2,19.1 87.8,19.8 89.3,22.1 90.9,22.7 92.4,22.3 94.0,20.3" fill="none" stroke="var(--down-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="94.0" cy="20.3" r="2.2" fill="var(--down-fill)"/></svg></td>
+          </tr>
+          <tr>
+            <td class="num note">12</td>
+            <td><span class="tk">SANM</span><span class="badge-small">중소형</span> <span class="co">Sanmina Corporation · 기술</span></td>
+            <td class="r num up"><b>+4.49%</b></td>
+            <td class="r num">$161.33</td>
+            <td class="r num note hide-sm">8.5B</td>
+            <td><svg class="spark" viewBox="0 0 96 26" width="96" height="26" role="img" aria-label="최근 60거래일 -25.2%"><title>최근 60거래일 -25.2%</title><polyline points="2.0,5.0 3.6,3.6 5.1,3.6 6.7,3.0 8.2,4.0 9.8,3.4 11.4,5.1 12.9,3.6 14.5,2.0 16.0,2.9 17.6,2.2 19.2,4.1 20.7,6.1 22.3,4.6 23.8,5.4 25.4,5.8 26.9,9.7 28.5,11.0 30.1,13.9 31.6,13.7 33.2,15.2 34.7,14.7 36.3,18.6 37.9,18.3 39.4,17.1 41.0,15.3 42.5,13.9 44.1,14.5 45.7,16.1 47.2,17.6 48.8,16.4 50.3,21.0 51.9,24.0 53.5,23.0 55.0,19.7 56.6,18.4 58.1,17.5 59.7,16.4 61.3,17.7 62.8,18.7 64.4,19.0 65.9,17.9 67.5,18.5 69.1,21.9 70.6,18.7 72.2,22.2 73.7,22.1 75.3,20.7 76.8,19.3 78.4,16.1 80.0,16.6 81.5,16.1 83.1,18.7 84.6,19.4 86.2,18.7 87.8,17.5 89.3,18.1 90.9,17.6 92.4,18.6 94.0,17.1" fill="none" stroke="var(--down-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="94.0" cy="17.1" r="2.2" fill="var(--down-fill)"/></svg></td>
+          </tr>
+          <tr>
+            <td class="num note">13</td>
+            <td><span class="tk">TWST</span><span class="badge-small">중소형</span> <span class="co">Twist Bioscience Corporation · 헬스케어</span></td>
+            <td class="r num up"><b>+4.40%</b></td>
+            <td class="r num">$102.67</td>
+            <td class="r num note hide-sm">6.8B</td>
+            <td><svg class="spark" viewBox="0 0 96 26" width="96" height="26" role="img" aria-label="최근 60거래일 -37.6%"><title>최근 60거래일 -37.6%</title><polyline points="2.0,10.3 3.6,11.6 5.1,6.3 6.7,6.6 8.2,7.2 9.8,5.9 11.4,4.4 12.9,5.5 14.5,5.4 16.0,2.0 17.6,9.8 19.2,12.2 20.7,12.9 22.3,11.3 23.8,13.0 25.4,13.1 26.9,13.7 28.5,14.5 30.1,16.9 31.6,15.5 33.2,14.9 34.7,13.5 36.3,16.3 37.9,15.4 39.4,14.3 41.0,11.3 42.5,8.5 44.1,8.5 45.7,12.8 47.2,17.7 48.8,15.3 50.3,14.9 51.9,19.4 53.5,19.4 55.0,16.4 56.6,17.0 58.1,19.0 59.7,20.7 61.3,21.3 62.8,22.6 64.4,21.2 65.9,20.3 67.5,21.3 69.1,23.0 70.6,21.3 72.2,21.8 73.7,22.0 75.3,21.6 76.8,20.2 78.4,20.6 80.0,19.9 81.5,19.9 83.1,21.6 84.6,21.8 86.2,20.7 87.8,21.5 89.3,23.5 90.9,24.0 92.4,24.0 94.0,23.1" fill="none" stroke="var(--down-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="94.0" cy="23.1" r="2.2" fill="var(--down-fill)"/></svg></td>
+          </tr>
+          <tr>
+            <td class="num note">14</td>
+            <td><span class="tk">SMTC</span><span class="badge-small">중소형</span> <span class="co">Semtech Corporation · 기술</span></td>
+            <td class="r num up"><b>+4.34%</b></td>
+            <td class="r num">$111.69</td>
+            <td class="r num note hide-sm">10.4B</td>
+            <td><svg class="spark" viewBox="0 0 96 26" width="96" height="26" role="img" aria-label="최근 60거래일 -35.9%"><title>최근 60거래일 -35.9%</title><polyline points="2.0,6.5 3.6,7.5 5.1,6.5 6.7,5.0 8.2,6.5 9.8,5.4 11.4,5.7 12.9,4.1 14.5,2.5 16.0,2.9 17.6,2.0 19.2,2.7 20.7,3.9 22.3,4.0 23.8,7.7 25.4,6.9 26.9,9.3 28.5,12.5 30.1,14.0 31.6,12.9 33.2,14.1 34.7,13.0 36.3,16.3 37.9,15.0 39.4,14.0 41.0,12.5 42.5,12.0 44.1,13.2 45.7,15.9 47.2,16.9 48.8,15.9 50.3,19.1 51.9,23.0 53.5,20.7 55.0,18.0 56.6,18.6 58.1,16.3 59.7,17.4 61.3,18.4 62.8,20.3 64.4,20.0 65.9,20.5 67.5,21.0 69.1,23.8 70.6,20.5 72.2,24.0 73.7,22.7 75.3,21.8 76.8,20.8 78.4,19.8 80.0,19.9 81.5,18.7 83.1,20.2 84.6,21.1 86.2,21.3 87.8,20.5 89.3,21.4 90.9,20.5 92.4,19.9 94.0,19.0" fill="none" stroke="var(--down-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="94.0" cy="19.0" r="2.2" fill="var(--down-fill)"/></svg></td>
+          </tr>
+          <tr>
+            <td class="num note">15</td>
+            <td><span class="tk">FSLY</span><span class="badge-small">중소형</span> <span class="co">Fastly, Inc. · 기술</span></td>
+            <td class="r num up"><b>+4.30%</b></td>
+            <td class="r num">$18.06</td>
+            <td class="r num note hide-sm">2.9B</td>
+            <td><svg class="spark" viewBox="0 0 96 26" width="96" height="26" role="img" aria-label="최근 60거래일 -30.8%"><title>최근 60거래일 -30.8%</title><polyline points="2.0,7.3 3.6,2.0 5.1,6.4 6.7,9.0 8.2,9.1 9.8,8.2 11.4,7.9 12.9,6.9 14.5,7.7 16.0,7.4 17.6,8.2 19.2,8.5 20.7,8.5 22.3,2.5 23.8,6.8 25.4,5.8 26.9,8.9 28.5,8.8 30.1,12.7 31.6,11.9 33.2,13.3 34.7,11.5 36.3,12.7 37.9,9.8 39.4,8.0 41.0,5.4 42.5,5.9 44.1,8.0 45.7,11.8 47.2,15.5 48.8,14.8 50.3,14.9 51.9,23.3 53.5,22.6 55.0,22.4 56.6,22.0 58.1,20.5 59.7,20.6 61.3,21.4 62.8,22.6 64.4,22.5 65.9,19.5 67.5,21.1 69.1,24.0 70.6,22.0 72.2,22.9 73.7,22.8 75.3,21.6 76.8,19.8 78.4,19.6 80.0,19.9 81.5,17.6 83.1,16.6 84.6,18.0 86.2,15.4 87.8,17.1 89.3,19.3 90.9,20.1 92.4,20.4 94.0,19.3" fill="none" stroke="var(--down-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="94.0" cy="19.3" r="2.2" fill="var(--down-fill)"/></svg></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="sub us-highs-title">52주 신고가 5종목
+      <span class="note">섹터별</span></h3>
+    <div class="chart tall" id="c-us-highs" style="--h: 108px" role="img" aria-label="섹터별 나스닥 신고가 종목 수"></div>
+    <div class="sector-groups">
+      <details class="sgroup" open>
+        <summary><b>헬스케어</b><span class="cnt">2종목</span></summary>
+        <div class="tbl-wrap">
+          <table class="fixed us-fixed">
+            <colgroup><col class="c-name"><col class="c-v"><col class="c-v"><col class="c-v"><col class="c-spark"></colgroup>
+            <thead><tr><th>종목</th><th class="r">등락률</th><th class="r">종가</th><th class="r">시총</th><th>3개월</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><span class="tk">XERS</span><span class="badge-small">중소형</span> <span class="co">Xeris Biopharma Holdings, Inc.</span><br><span class="co">Drug Manufacturers - Specialty &amp; Generic</span></td>
+                <td class="r num up"><b>+4.22%</b></td>
+                <td class="r num">$19.99</td>
+                <td class="r num note">3.7B</td>
+                <td><svg class="spark" viewBox="0 0 96 26" width="96" height="26" role="img" aria-label="최근 60거래일 +129.0%"><title>최근 60거래일 +129.0%</title><polyline points="2.0,23.9 3.6,24.0 5.1,23.4 6.7,23.1 8.2,21.7 9.8,21.4 11.4,22.3 12.9,22.9 14.5,23.2 16.0,21.1 17.6,21.3 19.2,21.2 20.7,21.0 22.3,20.5 23.8,20.5 25.4,21.0 26.9,21.8 28.5,21.3 30.1,20.8 31.6,19.6 33.2,19.2 34.7,19.9 36.3,19.7 37.9,21.0 39.4,21.0 41.0,20.5 42.5,20.2 44.1,19.9 45.7,20.0 47.2,21.1 48.8,20.7 50.3,20.5 51.9,15.4 53.5,11.3 55.0,10.0 56.6,10.1 58.1,8.7 59.7,8.5 61.3,8.5 62.8,8.4 64.4,8.2 65.9,7.8 67.5,8.5 69.1,7.9 70.6,6.8 72.2,6.5 73.7,7.1 75.3,6.0 76.8,5.9 78.4,4.6 80.0,4.7 81.5,4.9 83.1,4.0 84.6,4.2 86.2,4.8 87.8,4.3 89.3,4.8 90.9,5.5 92.4,3.6 94.0,2.0" fill="none" stroke="var(--up-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="94.0" cy="2.0" r="2.2" fill="var(--up-fill)"/></svg></td>
+              </tr>
+              <tr>
+                <td><span class="tk">LFST</span><span class="badge-small">중소형</span> <span class="co">LifeStance Health Group, Inc.</span><br><span class="co">Medical Care Facilities</span></td>
+                <td class="r num up"><b>+1.06%</b></td>
+                <td class="r num">$14.82</td>
+                <td class="r num note">5.6B</td>
+                <td><svg class="spark" viewBox="0 0 96 26" width="96" height="26" role="img" aria-label="최근 60거래일 +18.1%"><title>최근 60거래일 +18.1%</title><polyline points="2.0,18.2 3.6,21.6 5.1,23.6 6.7,23.3 8.2,23.3 9.8,22.9 11.4,21.9 12.9,22.8 14.5,23.4 16.0,20.6 17.6,21.3 19.2,21.4 20.7,21.7 22.3,19.1 23.8,18.7 25.4,19.9 26.9,18.4 28.5,19.5 30.1,24.0 31.6,23.8 33.2,20.6 34.7,19.8 36.3,18.1 37.9,15.5 39.4,14.6 41.0,14.3 42.5,12.2 44.1,10.4 45.7,12.1 47.2,13.1 48.8,12.4 50.3,6.4 51.9,11.9 53.5,9.5 55.0,3.6 56.6,3.9 58.1,5.2 59.7,6.8 61.3,7.3 62.8,4.4 64.4,6.6 65.9,9.5 67.5,12.6 69.1,9.1 70.6,4.7 72.2,6.7 73.7,4.4 75.3,3.5 76.8,7.9 78.4,8.8 80.0,15.9 81.5,9.4 83.1,4.8 84.6,3.4 86.2,2.8 87.8,3.7 89.3,5.1 90.9,4.7 92.4,3.1 94.0,2.0" fill="none" stroke="var(--up-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="94.0" cy="2.0" r="2.2" fill="var(--up-fill)"/></svg></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+      <details class="sgroup" open>
+        <summary><b>기술</b><span class="cnt">2종목</span></summary>
+        <div class="tbl-wrap">
+          <table class="fixed us-fixed">
+            <colgroup><col class="c-name"><col class="c-v"><col class="c-v"><col class="c-v"><col class="c-spark"></colgroup>
+            <thead><tr><th>종목</th><th class="r">등락률</th><th class="r">종가</th><th class="r">시총</th><th>3개월</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><span class="tk">LSCC</span> <span class="co">Lattice Semiconductor Corporati</span><br><span class="co">Semiconductors</span></td>
+                <td class="r num up"><b>+2.52%</b></td>
+                <td class="r num">$157.59</td>
+                <td class="r num note">22.4B</td>
+                <td><svg class="spark" viewBox="0 0 96 26" width="96" height="26" role="img" aria-label="최근 60거래일 +28.6%"><title>최근 60거래일 +28.6%</title><polyline points="2.0,13.9 3.6,14.2 5.1,14.0 6.7,12.1 8.2,13.4 9.8,12.9 11.4,12.9 12.9,11.8 14.5,10.0 16.0,10.4 17.6,9.9 19.2,11.1 20.7,13.1 22.3,12.7 23.8,13.8 25.4,14.4 26.9,16.5 28.5,19.2 30.1,20.4 31.6,18.6 33.2,19.1 34.7,19.0 36.3,22.8 37.9,22.9 39.4,22.2 41.0,20.4 42.5,20.2 44.1,20.6 45.7,24.0 47.2,23.2 48.8,19.6 50.3,19.1 51.9,22.3 53.5,19.9 55.0,16.9 56.6,17.8 58.1,13.9 59.7,15.2 61.3,17.4 62.8,18.8 64.4,18.3 65.9,17.7 67.5,17.9 69.1,22.2 70.6,17.2 72.2,21.5 73.7,22.2 75.3,20.4 76.8,16.7 78.4,14.2 80.0,14.1 81.5,6.6 83.1,6.6 84.6,8.0 86.2,8.4 87.8,8.2 89.3,9.1 90.9,4.9 92.4,3.3 94.0,2.0" fill="none" stroke="var(--up-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="94.0" cy="2.0" r="2.2" fill="var(--up-fill)"/></svg></td>
+              </tr>
+              <tr>
+                <td><span class="tk">SLAB</span><span class="badge-small">중소형</span> <span class="co">Silicon Laboratories, Inc.</span><br><span class="co">Semiconductors</span></td>
+                <td class="r num up"><b>+0.24%</b></td>
+                <td class="r num">$225.40</td>
+                <td class="r num note">7.5B</td>
+                <td><svg class="spark" viewBox="0 0 96 26" width="96" height="26" role="img" aria-label="최근 60거래일 +1.5%"><title>최근 60거래일 +1.5%</title><polyline points="2.0,16.5 3.6,19.6 5.1,19.0 6.7,19.6 8.2,20.5 9.8,19.9 11.4,18.2 12.9,14.3 14.5,13.2 16.0,13.0 17.6,13.8 19.2,16.6 20.7,17.5 22.3,16.2 23.8,17.7 25.4,20.0 26.9,20.3 28.5,20.4 30.1,20.7 31.6,20.7 33.2,20.2 34.7,17.6 36.3,20.1 37.9,19.5 39.4,19.6 41.0,17.5 42.5,17.4 44.1,14.9 45.7,14.5 47.2,16.0 48.8,15.0 50.3,16.4 51.9,19.2 53.5,18.5 55.0,17.3 56.6,18.1 58.1,18.1 59.7,15.9 61.3,18.8 62.8,17.9 64.4,18.5 65.9,19.3 67.5,18.3 69.1,24.0 70.6,19.5 72.2,21.0 73.7,20.3 75.3,19.2 76.8,15.6 78.4,11.8 80.0,15.1 81.5,14.6 83.1,16.2 84.6,15.4 86.2,14.1 87.8,12.6 89.3,2.8 90.9,4.7 92.4,4.3 94.0,2.0" fill="none" stroke="var(--up-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="94.0" cy="2.0" r="2.2" fill="var(--up-fill)"/></svg></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+      <details class="sgroup" open>
+        <summary><b>산업재</b><span class="cnt">1종목</span></summary>
+        <div class="tbl-wrap">
+          <table class="fixed us-fixed">
+            <colgroup><col class="c-name"><col class="c-v"><col class="c-v"><col class="c-v"><col class="c-spark"></colgroup>
+            <thead><tr><th>종목</th><th class="r">등락률</th><th class="r">종가</th><th class="r">시총</th><th>3개월</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><span class="tk">SWBI</span><span class="badge-small">중소형</span> <span class="co">Smith &amp; Wesson Brands, Inc.</span><br><span class="co">Aerospace &amp; Defense</span></td>
+                <td class="r num up"><b>+6.57%</b></td>
+                <td class="r num">$17.85</td>
+                <td class="r num note">1.0B</td>
+                <td><svg class="spark" viewBox="0 0 96 26" width="96" height="26" role="img" aria-label="최근 60거래일 +27.0%"><title>최근 60거래일 +27.0%</title><polyline points="2.0,19.8 3.6,20.2 5.1,19.7 6.7,18.9 8.2,20.0 9.8,19.8 11.4,19.8 12.9,18.2 14.5,17.1 16.0,16.8 17.6,17.7 19.2,17.7 20.7,18.6 22.3,20.2 23.8,19.0 25.4,19.1 26.9,19.3 28.5,19.3 30.1,19.4 31.6,16.4 33.2,16.4 34.7,14.9 36.3,18.5 37.9,21.5 39.4,20.9 41.0,20.7 42.5,20.6 44.1,21.7 45.7,24.0 47.2,23.6 48.8,24.0 50.3,17.8 51.9,18.5 53.5,17.9 55.0,15.2 56.6,12.6 58.1,11.5 59.7,12.7 61.3,12.2 62.8,11.1 64.4,10.2 65.9,9.8 67.5,11.7 69.1,14.0 70.6,12.2 72.2,14.2 73.7,16.9 75.3,15.1 76.8,12.9 78.4,12.2 80.0,11.5 81.5,8.7 83.1,8.4 84.6,11.5 86.2,16.4 87.8,11.6 89.3,12.9 90.9,9.9 92.4,7.2 94.0,2.0" fill="none" stroke="var(--up-fill)" stroke-width="1.5" stroke-linejoin="round"/><circle cx="94.0" cy="2.0" r="2.2" fill="var(--up-fill)"/></svg></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="panel summary" aria-labelledby="h-news">
+    <div class="panel-head"><h2 id="h-news">오늘의 중요 뉴스</h2><span class="note">텔레그램 · 블로그</span></div>
+    <p class="placeholder">보류 중입니다. 텔레그램 채널과 블로그 주소를 정하면 4~5단계에서 이 자리에 5~10개를 넣습니다.</p>
+  </section>
+
+  <!-- 지난 리포트 -->
+  <section class="panel" id="archive" aria-labelledby="h-archive">
+    <div class="panel-head"><div><span class="kicker">Archive</span><h2 id="h-archive">지난 리포트</h2></div></div>
+    <div class="archive">
+      <div>
+        <h3 class="sub">Weekly</h3>
+        <ul>
+          <li><a href="../weekly/2026-W50.html"><span class="lbl">2026-W50</span><span class="ttl">12월 2주차<small>12/4→12/11</small></span><span class="num down">KOSPI -3.38%</span></a>
+          </li>
+          <li><a href="../weekly/2026-W49.html"><span class="lbl">2026-W49</span><span class="ttl">12월 1주차<small>11/27→12/4</small></span><span class="num up">KOSPI +6.63%</span></a>
+          </li>
+          <li><a href="../weekly/2026-W48.html"><span class="lbl">2026-W48</span><span class="ttl">11월 4주차<small>11/20→11/27</small></span><span class="num up">KOSPI +0.94%</span></a>
+          </li>
+          <li><a href="../weekly/2026-W47.html"><span class="lbl">2026-W47</span><span class="ttl">11월 3주차<small>11/13→11/20</small></span><span class="num down">KOSPI -7.95%</span></a>
+          </li>
+          <li><a href="../weekly/2026-W46.html"><span class="lbl">2026-W46</span><span class="ttl">11월 2주차<small>11/6→11/13</small></span><span class="num up">KOSPI +4.56%</span></a>
+          </li>
+          <li><a href="../weekly/2026-W45.html"><span class="lbl">2026-W45</span><span class="ttl">11월 1주차<small>10/30→11/6</small></span><span class="num down">KOSPI -11.71%</span></a>
+          </li>
+          <li><a href="../weekly/2026-W44.html"><span class="lbl">2026-W44</span><span class="ttl">10월 5주차<small>10/23→10/30</small></span><span class="num up">KOSPI +3.25%</span></a>
+          </li>
+          <li><a href="../weekly/2026-W43.html"><span class="lbl">2026-W43</span><span class="ttl">10월 4주차<small>10/16→10/23</small></span><span class="num down">KOSPI -2.08%</span></a>
+          </li>
+          <li><a href="../weekly/2026-W42.html"><span class="lbl">2026-W42</span><span class="ttl">10월 3주차<small>10/8→10/16</small></span><span class="num down">KOSPI -14.46%</span></a>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="sub">Daily</h3>
+        <ul>
+          <li><span class="cur" aria-current="page"><span class="lbl">2026-12-15</span><span class="ttl">12월 15일(화)<small>12/14→12/15</small></span><span class="num down">KOSPI -2.36%</span></span>
+          </li>
+          <li><a href="../daily/2026-12-11.html"><span class="lbl">2026-12-11</span><span class="ttl">12월 11일(금)<small>12/10→12/11</small></span><span class="num down">KOSPI -5.36%</span></a>
+          </li>
+          <li><a href="../daily/2026-12-10.html"><span class="lbl">2026-12-10</span><span class="ttl">12월 10일(목)<small>12/9→12/10</small></span><span class="num up">KOSPI +1.71%</span></a>
+          </li>
+          <li><a href="../daily/2026-12-09.html"><span class="lbl">2026-12-09</span><span class="ttl">12월 9일(수)<small>12/8→12/9</small></span><span class="num down">KOSPI -1.27%</span></a>
+          </li>
+          <li><a href="../daily/2026-12-08.html"><span class="lbl">2026-12-08</span><span class="ttl">12월 8일(화)<small>12/7→12/8</small></span><span class="num up">KOSPI +2.00%</span></a>
+          </li>
+          <li><a href="../daily/2026-12-07.html"><span class="lbl">2026-12-07</span><span class="ttl">12월 7일(월)<small>12/4→12/7</small></span><span class="num down">KOSPI -0.34%</span></a>
+          </li>
+          <li><a href="../daily/2026-12-04.html"><span class="lbl">2026-12-04</span><span class="ttl">12월 4일(금)<small>12/3→12/4</small></span><span class="num down">KOSPI -5.01%</span></a>
+          </li>
+          <li><a href="../daily/2026-12-03.html"><span class="lbl">2026-12-03</span><span class="ttl">12월 3일(목)<small>12/2→12/3</small></span><span class="num up">KOSPI +3.17%</span></a>
+          </li>
+          <li><a href="../daily/2026-12-02.html"><span class="lbl">2026-12-02</span><span class="ttl">12월 2일(수)<small>12/1→12/2</small></span><span class="num up">KOSPI +1.22%</span></a>
+          </li>
+          <li><a href="../daily/2026-11-30.html"><span class="lbl">2026-11-30</span><span class="ttl">11월 30일(월)<small>11/27→11/30</small></span><span class="num up">KOSPI +6.21%</span></a>
+          </li>
+          <li><a href="../daily/2026-11-27.html"><span class="lbl">2026-11-27</span><span class="ttl">11월 27일(금)<small>11/26→11/27</small></span><span class="num up">KOSPI +4.34%</span></a>
+          </li>
+          <li><a href="../daily/2026-11-26.html"><span class="lbl">2026-11-26</span><span class="ttl">11월 26일(목)<small>11/25→11/26</small></span><span class="num up">KOSPI +0.29%</span></a>
+          </li>
+          <li><a href="../daily/2026-11-25.html"><span class="lbl">2026-11-25</span><span class="ttl">11월 25일(수)<small>11/24→11/25</small></span><span class="num down">KOSPI -6.16%</span></a>
+          </li>
+          <li><a href="../daily/2026-11-24.html"><span class="lbl">2026-11-24</span><span class="ttl">11월 24일(화)<small>11/23→11/24</small></span><span class="num up">KOSPI +6.32%</span></a>
+          </li>
+          <li><a href="../daily/2026-11-23.html"><span class="lbl">2026-11-23</span><span class="ttl">11월 23일(월)<small>11/20→11/23</small></span><span class="num down">KOSPI -3.31%</span></a>
+          </li>
+          <li><a href="../daily/2026-11-20.html"><span class="lbl">2026-11-20</span><span class="ttl">11월 20일(금)<small>11/19→11/20</small></span><span class="num down">KOSPI -5.21%</span></a>
+          </li>
+          <li><a href="../daily/2026-11-19.html"><span class="lbl">2026-11-19</span><span class="ttl">11월 19일(목)<small>11/18→11/19</small></span><span class="num up">KOSPI +1.39%</span></a>
+          </li>
+          <li><a href="../daily/2026-11-18.html"><span class="lbl">2026-11-18</span><span class="ttl">11월 18일(수)<small>11/17→11/18</small></span><span class="num up">KOSPI +1.99%</span></a>
+          </li>
+          <li><a href="../daily/2026-11-17.html"><span class="lbl">2026-11-17</span><span class="ttl">11월 17일(화)<small>11/16→11/17</small></span><span class="num down">KOSPI -2.59%</span></a>
+          </li>
+          <li><a href="../daily/2026-11-16.html"><span class="lbl">2026-11-16</span><span class="ttl">11월 16일(월)<small>11/13→11/16</small></span><span class="num down">KOSPI -3.59%</span></a>
+          </li>
+          <li><a href="../daily/2026-11-13.html"><span class="lbl">2026-11-13</span><span class="ttl">11월 13일(금)<small>11/12→11/13</small></span><span class="num down">KOSPI -0.98%</span></a>
+          </li>
+          <li><a href="../daily/2026-11-12.html"><span class="lbl">2026-11-12</span><span class="ttl">11월 12일(목)<small>11/11→11/12</small></span><span class="num down">KOSPI -0.61%</span></a>
+          </li>
+          <li><a href="../daily/2026-11-11.html"><span class="lbl">2026-11-11</span><span class="ttl">11월 11일(수)<small>11/10→11/11</small></span><span class="num up">KOSPI +2.60%</span></a>
+          </li>
+          <li><a href="../daily/2026-11-10.html"><span class="lbl">2026-11-10</span><span class="ttl">11월 10일(화)<small>11/9→11/10</small></span><span class="num up">KOSPI +4.39%</span></a>
+          </li>
+          <li><a href="../daily/2026-11-09.html"><span class="lbl">2026-11-09</span><span class="ttl">11월 9일(월)<small>11/6→11/9</small></span><span class="num down">KOSPI -0.81%</span></a>
+          </li>
+          <li><a href="../daily/2026-11-06.html"><span class="lbl">2026-11-06</span><span class="ttl">11월 6일(금)<small>11/5→11/6</small></span><span class="num down">KOSPI -6.02%</span></a>
+          </li>
+          <li><a href="../daily/2026-11-05.html"><span class="lbl">2026-11-05</span><span class="ttl">11월 5일(목)<small>11/4→11/5</small></span><span class="num down">KOSPI -5.28%</span></a>
+          </li>
+          <li><a href="../daily/2026-11-04.html"><span class="lbl">2026-11-04</span><span class="ttl">11월 4일(수)<small>11/3→11/4</small></span><span class="num up">KOSPI +0.62%</span></a>
+          </li>
+          <li><a href="../daily/2026-11-03.html"><span class="lbl">2026-11-03</span><span class="ttl">11월 3일(화)<small>11/2→11/3</small></span><span class="num down">KOSPI -3.59%</span></a>
+          </li>
+          <li><a href="../daily/2026-11-02.html"><span class="lbl">2026-11-02</span><span class="ttl">11월 2일(월)<small>10/30→11/2</small></span><span class="num up">KOSPI +2.24%</span></a>
+          </li>
+          <li><a href="../daily/2026-10-30.html"><span class="lbl">2026-10-30</span><span class="ttl">10월 30일(금)<small>10/29→10/30</small></span><span class="num down">KOSPI -3.48%</span></a>
+          </li>
+          <li><a href="../daily/2026-10-29.html"><span class="lbl">2026-10-29</span><span class="ttl">10월 29일(목)<small>10/28→10/29</small></span><span class="num down">KOSPI -1.24%</span></a>
+          </li>
+          <li><a href="../daily/2026-10-28.html"><span class="lbl">2026-10-28</span><span class="ttl">10월 28일(수)<small>10/27→10/28</small></span><span class="num up">KOSPI +6.63%</span></a>
+          </li>
+          <li><a href="../daily/2026-10-27.html"><span class="lbl">2026-10-27</span><span class="ttl">10월 27일(화)<small>10/26→10/27</small></span><span class="num up">KOSPI +3.09%</span></a>
+          </li>
+          <li><a href="../daily/2026-10-26.html"><span class="lbl">2026-10-26</span><span class="ttl">10월 26일(월)<small>10/23→10/26</small></span><span class="num down">KOSPI -1.46%</span></a>
+          </li>
+          <li><a href="../daily/2026-10-23.html"><span class="lbl">2026-10-23</span><span class="ttl">10월 23일(금)<small>10/22→10/23</small></span><span class="num up">KOSPI +0.30%</span></a>
+          </li>
+          <li><a href="../daily/2026-10-22.html"><span class="lbl">2026-10-22</span><span class="ttl">10월 22일(목)<small>10/21→10/22</small></span><span class="num down">KOSPI -3.52%</span></a>
+          </li>
+          <li><a href="../daily/2026-10-21.html"><span class="lbl">2026-10-21</span><span class="ttl">10월 21일(수)<small>10/20→10/21</small></span><span class="num up">KOSPI +3.29%</span></a>
+          </li>
+          <li><a href="../daily/2026-10-20.html"><span class="lbl">2026-10-20</span><span class="ttl">10월 20일(화)<small>10/19→10/20</small></span><span class="num down">KOSPI -3.73%</span></a>
+          </li>
+          <li><a href="../daily/2026-10-19.html"><span class="lbl">2026-10-19</span><span class="ttl">10월 19일(월)<small>10/16→10/19</small></span><span class="num up">KOSPI +1.76%</span></a>
+          </li>
+          <li><a href="../daily/2026-10-16.html"><span class="lbl">2026-10-16</span><span class="ttl">10월 16일(금)<small>10/15→10/16</small></span><span class="num up">KOSPI +2.05%</span></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>데이터: KRX(pykrx), Yahoo Finance(yfinance)</span>
+    <span>생성: 2026-12-16 00:49 KST</span>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.5.1/echarts.min.js"></script>
+<script>window.echarts || document.write('<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"><\/script>');</script>
+<script id="chart-data" type="application/json">{"mode": "daily", "unit": "일", "indices": [{"name": "KOSPI", "region": "한국", "close": 5010.04, "change": -121.2, "change_pct": -2.36, "base_date": "2026-12-14", "end_date": "2026-12-15"}, {"name": "KOSDAQ", "region": "한국", "close": 740.52, "change": 6.35, "change_pct": 0.86, "base_date": "2026-12-14", "end_date": "2026-12-15"}, {"name": "다우", "region": "미국", "close": 48060.6, "change": -438.95, "change_pct": -0.91, "base_date": "2026-12-14", "end_date": "2026-12-15"}, {"name": "나스닥", "region": "미국", "close": 23294.04, "change": -14.71, "change_pct": -0.06, "base_date": "2026-12-14", "end_date": "2026-12-15"}, {"name": "S&P500", "region": "미국", "close": 6951.86, "change": -32.72, "change_pct": -0.47, "base_date": "2026-12-14", "end_date": "2026-12-15"}, {"name": "닛케이225", "region": "아시아", "close": 58209.17, "change": -474.39, "change_pct": -0.81, "base_date": "2026-12-14", "end_date": "2026-12-15"}, {"name": "상해종합", "region": "아시아", "close": 3627.56, "change": -5.02, "change_pct": -0.14, "base_date": "2026-12-14", "end_date": "2026-12-15"}, {"name": "대만가권", "region": "아시아", "close": 36102.06, "change": -926.11, "change_pct": -2.5, "base_date": "2026-12-14", "end_date": "2026-12-15"}], "intraday": {"KOSPI": {"interval": "30m", "tz": "한국 시간", "bars": [["12/15 09:00", 5105.12, 5105.4, 5052.82, 5065.03], ["12/15 09:30", 5070.46, 5086.18, 5007.18, 5021.74], ["12/15 10:00", 5020.66, 5020.66, 4961.93, 4979.91], ["12/15 10:30", 4977.91, 4995.43, 4950.9, 4951.22], ["12/15 11:00", 4951.18, 4978.67, 4947.49, 4978.67], ["12/15 11:30", 4979.01, 4988.65, 4945.0, 4945.0], ["12/15 12:00", 4944.17, 4961.54, 4940.87, 4950.43], ["12/15 12:30", 4950.54, 4950.54, 4936.08, 4938.06], ["12/15 13:00", 4939.16, 4939.44, 4901.22, 4901.22], ["12/15 13:30", 4900.74, 4924.91, 4899.99, 4923.06], ["12/15 14:00", 4921.89, 4968.65, 4921.89, 4963.74], ["12/15 14:30", 4963.12, 4988.78, 4953.33, 4988.78], ["12/15 종가", 4988.78, 5010.04, 4988.78, 5010.04]], "prev_close": 5131.24}, "KOSDAQ": {"interval": "30m", "tz": "한국 시간", "bars": [["12/15 09:00", 735.38, 738.58, 731.76, 733.04], ["12/15 09:30", 733.7, 738.44, 730.06, 731.25], ["12/15 10:00", 731.35, 731.35, 723.36, 725.12], ["12/15 10:30", 724.81, 726.03, 721.8, 721.8], ["12/15 11:00", 721.71, 726.34, 721.71, 726.27], ["12/15 11:30", 726.24, 726.42, 722.88, 722.9], ["12/15 12:00", 722.94, 725.38, 721.96, 724.69], ["12/15 12:30", 724.74, 724.84, 723.71, 724.04], ["12/15 13:00", 723.96, 724.19, 715.98, 716.13], ["12/15 13:30", 716.03, 724.71, 716.03, 724.42], ["12/15 14:00", 724.49, 733.1, 724.49, 733.1], ["12/15 14:30", 733.17, 738.04, 732.37, 738.04], ["12/15 종가", 738.04, 740.52, 738.04, 740.52]], "prev_close": 734.17}, "다우": {"interval": "30m", "tz": "뉴욕 시간", "bars": [["12/15 09:30", 48584.2, 48714.05, 48304.35, 48311.86], ["12/15 10:00", 48295.39, 48348.2, 48101.51, 48139.98], ["12/15 10:30", 48138.85, 48152.38, 48060.47, 48060.47]], "prev_close": 48499.55}, "나스닥": {"interval": "30m", "tz": "뉴욕 시간", "bars": [["12/15 09:30", 23520.95, 23540.13, 23382.67, 23399.41], ["12/15 10:00", 23391.02, 23434.47, 23277.52, 23345.34], ["12/15 10:30", 23340.58, 23348.45, 23294.04, 23294.04]], "prev_close": 23308.75}, "S&P500": {"interval": "30m", "tz": "뉴욕 시간", "bars": [["12/15 09:30", 7019.08, 7025.14, 6982.94, 6986.56], ["12/15 10:00", 6983.68, 6994.63, 6949.06, 6962.6], ["12/15 10:30", 6962.56, 6965.97, 6951.85, 6951.85]], "prev_close": 6984.58}, "닛케이225": {"interval": "30m", "tz": "도쿄 시간", "bars": [["12/15 09:00", 58363.0, 58439.64, 58143.49, 58375.37], ["12/15 09:30", 58380.57, 58497.51, 58156.24, 58288.69], ["12/15 10:00", 58282.96, 58361.44, 58123.4, 58178.7], ["12/15 10:30", 58177.83, 58251.22, 58048.63, 58126.09], ["12/15 11:00", 58114.12, 58309.69, 58063.02, 58300.93], ["12/15 11:30", 58292.59, 58300.68, 58292.59, 58300.68], ["12/15 12:30", 58269.83, 58269.83, 58076.3, 58098.52], ["12/15 13:00", 58096.58, 58099.23, 57990.33, 58010.05], ["12/15 13:30", 58014.81, 58118.51, 58008.88, 58075.6], ["12/15 14:00", 58084.02, 58378.68, 58079.68, 58374.43], ["12/15 14:30", 58374.93, 58389.56, 58272.48, 58389.56], ["12/15 15:00", 58391.46, 58391.46, 58195.99, 58209.17]], "prev_close": 58683.56}, "상해종합": {"interval": "30m", "tz": "상하이 시간", "bars": [["12/15 09:30", 3616.05, 3629.14, 3616.05, 3621.88], ["12/15 10:00", 3622.43, 3629.77, 3617.99, 3628.12], ["12/15 10:30", 3627.89, 3635.11, 3623.65, 3629.48], ["12/15 11:00", 3629.25, 3634.36, 3626.31, 3626.94], ["12/15 11:30", 3626.91, 3627.1, 3626.56, 3626.56], ["12/15 13:00", 3625.66, 3637.93, 3621.88, 3630.54], ["12/15 13:30", 3630.74, 3642.21, 3627.84, 3639.72], ["12/15 14:00", 3639.81, 3640.9, 3631.2, 3633.21], ["12/15 14:30", 3633.45, 3635.4, 3626.68, 3628.47], ["12/15 종가", 3628.47, 3628.47, 3627.56, 3627.56]], "prev_close": 3632.58}, "대만가권": {"interval": "30m", "tz": "타이베이 시간", "bars": [["12/15 09:00", 36560.97, 36694.53, 36256.66, 36358.35], ["12/15 09:30", 36356.34, 36427.94, 36092.2, 36092.2], ["12/15 10:00", 36088.73, 36318.89, 35982.89, 36250.9], ["12/15 10:30", 36248.6, 36344.29, 36150.23, 36225.99], ["12/15 11:00", 36226.28, 36319.58, 36130.18, 36180.03], ["12/15 11:30", 36141.2, 36178.77, 36080.38, 36101.55], ["12/15 12:00", 36137.93, 36143.02, 35992.08, 35992.08], ["12/15 12:30", 35992.66, 36118.98, 35992.66, 36045.51], ["12/15 13:00", 36044.97, 36141.62, 35997.55, 36141.54], ["12/15 종가", 36141.54, 36141.54, 36102.06, 36102.06]], "prev_close": 37028.17}}, "flows": {"unit": "억원", "current": {"KOSPI": {"외국인": -28082, "기관": 2974, "개인": 16974}, "KOSDAQ": {"외국인": -1340, "기관": 1118, "개인": 383}}, "trend": {"KOSPI": {"외국인": [-2644, -4086, -10956, -2565, 8046, -18193, -886, 11625, 29596, 9571, 10197, 6490, -10103, -5946, -10579, -9126, -5501, -26599, -9638, -28082], "기관": [4165, 120, -9330, 1763, 8818, 4539, 7535, 2190, -10237, -4366, -9737, 6896, 5657, -3034, 2910, -3772, 1008, -5178, 4137, 2974]}, "KOSDAQ": {"외국인": [-477, -2104, -1616, -376, 1298, 165, -1115, 2954, -872, 1485, 1863, 1885, 1226, -909, -944, -962, 418, -2319, 1440, -1340], "기관": [1794, 2296, -1036, 1950, 2226, 281, 2378, 5895, 2881, -965, -1999, 1574, -4340, -1486, 883, 795, 408, -1309, 882, 1118]}, "labels": ["11/18", "11/19", "11/20", "11/23", "11/24", "11/25", "11/26", "11/27", "11/30", "12/1", "12/2", "12/3", "12/4", "12/7", "12/8", "12/9", "12/10", "12/11", "12/14", "12/15"]}}, "sectors": {"KOSPI": [{"name": "의료·정밀기기", "change_pct": 5.48}, {"name": "통신", "change_pct": 0.36}, {"name": "종이·목재", "change_pct": 0.04}, {"name": "일반서비스", "change_pct": -0.25}, {"name": "IT 서비스", "change_pct": -0.26}, {"name": "금속", "change_pct": -0.32}, {"name": "기계·장비", "change_pct": -0.86}, {"name": "화학", "change_pct": -1.08}, {"name": "운송장비·부품", "change_pct": -1.15}, {"name": "부동산", "change_pct": -1.32}, {"name": "전기·가스", "change_pct": -1.47}, {"name": "음식료·담배", "change_pct": -1.61}, {"name": "전기·전자", "change_pct": -2.17}, {"name": "오락·문화", "change_pct": -2.19}, {"name": "비금속", "change_pct": -2.2}, {"name": "건설", "change_pct": -2.65}, {"name": "운송·창고", "change_pct": -3.27}, {"name": "섬유·의류", "change_pct": -3.38}, {"name": "유통", "change_pct": -3.52}, {"name": "증권", "change_pct": -4.09}, {"name": "보험", "change_pct": -4.27}, {"name": "제약", "change_pct": -5.09}], "KOSDAQ": [{"name": "기계·장비", "change_pct": 2.16}, {"name": "통신", "change_pct": 1.9}, {"name": "운송장비·부품", "change_pct": 1.77}, {"name": "기타제조", "change_pct": 1.7}, {"name": "의료·정밀기기", "change_pct": 1.69}, {"name": "IT 서비스", "change_pct": 1.46}, {"name": "화학", "change_pct": 1.46}, {"name": "제약", "change_pct": 0.77}, {"name": "일반서비스", "change_pct": 0.6}, {"name": "금속", "change_pct": 0.52}, {"name": "비금속", "change_pct": 0.45}, {"name": "전기·전자", "change_pct": 0.18}, {"name": "종이·목재", "change_pct": -0.02}, {"name": "유통", "change_pct": -0.13}, {"name": "음식료·담배", "change_pct": -0.77}, {"name": "금융", "change_pct": -0.93}, {"name": "출판·매체복제", "change_pct": -0.94}, {"name": "섬유·의류", "change_pct": -1.1}, {"name": "건설", "change_pct": -1.13}, {"name": "오락·문화", "change_pct": -1.4}, {"name": "운송·창고", "change_pct": -2.05}]}, "highGroups": [{"sector": "화학", "counts": {"together": 1, "leader": 0, "solo": 2, "mixed": 2}}, {"sector": "운송장비·부품", "counts": {"together": 2, "leader": 0, "solo": 0, "mixed": 1}}, {"sector": "IT 서비스", "counts": {"together": 2, "leader": 0, "solo": 0, "mixed": 0}}, {"sector": "일반서비스", "counts": {"together": 0, "leader": 1, "solo": 1, "mixed": 0}}, {"sector": "기타금융", "counts": {"together": 0, "leader": 0, "solo": 1, "mixed": 0}}, {"sector": "의료·정밀기기", "counts": {"together": 1, "leader": 0, "solo": 0, "mixed": 0}}, {"sector": "제약", "counts": {"together": 1, "leader": 0, "solo": 0, "mixed": 0}}], "lowGroups": [{"sector": "유통", "counts": {"together": 4, "leader": 0, "solo": 0, "mixed": 0}}, {"sector": "화학", "counts": {"together": 3, "leader": 0, "solo": 0, "mixed": 1}}, {"sector": "기타금융", "counts": {"together": 2, "leader": 0, "solo": 0, "mixed": 0}}, {"sector": "부동산", "counts": {"together": 2, "leader": 0, "solo": 0, "mixed": 0}}, {"sector": "보험", "counts": {"together": 1, "leader": 0, "solo": 0, "mixed": 0}}, {"sector": "은행", "counts": {"together": 1, "leader": 0, "solo": 0, "mixed": 0}}, {"sector": "일반서비스", "counts": {"together": 1, "leader": 0, "solo": 0, "mixed": 0}}, {"sector": "전기·전자", "counts": {"together": 0, "leader": 0, "solo": 0, "mixed": 1}}, {"sector": "제약", "counts": {"together": 0, "leader": 0, "solo": 0, "mixed": 1}}], "highVerdicts": {"together": "섹터 동반", "leader": "섹터 동반 + 주도주", "solo": "개별 강세(개인기)", "mixed": "혼조"}, "lowVerdicts": {"together": "섹터 동반 약세", "leader": "섹터 약세 + 낙폭 과대", "solo": "개별 약세", "mixed": "혼조"}, "creditTrend": null, "usGainers": [{"ticker": "BYND", "name": "Beyond Meat, Inc.", "pct": 13.31, "high": false, "mcap": 0.2, "small": true}, {"ticker": "PLAY", "name": "Dave & Buster's Entertainment, ", "pct": 9.38, "high": false, "mcap": 0.2, "small": true}, {"ticker": "HSAI", "name": "Hesai Group", "pct": 9.02, "high": false, "mcap": 1.9, "small": true}, {"ticker": "VSAT", "name": "ViaSat, Inc.", "pct": 8.36, "high": false, "mcap": 9.4, "small": true}, {"ticker": "SWBI", "name": "Smith & Wesson Brands, Inc.", "pct": 6.57, "high": true, "mcap": 1.0, "small": true}, {"ticker": "FDMT", "name": "4D Molecular Therapeutics, Inc.", "pct": 6.13, "high": false, "mcap": 0.6, "small": true}, {"ticker": "AMBA", "name": "Ambarella, Inc.", "pct": 6.01, "high": false, "mcap": 1.4, "small": true}, {"ticker": "ARM", "name": "Arm Holdings plc", "pct": 5.8, "high": false, "mcap": 172.0, "small": false}, {"ticker": "RKLB", "name": "Rocket Lab Corporation", "pct": 5.08, "high": false, "mcap": 37.8, "small": false}, {"ticker": "RDWR", "name": "Radware Ltd.", "pct": 5.05, "high": false, "mcap": 1.8, "small": true}, {"ticker": "ILMN", "name": "Illumina, Inc.", "pct": 4.56, "high": false, "mcap": 31.8, "small": false}, {"ticker": "SANM", "name": "Sanmina Corporation", "pct": 4.49, "high": false, "mcap": 8.5, "small": true}, {"ticker": "TWST", "name": "Twist Bioscience Corporation", "pct": 4.4, "high": false, "mcap": 6.8, "small": true}, {"ticker": "SMTC", "name": "Semtech Corporation", "pct": 4.34, "high": false, "mcap": 10.4, "small": true}, {"ticker": "FSLY", "name": "Fastly, Inc.", "pct": 4.3, "high": false, "mcap": 2.9, "small": true}], "usSmallCapB": 20, "usHighSectors": [["헬스케어", 2], ["기술", 2], ["산업재", 1]]}</script>
+<script>
+(function () {
+  "use strict";
+  var D = JSON.parse(document.getElementById("chart-data").textContent);
+  var charts = {};
+  var state = { flowCum: true, market: "KOSPI" };
+
+  function tok(name) {
+    return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  }
+  function signed(v, digits) {
+    var s = Number(v).toLocaleString("ko-KR", { minimumFractionDigits: digits || 0, maximumFractionDigits: digits || 0 });
+    return (v > 0 ? "+" : "") + s;
+  }
+  function pct(v) { return signed(v, 2) + "%"; }
+  function md(iso) { var p = iso.split("-"); return +p[1] + "/" + +p[2]; }
+  function signColor(v, T) { return v >= 0 ? T.upFill : T.downFill; }
+  function endRadius(v, horizontal) {
+    if (horizontal) return v >= 0 ? [0, 4, 4, 0] : [4, 0, 0, 4];
+    return v >= 0 ? [4, 4, 0, 0] : [0, 0, 4, 4];
+  }
+
+  function theme() {
+    return {
+      ink: tok("--ink"), ink2: tok("--ink-2"), muted: tok("--muted"), line: tok("--line"),
+      surface: tok("--surface"), upFill: tok("--up-fill"), downFill: tok("--down-fill"),
+      up: tok("--up"), down: tok("--down"),
+      foreign: tok("--s-foreign"), inst: tok("--s-inst"), kospi: tok("--s-kospi"), kosdaq: tok("--s-kosdaq"),
+      v: { together: tok("--v-together"), leader: tok("--v-leader"), solo: tok("--v-solo"), mixed: tok("--v-mixed") },
+      font: tok("--font-sans"), mono: tok("--font-mono"),
+    };
+  }
+
+  function base(T) {
+    return {
+      animationDuration: 400,
+      textStyle: { fontFamily: T.font, color: T.ink2 },
+      tooltip: {
+        backgroundColor: T.surface, borderColor: T.line, borderWidth: 1, padding: [8, 10],
+        textStyle: { color: T.ink, fontSize: 12.5, fontFamily: T.font },
+        extraCssText: "box-shadow:0 4px 14px rgba(0,0,0,.12);border-radius:8px;",
+        confine: true,
+      },
+    };
+  }
+  function valueAxis(T, fmt) {
+    return {
+      type: "value",
+      axisLabel: { color: T.muted, fontSize: 11, fontFamily: T.mono, formatter: fmt },
+      splitLine: { lineStyle: { color: T.line } },
+      axisLine: { show: false },
+    };
+  }
+  // 막대 끝 숫자 라벨이 들어갈 여유를 양쪽에 둡니다
+  function paddedAxis(T, rows, c) {
+    var vals = rows.map(function (r) { return r.change_pct; });
+    var lo = Math.min(0, Math.min.apply(null, vals)), hi = Math.max(0, Math.max.apply(null, vals));
+    // 숫자 라벨(약 56px)이 들어갈 만큼, 그래프 실제 폭에 맞춰 여백 계산
+    var plotW = Math.max(c.getWidth() - 110, 120), label = 56;
+    var sides = (lo < 0 ? 1 : 0) + (hi > 0 ? 1 : 0);
+    var pad = (hi - lo) * label / Math.max(plotW - sides * label, 40) || 1;
+    return Object.assign(valueAxis(T, function (v) { return v + "%"; }), {
+      min: lo < 0 ? +(lo - pad).toFixed(1) : 0, max: hi > 0 ? +(hi + pad).toFixed(1) : 0,
+      axisLabel: { show: false }, splitLine: { show: false },
+    });
+  }
+  function catAxis(T, data, extra) {
+    return Object.assign({
+      type: "category", data: data,
+      axisTick: { show: false },
+      axisLine: { lineStyle: { color: T.line } },
+      axisLabel: { color: T.ink2, fontSize: 12 },
+    }, extra || {});
+  }
+  function row(color, label, value) {
+    return '<div style="display:flex;gap:14px;justify-content:space-between;align-items:center">' +
+      '<span><i style="display:inline-block;width:8px;height:8px;border-radius:2px;background:' + color + ';margin-right:6px"></i>' +
+      label + "</span><b style=\"font-family:" + tok("--font-mono") + '">' + value + "</b></div>";
+  }
+
+  function mount(id) {
+    var el = document.getElementById(id);
+    if (!el) return null;
+    if (charts[id]) charts[id].dispose();
+    charts[id] = echarts.init(el, null, { renderer: "svg" });
+    return charts[id];
+  }
+
+  // 1. 주요 지수 — 가로 막대 (설정 파일 순서 고정)
+  function drawIndices(T) {
+    var c = mount("c-indices"); if (!c) return;
+    var rows = D.indices;
+    c.setOption(Object.assign(base(T), {
+      grid: { left: 8, right: 8, top: 8, bottom: 8, containLabel: true },
+      xAxis: paddedAxis(T, rows, c),
+      yAxis: catAxis(T, rows.map(function (r) { return r.name; }), { inverse: true, axisLine: { show: false } }),
+      tooltip: Object.assign(base(T).tooltip, {
+        trigger: "item",
+        formatter: function (p) {
+          var r = rows[p.dataIndex];
+          return "<b>" + r.name + "</b><br>" +
+            row(signColor(r.change_pct, T), "등락률", pct(r.change_pct)) +
+            row(T.line, "종가", Number(r.close).toLocaleString("ko-KR", { minimumFractionDigits: 2 })) +
+            row(T.line, "비교 구간", md(r.base_date) + " → " + md(r.end_date));
+        },
+      }),
+      series: [{
+        type: "bar", barWidth: 14,
+        data: rows.map(function (r) {
+          return { value: r.change_pct, itemStyle: { color: signColor(r.change_pct, T), borderRadius: endRadius(r.change_pct, true) } };
+        }),
+        label: {
+          show: true, fontFamily: T.mono, fontSize: 11.5,
+          formatter: function (p) { return pct(p.value); },
+          color: T.ink,
+          position: "right",
+        },
+        labelLayout: function (p) {
+          var v = rows[p.dataIndex].change_pct;
+          return v < 0 ? { x: p.rect.x - 4, align: "right" } : {};
+        },
+      }],
+    }));
+    c.on("click", function (p) { showIntraday(rows[p.dataIndex].name, true); });
+  }
+
+  // 2-a. 순매수 막대 (시장 × 투자자)
+  function drawFlows(T) {
+    var c = mount("c-flows"); if (!c) return;
+    var mk = Object.keys(D.flows.current);
+    var who = [["외국인", T.foreign], ["기관", T.inst]];
+    c.setOption(Object.assign(base(T), {
+      legend: { top: 0, left: 0, icon: "roundRect", itemWidth: 10, itemHeight: 10, textStyle: { color: T.ink2 } },
+      grid: { left: 8, right: 8, top: 34, bottom: 4, containLabel: true },
+      xAxis: catAxis(T, mk),
+      // 막대 끝 숫자가 축 글씨와 겹치지 않게 위아래로 여유
+      yAxis: Object.assign(valueAxis(T, function (v) { return v.toLocaleString("ko-KR"); }), {
+        min: function (v) { return v.min < 0 ? Math.round(v.min * 1.25) : 0; },
+        max: function (v) { return v.max > 0 ? Math.round(v.max * 1.25) : 0; },
+      }),
+      tooltip: Object.assign(base(T).tooltip, {
+        trigger: "axis", axisPointer: { type: "shadow", shadowStyle: { color: "rgba(127,127,127,.08)" } },
+        formatter: function (ps) {
+          return "<b>" + ps[0].name + "</b> 순매수<br>" + ps.map(function (p) {
+            return row(p.color, p.seriesName, signed(p.value) + "억");
+          }).join("");
+        },
+      }),
+      series: who.map(function (w) {
+        return {
+          name: w[0], type: "bar", barWidth: 22, barGap: "30%", color: w[1],
+          data: mk.map(function (m) {
+            var v = D.flows.current[m][w[0]];
+            return { value: v, itemStyle: { borderRadius: endRadius(v, false) } };
+          }),
+          label: { show: true, position: "outside", fontFamily: T.mono, fontSize: 11, color: T.ink2,
+                   formatter: function (p) { return signed(p.value); } },
+        };
+      }),
+    }));
+  }
+
+  // 2-b. 수급 추이 선그래프 (누적 / 기간별)
+  function drawFlowTrend(T, id, market) {
+    var c = mount(id); if (!c) return;
+    var tr = D.flows.trend, labels = tr.labels;
+    function series(arr) {
+      if (!state.flowCum) return arr;
+      var s = 0; return arr.map(function (v) { s += v; return s; });
+    }
+    var who = [["외국인", T.foreign], ["기관", T.inst]];
+    var big = who.some(function (w) { return series(tr[market][w[0]]).some(function (v) { return Math.abs(v) >= 10000; }); });
+    c.setOption(Object.assign(base(T), {
+      title: { text: market, left: 0, top: 0, textStyle: { fontSize: 13, fontWeight: 700, color: T.ink, fontFamily: T.font } },
+      legend: { top: 1, right: 0, icon: "roundRect", itemWidth: 10, itemHeight: 3, textStyle: { color: T.ink2, fontSize: 12 } },
+      grid: { left: 8, right: 12, top: 32, bottom: 4, containLabel: true },
+      xAxis: catAxis(T, labels, { boundaryGap: false, axisLabel: { color: T.muted, fontSize: 11, fontFamily: T.mono, hideOverlap: true } }),
+      yAxis: valueAxis(T, function (v) { return big ? (v / 10000).toFixed(1) + "조" : v.toLocaleString("ko-KR"); }),
+      tooltip: Object.assign(base(T).tooltip, {
+        trigger: "axis", axisPointer: { type: "line", lineStyle: { color: T.muted, type: "dashed" } },
+        formatter: function (ps) {
+          var i = ps[0].dataIndex;
+          return "<b>" + market + " · " + ps[0].name + "</b>" + (state.flowCum ? " (누적)" : "") + "<br>" + ps.map(function (p) {
+            var raw = tr[market][p.seriesName][i];
+            var txt = signed(p.value) + "억" + (state.flowCum ? ' <span style="color:' + T.muted + '">(' + D.unit + " " + signed(raw) + ")</span>" : "");
+            return row(p.color, p.seriesName, txt);
+          }).join("");
+        },
+      }),
+      series: who.map(function (w) {
+        var data = series(tr[market][w[0]]);
+        return {
+          name: w[0], type: "line", color: w[1], data: data, symbol: "circle", symbolSize: 5, showSymbol: false,
+          lineStyle: { width: 2 },
+          emphasis: { focus: "series" },
+          markPoint: {
+            symbol: "circle", symbolSize: 8, itemStyle: { color: w[1], borderColor: T.surface, borderWidth: 2 },
+            data: [{ coord: [labels.length - 1, data[data.length - 1]] }], label: { show: false },
+          },
+          markLine: w[0] === "외국인" ? { silent: true, symbol: "none", label: { show: false },
+                                           lineStyle: { color: T.muted, width: 1, type: "solid", opacity: .5 }, data: [{ yAxis: 0 }] } : undefined,
+        };
+      }),
+    }));
+  }
+
+  // 3. 업종 전체 — 등락률 순 가로 막대
+  function drawSectors(T) {
+    var c = mount("c-sectors"); if (!c) return;
+    var rows = D.sectors[state.market];
+    c.setOption(Object.assign(base(T), {
+      grid: { left: 8, right: 8, top: 4, bottom: 4, containLabel: true },
+      xAxis: paddedAxis(T, rows, c),
+      yAxis: catAxis(T, rows.map(function (r) { return r.name; }), { inverse: true, axisLine: { show: false }, axisLabel: { color: T.ink2, fontSize: 11.5, interval: 0 } }),
+      tooltip: Object.assign(base(T).tooltip, {
+        trigger: "item",
+        formatter: function (p) { return "<b>" + p.name + "</b> · " + state.market + "<br>" + row(p.color, "등락률", pct(p.value)) + row(T.line, "순위", (p.dataIndex + 1) + " / " + rows.length); },
+      }),
+      series: [{
+        type: "bar", barWidth: 12,
+        data: rows.map(function (r) {
+          return { value: r.change_pct, itemStyle: { color: signColor(r.change_pct, T), borderRadius: endRadius(r.change_pct, true) } };
+        }),
+        label: { show: true, position: "right", fontFamily: T.mono, fontSize: 10.5, color: T.ink2, formatter: function (p) { return pct(p.value); } },
+        labelLayout: function (p) { return rows[p.dataIndex].change_pct < 0 ? { x: p.rect.x - 4, align: "right" } : {}; },
+      }],
+    }));
+  }
+
+  // 4. 섹터별 신고가/신저가 종목 수 — 판정별 누적 가로 막대
+  function drawHL(T, id, groups, verdicts) {
+    var c = mount(id); if (!c) return;
+    if (!groups.length) { c.dispose(); delete charts[id]; return; }
+    var kinds = Object.keys(verdicts);
+    var totals = groups.map(function (g) { return kinds.reduce(function (s, k) { return s + g.counts[k]; }, 0); });
+    var series = kinds.map(function (k) {
+      return {
+        name: verdicts[k], type: "bar", stack: "n", barWidth: 14, color: T.v[k],
+        itemStyle: { borderColor: T.surface, borderWidth: 1 },
+        data: groups.map(function (g) { return g.counts[k] || null; }),
+      };
+    });
+    series.push({
+      name: "합계", type: "bar", stack: "n", data: totals.map(function () { return 0; }), silent: true,
+      label: { show: true, position: "right", fontFamily: T.mono, fontSize: 11.5, color: T.ink,
+               formatter: function (p) { return totals[p.dataIndex]; } },
+      itemStyle: { color: "transparent" },
+    });
+    c.setOption(Object.assign(base(T), {
+      grid: { left: 8, right: 30, top: 4, bottom: 4, containLabel: true },
+      xAxis: Object.assign(valueAxis(T), { minInterval: 1 }),
+      yAxis: catAxis(T, groups.map(function (g) { return g.sector; }), { inverse: true, axisLine: { show: false }, axisLabel: { color: T.ink2, fontSize: 12, interval: 0 } }),
+      tooltip: Object.assign(base(T).tooltip, {
+        trigger: "axis", axisPointer: { type: "shadow", shadowStyle: { color: "rgba(127,127,127,.08)" } },
+        formatter: function (ps) {
+          var i = ps[0].dataIndex;
+          return "<b>" + ps[0].name + "</b> · " + totals[i] + "종목<br>" + ps.filter(function (p) { return p.value && p.seriesName !== "합계"; })
+            .map(function (p) { return row(p.color, p.seriesName, p.value + "종목"); }).join("");
+        },
+      }),
+      series: series,
+    }));
+  }
+
+  // 9. 시장 전체 신용융자 잔고
+  function drawCredit(T) {
+    var c = mount("c-credit"); if (!c) return;
+    var ct = D.creditTrend;
+    if (!ct) { c.dispose(); delete charts["c-credit"]; return; }
+    var mk = [["KOSPI", T.kospi], ["KOSDAQ", T.kosdaq]];
+    c.setOption(Object.assign(base(T), {
+      legend: { top: 0, left: 0, icon: "roundRect", itemWidth: 10, itemHeight: 3, textStyle: { color: T.ink2 } },
+      grid: { left: 8, right: 44, top: 30, bottom: 4, containLabel: true },
+      xAxis: catAxis(T, ct.labels, { boundaryGap: false, axisLabel: { color: T.muted, fontSize: 11, fontFamily: T.mono, hideOverlap: true } }),
+      yAxis: Object.assign(valueAxis(T, function (v) { return v + "조"; }), { scale: true }),
+      tooltip: Object.assign(base(T).tooltip, {
+        trigger: "axis", axisPointer: { type: "line", lineStyle: { color: T.muted, type: "dashed" } },
+        formatter: function (ps) {
+          return "<b>" + ps[0].name + "</b> 신용융자 잔고<br>" + ps.map(function (p) { return row(p.color, p.seriesName, p.value.toFixed(2) + "조"); }).join("");
+        },
+      }),
+      series: mk.map(function (m) {
+        var data = ct[m[0]];
+        return {
+          name: m[0], type: "line", color: m[1], data: data, showSymbol: false, symbolSize: 5, lineStyle: { width: 2 },
+          endLabel: { show: true, fontFamily: T.mono, fontSize: 11, color: T.ink2, formatter: function (p) { return p.value.toFixed(1); } },
+        };
+      }),
+    }));
+  }
+
+  // 나스닥 급등 상위 — 가로 막대
+  function drawUsGainers(T) {
+    var c = mount("c-us-gainers"); if (!c) return;
+    var rows = D.usGainers;
+    c.setOption(Object.assign(base(T), {
+      grid: { left: 8, right: 8, top: 4, bottom: 4, containLabel: true },
+      xAxis: paddedAxis(T, rows.map(function (r) { return { change_pct: r.pct }; }), c),
+      yAxis: catAxis(T, rows.map(function (r) { return r.ticker; }), { inverse: true, axisLine: { show: false },
+                     axisLabel: { color: T.ink, fontSize: 11.5, fontFamily: T.mono, interval: 0 } }),
+      tooltip: Object.assign(base(T).tooltip, {
+        trigger: "item",
+        formatter: function (p) {
+          var r = rows[p.dataIndex];
+          return "<b>" + r.ticker + "</b> " + r.name + (r.high ? " · 52주 신고가" : "") + "<br>" +
+            row(signColor(r.pct, T), "등락률", pct(r.pct)) +
+            row(T.line, "시가총액", r.mcap != null ? "$" + r.mcap.toFixed(1) + "B" + (r.small ? " (중소형)" : "") : "–");
+        },
+      }),
+      series: [{
+        type: "bar", barWidth: 12,
+        // 중소형주(시총 기준 미만)는 속이 빈 점선 막대로 구분
+        data: rows.map(function (r) {
+          var col = signColor(r.pct, T);
+          return { value: r.pct, itemStyle: r.small
+            ? { color: "transparent", borderColor: col, borderWidth: 1.5, borderType: "dashed", borderRadius: endRadius(r.pct, true) }
+            : { color: col, borderRadius: endRadius(r.pct, true) } };
+        }),
+        label: { show: true, position: "right", fontFamily: T.mono, fontSize: 11, color: T.ink2, formatter: function (p) { return pct(p.value); } },
+      }],
+    }));
+  }
+
+  // 나스닥 신고가 — 섹터별 종목 수
+  function drawUsHighs(T) {
+    var c = mount("c-us-highs"); if (!c) return;
+    var rows = D.usHighSectors;
+    c.setOption(Object.assign(base(T), {
+      grid: { left: 8, right: 30, top: 4, bottom: 4, containLabel: true },
+      xAxis: Object.assign(valueAxis(T), { minInterval: 1 }),
+      yAxis: catAxis(T, rows.map(function (r) { return r[0]; }), { inverse: true, axisLine: { show: false }, axisLabel: { color: T.ink2, fontSize: 12, interval: 0 } }),
+      tooltip: Object.assign(base(T).tooltip, {
+        trigger: "item", formatter: function (p) { return "<b>" + p.name + "</b><br>" + row(p.color, "신고가", p.value + "종목"); },
+      }),
+      series: [{
+        type: "bar", barWidth: 12, color: T.upFill,
+        itemStyle: { borderRadius: [0, 4, 4, 0] },
+        data: rows.map(function (r) { return r[1]; }),
+        label: { show: true, position: "right", fontFamily: T.mono, fontSize: 11.5, color: T.ink },
+      }],
+    }));
+  }
+
+  // 1-1. 지수 장중 캔들 (한국식: 상승 빨강 / 하락 파랑)
+  var intraName = Object.keys(D.intraday || {})[0];
+  function drawIntraday(T) {
+    var c = mount("c-intraday"); if (!c || !intraName) return;
+    var d = D.intraday[intraName], bars = d.bars, prev = d.prev_close;
+    var weekly = D.mode === "weekly";
+    var labels = bars.map(function (b) { return b[0]; });
+    function day(i) { return labels[i].split(" ")[0]; }
+    c.setOption(Object.assign(base(T), {
+      grid: { left: 8, right: 64, top: 12, bottom: 4, containLabel: true },
+      xAxis: catAxis(T, labels, {
+        boundaryGap: true,
+        axisLabel: {
+          color: T.muted, fontSize: 11, fontFamily: T.mono, hideOverlap: true,
+          // 주간: 날짜가 바뀌는 첫 봉에만 날짜 / 일간: 시각
+          interval: weekly ? function (i) { return i === 0 || day(i) !== day(i - 1); } : "auto",
+          formatter: function (v) { return weekly ? v.split(" ")[0] : v.split(" ")[1]; },
+        },
+      }),
+      yAxis: Object.assign(valueAxis(T, function (v) { return v.toLocaleString("ko-KR"); }), { scale: true }),
+      tooltip: Object.assign(base(T).tooltip, {
+        trigger: "axis", axisPointer: { type: "cross", lineStyle: { color: T.muted }, label: { backgroundColor: T.ink2 } },
+        formatter: function (ps) {
+          var b = bars[ps[0].dataIndex], ch = (b[4] / prev - 1) * 100;
+          function f(v) { return v.toLocaleString("ko-KR", { minimumFractionDigits: 2 }); }
+          var when = b[0].indexOf("종가") > 0 ? b[0] + " (장 마감 동시호가 포함)" : b[0] + " (" + d.tz + ")";
+          return "<b>" + intraName + "</b> · " + when + "<br>" +
+            row(T.line, "시가", f(b[1])) + row(T.line, "고가", f(b[2])) + row(T.line, "저가", f(b[3])) +
+            row(ch >= 0 ? T.upFill : T.downFill, "종가", f(b[4])) +
+            row(T.line, weekly ? "지난주 대비" : "전일 대비", pct(ch));
+        },
+      }),
+      series: [{
+        type: "candlestick", name: intraName, barMaxWidth: 12,
+        data: bars.map(function (b) { return [b[1], b[4], b[3], b[2]]; }),   // [시, 종, 저, 고]
+        itemStyle: { color: T.upFill, color0: T.downFill, borderColor: T.upFill, borderColor0: T.downFill },
+        markLine: prev ? {
+          silent: true, symbol: "none",
+          lineStyle: { color: T.muted, type: "dashed", width: 1 },
+          label: { color: T.ink2, fontFamily: T.mono, fontSize: 11, formatter: function () { return prev.toLocaleString("ko-KR"); } },
+          data: [{ yAxis: prev }],
+        } : undefined,
+      }],
+    }), true);
+  }
+  function showIntraday(name, scroll) {
+    if (!D.intraday || !D.intraday[name]) return;
+    intraName = name;
+    document.getElementById("intra-name").textContent = name;
+    document.getElementById("intra-tz").textContent = D.intraday[name].tz;
+    document.querySelectorAll(".ix-chips button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.ix === name)); });
+    drawIntraday(theme());
+    // 차트 칸 크기가 늦게 정해지는 경우에 대비해 한 번 더 맞춤
+    setTimeout(function () { if (charts["c-intraday"]) charts["c-intraday"].resize(); }, 50);
+    if (scroll) document.getElementById("intraday").scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }
+
+  function drawAll() {
+    if (typeof echarts === "undefined") {
+      // 그래프 프로그램을 못 불러온 경우 (네트워크·광고 차단 등) 빈 칸 대신 안내
+      document.querySelectorAll(".chart").forEach(function (el) {
+        el.innerHTML = '<p class="note" style="padding:12px">그래프를 불러오지 못했습니다. 새로고침하거나 광고 차단을 잠시 꺼 주세요.</p>';
+      });
+      return;
+    }
+    var T = theme();
+    drawIndices(T);
+    drawIntraday(T);
+    drawFlows(T);
+    drawFlowTrend(T, "c-flow-kospi", "KOSPI");
+    drawFlowTrend(T, "c-flow-kosdaq", "KOSDAQ");
+    drawSectors(T);
+    drawHL(T, "c-highs", D.highGroups, D.highVerdicts);
+    drawHL(T, "c-lows", D.lowGroups, D.lowVerdicts);
+    drawCredit(T);
+    drawUsGainers(T);
+    drawUsHighs(T);
+  }
+
+  // ── 버튼 ──
+  document.querySelectorAll(".ix-chips button, .ix-btn").forEach(function (b) {
+    b.addEventListener("click", function () { showIntraday(b.dataset.ix, b.classList.contains("ix-btn")); });
+  });
+
+  function press(group, btn) {
+    group.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
+  }
+  var cum = document.getElementById("flow-cum"), each = document.getElementById("flow-each");
+  [cum, each].forEach(function (b) {
+    b && b.addEventListener("click", function () {
+      state.flowCum = b === cum; press(b.parentNode, b);
+      var T = theme(); drawFlowTrend(T, "c-flow-kospi", "KOSPI"); drawFlowTrend(T, "c-flow-kosdaq", "KOSDAQ");
+    });
+  });
+  document.querySelectorAll("[data-market]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      state.market = b.dataset.market; press(b.parentNode, b);
+      document.querySelectorAll("[data-sector-market]").forEach(function (el) { el.hidden = el.dataset.sectorMarket !== state.market; });
+      drawSectors(theme());
+    });
+  });
+  document.querySelectorAll("[data-hl]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      press(b.parentNode, b);
+      document.querySelectorAll("[data-hl-panel]").forEach(function (el) { el.hidden = el.dataset.hlPanel !== b.dataset.hl; });
+    });
+  });
+
+  // ── 크기·테마 변화에 맞춰 다시 그리기 ──
+  if (window.ResizeObserver) {
+    var ro = new ResizeObserver(function (entries) {
+      entries.forEach(function (e) { var c = charts[e.target.id]; if (c) c.resize(); });
+    });
+    document.querySelectorAll(".chart").forEach(function (el) { ro.observe(el); });
+  }
+  if (window.matchMedia) {
+    var mq = window.matchMedia("(prefers-color-scheme: dark)");
+    (mq.addEventListener ? mq.addEventListener.bind(mq, "change") : mq.addListener.bind(mq))(drawAll);
+  }
+  new MutationObserver(drawAll).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+
+  drawAll();
+  // 글꼴·화면 배치가 늦게 끝나도 그래프가 비지 않도록, 페이지가 다 뜬 뒤 크기를 다시 맞춤
+  window.addEventListener("load", function () {
+    Object.keys(charts).forEach(function (id) { charts[id].resize(); });
+  });
+  window.addEventListener("resize", function () {
+    Object.keys(charts).forEach(function (id) { charts[id].resize(); });
+  });
+})();
+</script>
+</body>
+</html>

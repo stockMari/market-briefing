@@ -2,42 +2,42 @@
  "label": "2026-W51",
  "start": "2026-12-14",
  "end": "2026-12-18",
- "total": 75,
- "headline": "실적 발표 75건 · 월요일 27건으로 최다",
+ "total": 71,
+ "headline": "실적 발표 71건 · 목요일 23건으로 최다",
  "days": [
   {
    "date": "2026-12-14",
    "dow": "월",
-   "total": 27,
+   "total": 10,
    "bmo": {
-    "total": 2,
+    "total": 0,
     "shown": [],
     "more": [],
-    "small": 2
+    "small": 0
    },
    "amc": {
-    "total": 24,
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "tns": {
+    "total": 10,
     "shown": [
      {
       "ticker": "ORCL",
       "company": "Oracle Corporation",
       "date": "2026-12-14",
-      "slot": "amc",
-      "mcap_b": 303.0,
+      "slot": "tns",
+      "mcap_b": 336.5,
       "eps_est": 1.89,
-      "eps_act": null,
-      "surprise": null,
+      "eps_act": 2.04,
+      "surprise": 7.96,
       "watch": true
      }
     ],
     "more": [],
-    "small": 23
-   },
-   "tns": {
-    "total": 1,
-    "shown": [],
-    "more": [],
-    "small": 1
+    "small": 9
    },
    "events": [],
    "checks": [
@@ -47,23 +47,23 @@
   {
    "date": "2026-12-15",
    "dow": "화",
-   "total": 9,
+   "total": 21,
    "bmo": {
-    "total": 5,
+    "total": 0,
     "shown": [],
     "more": [],
-    "small": 5
+    "small": 0
    },
    "amc": {
-    "total": 4,
+    "total": 18,
     "shown": [
      {
-      "ticker": "HEI",
+      "ticker": "HEI-A",
       "company": "HEICO Corporation",
       "date": "2026-12-15",
       "slot": "amc",
-      "mcap_b": 50.9,
-      "eps_est": 1.64,
+      "mcap_b": 36.5,
+      "eps_est": null,
       "eps_act": null,
       "surprise": null,
       "watch": false
@@ -73,7 +73,7 @@
       "company": "Nordson Corporation",
       "date": "2026-12-15",
       "slot": "amc",
-      "mcap_b": 18.2,
+      "mcap_b": 17.9,
       "eps_est": 3.46,
       "eps_act": null,
       "surprise": null,
@@ -81,13 +81,13 @@
      }
     ],
     "more": [],
-    "small": 2
+    "small": 16
    },
    "tns": {
-    "total": 0,
+    "total": 3,
     "shown": [],
     "more": [],
-    "small": 0
+    "small": 3
    },
    "events": [
     {
@@ -107,14 +107,14 @@
    "dow": "수",
    "total": 9,
    "bmo": {
-    "total": 5,
+    "total": 6,
     "shown": [
      {
       "ticker": "JBL",
       "company": "Jabil Inc.",
       "date": "2026-12-16",
       "slot": "bmo",
-      "mcap_b": 23.9,
+      "mcap_b": 24.4,
       "eps_est": 4.05,
       "eps_act": null,
       "surprise": null,
@@ -125,7 +125,7 @@
       "company": "The Toro Company",
       "date": "2026-12-16",
       "slot": "bmo",
-      "mcap_b": 9.6,
+      "mcap_b": 9.3,
       "eps_est": 0.98,
       "eps_act": null,
       "surprise": null,
@@ -133,25 +133,25 @@
      }
     ],
     "more": [],
-    "small": 3
+    "small": 4
    },
    "amc": {
-    "total": 4,
+    "total": 3,
     "shown": [
      {
-      "ticker": "LEN",
+      "ticker": "LEN-B",
       "company": "Lennar Corporation",
       "date": "2026-12-16",
       "slot": "amc",
-      "mcap_b": 18.1,
-      "eps_est": 1.44,
+      "mcap_b": 16.4,
+      "eps_est": null,
       "eps_act": null,
       "surprise": null,
       "watch": false
      }
     ],
     "more": [],
-    "small": 3
+    "small": 2
    },
    "tns": {
     "total": 0,
@@ -184,7 +184,7 @@
       "company": "Accenture plc",
       "date": "2026-12-17",
       "slot": "bmo",
-      "mcap_b": 141.1,
+      "mcap_b": 134.6,
       "eps_est": 3.94,
       "eps_act": null,
       "surprise": null,
@@ -195,7 +195,7 @@
       "company": "Cintas Corporation",
       "date": "2026-12-17",
       "slot": "bmo",
-      "mcap_b": 88.6,
+      "mcap_b": 87.1,
       "eps_est": 1.36,
       "eps_act": null,
       "surprise": null,
@@ -206,7 +206,7 @@
       "company": "General Mills, Inc.",
       "date": "2026-12-17",
       "slot": "bmo",
-      "mcap_b": 16.9,
+      "mcap_b": 16.7,
       "eps_est": 0.93,
       "eps_act": null,
       "surprise": null,
@@ -217,8 +217,8 @@
       "company": "FactSet Research Systems Inc.",
       "date": "2026-12-17",
       "slot": "bmo",
-      "mcap_b": 10.9,
-      "eps_est": 5.01,
+      "mcap_b": 10.4,
+      "eps_est": 5.0,
       "eps_act": null,
       "surprise": null,
       "watch": false
@@ -235,8 +235,8 @@
       "company": "Micron Technology, Inc.",
       "date": "2026-12-17",
       "slot": "amc",
-      "mcap_b": 858.9,
-      "eps_est": 38.32,
+      "mcap_b": 863.8,
+      "eps_est": 38.44,
       "eps_act": null,
       "surprise": null,
       "watch": true
@@ -246,7 +246,7 @@
       "company": "NIKE, Inc.",
       "date": "2026-12-17",
       "slot": "amc",
-      "mcap_b": 50.7,
+      "mcap_b": 50.3,
       "eps_est": 0.37,
       "eps_act": null,
       "surprise": null,
@@ -281,16 +281,16 @@
   {
    "date": "2026-12-18",
    "dow": "금",
-   "total": 7,
+   "total": 8,
    "bmo": {
-    "total": 7,
+    "total": 8,
     "shown": [
      {
       "ticker": "CCL",
       "company": "Carnival Corporation Ltd.",
       "date": "2026-12-18",
       "slot": "bmo",
-      "mcap_b": 39.6,
+      "mcap_b": 38.1,
       "eps_est": 0.22,
       "eps_act": null,
       "surprise": null,
@@ -301,7 +301,7 @@
       "company": "Darden Restaurants, Inc.",
       "date": "2026-12-18",
       "slot": "bmo",
-      "mcap_b": 26.2,
+      "mcap_b": 26.1,
       "eps_est": 2.25,
       "eps_act": null,
       "surprise": null,
@@ -309,7 +309,7 @@
      }
     ],
     "more": [],
-    "small": 5
+    "small": 6
    },
    "amc": {
     "total": 0,
@@ -377,5 +377,5 @@
   "watchlist": 33,
   "logo_url": "https://financialmodelingprep.com/image-stock/{ticker}.png"
  },
- "generated_at": "2026-12-14T18:45+09:00"
+ "generated_at": "2026-12-16T00:49+09:00"
 }
