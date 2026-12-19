@@ -1,0 +1,242 @@
+{
+ "label": "2026-W52",
+ "start": "2026-12-21",
+ "end": "2026-12-25",
+ "total": 27,
+ "headline": "실적 발표 27건 · 월요일 20건으로 최다 · GDP 확정치, PCE 물가",
+ "days": [
+  {
+   "date": "2026-12-21",
+   "dow": "월",
+   "total": 20,
+   "bmo": {
+    "total": 5,
+    "shown": [],
+    "more": [],
+    "small": 5
+   },
+   "amc": {
+    "total": 14,
+    "shown": [],
+    "more": [],
+    "small": 14
+   },
+   "tns": {
+    "total": 1,
+    "shown": [],
+    "more": [],
+    "small": 1
+   },
+   "events": [],
+   "checks": []
+  },
+  {
+   "date": "2026-12-22",
+   "dow": "화",
+   "total": 5,
+   "bmo": {
+    "total": 2,
+    "shown": [
+     {
+      "ticker": "PAYX",
+      "company": "Paychex, Inc.",
+      "date": "2026-12-22",
+      "slot": "bmo",
+      "mcap_b": 39.1,
+      "eps_est": 1.28,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [],
+    "small": 1
+   },
+   "amc": {
+    "total": 3,
+    "shown": [],
+    "more": [],
+    "small": 3
+   },
+   "tns": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "events": [
+    {
+     "date": "2026-12-22",
+     "time": "10:00",
+     "title": "컨퍼런스보드 소비자신뢰 (Dec)",
+     "importance": 2,
+     "key": "소비자신뢰",
+     "country": "US",
+     "tz": "ET"
+    }
+   ],
+   "checks": []
+  },
+  {
+   "date": "2026-12-23",
+   "dow": "수",
+   "total": 1,
+   "bmo": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "amc": {
+    "total": 1,
+    "shown": [],
+    "more": [],
+    "small": 1
+   },
+   "tns": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "events": [
+    {
+     "date": "2026-12-23",
+     "time": "08:30",
+     "title": "GDP 확정치 (Q3)",
+     "importance": 3,
+     "key": "GDP",
+     "country": "US",
+     "tz": "ET"
+    },
+    {
+     "date": "2026-12-23",
+     "time": "08:30",
+     "title": "PCE 물가 (Nov)",
+     "importance": 3,
+     "key": "PCE",
+     "country": "US",
+     "tz": "ET"
+    },
+    {
+     "date": "2026-12-23",
+     "time": "08:30",
+     "title": "내구재 주문 (Nov)",
+     "importance": 1,
+     "key": "내구재",
+     "country": "US",
+     "tz": "ET"
+    }
+   ],
+   "checks": []
+  },
+  {
+   "date": "2026-12-24",
+   "dow": "목",
+   "total": 1,
+   "bmo": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "amc": {
+    "total": 1,
+    "shown": [],
+    "more": [],
+    "small": 1
+   },
+   "tns": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "events": [],
+   "checks": []
+  },
+  {
+   "date": "2026-12-25",
+   "dow": "금",
+   "total": 0,
+   "bmo": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "amc": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "tns": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "events": [
+    {
+     "date": "2026-12-25",
+     "time": "",
+     "title": "한국·미국 증시 휴장 (성탄절)",
+     "importance": 1,
+     "country": "KR",
+     "tz": "KST",
+     "category": "휴장",
+     "key": ""
+    }
+   ],
+   "checks": []
+  }
+ ],
+ "later": {
+  "start": "2026-12-28",
+  "end": "2027-01-08",
+  "days": [
+   {
+    "date": "2027-01-05",
+    "dow": "화",
+    "events": [
+     "10:00 ISM 제조업 (Dec)"
+    ],
+    "earnings": []
+   },
+   {
+    "date": "2027-01-06",
+    "dow": "수",
+    "events": [
+     "08:15 ADP 민간고용 (Dec)"
+    ],
+    "earnings": []
+   },
+   {
+    "date": "2027-01-07",
+    "dow": "목",
+    "events": [
+     "10:00 ISM 서비스업 (Dec)"
+    ],
+    "earnings": []
+   },
+   {
+    "date": "2027-01-08",
+    "dow": "금",
+    "events": [
+     "08:30 비농업 고용 (Dec)",
+     "08:30 실업률 (Dec)"
+    ],
+    "earnings": []
+   }
+  ],
+  "min_mcap_b": 100
+ },
+ "filters": {
+  "min_mcap_b": 8,
+  "per_slot": 6,
+  "watchlist": 33,
+  "logo_url": "https://financialmodelingprep.com/image-stock/{ticker}.png"
+ },
+ "generated_at": "2026-12-19T11:20+09:00"
+}
