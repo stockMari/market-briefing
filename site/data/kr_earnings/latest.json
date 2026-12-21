@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "lookback_days": 14,
- "generated_at": "2026-12-21T09:49+09:00",
+ "generated_at": "2026-12-22T07:08+09:00",
  "results": [
   {
    "period": "26년 4Q",
@@ -39,7 +39,7 @@
    "date": "2026-12-16",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801175",
-   "mcap_eok": 288643,
+   "mcap_eok": 289693,
    "op_margin": null
   },
   {
@@ -78,7 +78,7 @@
    "date": "2026-12-16",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801247",
-   "mcap_eok": 178702,
+   "mcap_eok": 185072,
    "op_margin": null
   },
   {
@@ -126,7 +126,7 @@
    "date": "2026-12-10",
    "consolidated": true,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800165",
-   "mcap_eok": 45814,
+   "mcap_eok": 45340,
    "op_margin": null
   },
   {
@@ -165,7 +165,7 @@
    "date": "2026-12-10",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800127",
-   "mcap_eok": 32356,
+   "mcap_eok": 33371,
    "op_margin": null
   },
   {
@@ -204,7 +204,7 @@
    "date": "2026-12-09",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800511",
-   "mcap_eok": 23896,
+   "mcap_eok": 24557,
    "op_margin": null
   },
   {
@@ -243,7 +243,7 @@
    "date": "2026-12-16",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800597",
-   "mcap_eok": 18535,
+   "mcap_eok": 18670,
    "op_margin": null
   },
   {
@@ -282,11 +282,22 @@
    "date": "2026-12-09",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800624",
-   "mcap_eok": 2635,
+   "mcap_eok": 2650,
    "op_margin": null
   }
  ],
  "events": [
+  {
+   "date": "2026-12-21",
+   "time": "",
+   "name": "아이지넷",
+   "code": "462980",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900204"
+  },
   {
    "date": "2026-12-21",
    "time": "",
@@ -319,6 +330,17 @@
    "how": "오프라인 설명회",
    "earnings": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800463"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "",
+   "name": "인텔리빅스",
+   "code": "420610",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900207"
   },
   {
    "date": "2026-12-22",
