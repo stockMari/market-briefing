@@ -2,18 +2,18 @@
  "label": "2026-W52",
  "start": "2026-12-21",
  "end": "2026-12-25",
- "total": 27,
- "headline": "실적 발표 27건 · 월요일 20건으로 최다 · PCE 물가, GDP 확정치",
+ "total": 26,
+ "headline": "실적 발표 26건 · 월요일 16건으로 최다 · GDP 확정치, PCE 물가",
  "days": [
   {
    "date": "2026-12-21",
    "dow": "월",
-   "total": 20,
+   "total": 16,
    "bmo": {
-    "total": 5,
+    "total": 0,
     "shown": [],
     "more": [],
-    "small": 5
+    "small": 0
    },
    "amc": {
     "total": 14,
@@ -22,10 +22,10 @@
     "small": 14
    },
    "tns": {
-    "total": 1,
+    "total": 2,
     "shown": [],
     "more": [],
-    "small": 1
+    "small": 2
    },
    "events": [],
    "checks": []
@@ -33,16 +33,16 @@
   {
    "date": "2026-12-22",
    "dow": "화",
-   "total": 5,
+   "total": 8,
    "bmo": {
-    "total": 2,
+    "total": 5,
     "shown": [
      {
       "ticker": "PAYX",
       "company": "Paychex, Inc.",
       "date": "2026-12-22",
       "slot": "bmo",
-      "mcap_b": 39.1,
+      "mcap_b": 38.3,
       "eps_est": 1.28,
       "eps_act": null,
       "surprise": null,
@@ -50,7 +50,7 @@
      }
     ],
     "more": [],
-    "small": 1
+    "small": 4
    },
    "amc": {
     "total": 3,
@@ -103,18 +103,18 @@
     {
      "date": "2026-12-23",
      "time": "08:30",
-     "title": "PCE 물가 (Nov)",
+     "title": "GDP 확정치 (Q3)",
      "importance": 3,
-     "key": "PCE",
+     "key": "GDP",
      "country": "US",
      "tz": "ET"
     },
     {
      "date": "2026-12-23",
      "time": "08:30",
-     "title": "GDP 확정치 (Q3)",
+     "title": "PCE 물가 (Nov)",
      "importance": 3,
-     "key": "GDP",
+     "key": "PCE",
      "country": "US",
      "tz": "ET"
     },
@@ -238,5 +238,5 @@
   "watchlist": 33,
   "logo_url": "https://financialmodelingprep.com/image-stock/{ticker}.png"
  },
- "generated_at": "2026-12-21T09:47+09:00"
+ "generated_at": "2026-12-22T07:04+09:00"
 }
