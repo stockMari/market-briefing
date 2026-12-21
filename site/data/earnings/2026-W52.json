@@ -3,7 +3,7 @@
  "start": "2026-12-21",
  "end": "2026-12-25",
  "total": 27,
- "headline": "실적 발표 27건 · 월요일 20건으로 최다 · GDP 확정치, PCE 물가",
+ "headline": "실적 발표 27건 · 월요일 20건으로 최다 · PCE 물가, GDP 확정치",
  "days": [
   {
    "date": "2026-12-21",
@@ -103,18 +103,18 @@
     {
      "date": "2026-12-23",
      "time": "08:30",
-     "title": "GDP 확정치 (Q3)",
+     "title": "PCE 물가 (Nov)",
      "importance": 3,
-     "key": "GDP",
+     "key": "PCE",
      "country": "US",
      "tz": "ET"
     },
     {
      "date": "2026-12-23",
      "time": "08:30",
-     "title": "PCE 물가 (Nov)",
+     "title": "GDP 확정치 (Q3)",
      "importance": 3,
-     "key": "PCE",
+     "key": "GDP",
      "country": "US",
      "tz": "ET"
     },
@@ -238,5 +238,5 @@
   "watchlist": 33,
   "logo_url": "https://financialmodelingprep.com/image-stock/{ticker}.png"
  },
- "generated_at": "2026-12-19T11:20+09:00"
+ "generated_at": "2026-12-21T09:47+09:00"
 }
