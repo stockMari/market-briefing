@@ -1,0 +1,70 @@
+{%- set current = 'proxy' %}{%- set page_title = 'Proxy Sheet ' ~ p.as_of %}
+{% include "_top.html" %}
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow"><b>Proxy Trading Sheet</b> · {{ p.as_of }}</div>
+    <h1>프록시 매매 시트</h1>
+    <div class="period"><span>미국 테마가 움직이면 → 다음 날 한국 관련 테마도 따라갈까? · 신호 기준 ±{{ p.signal_pct }}% · 신뢰도는 최근 {{ p.lookback_days }}거래일</span></div>
+  </div>
+</section>
+
+<main>
+<div class="wrap">
+  {%- set sigs = p.themes | selectattr('signal') | list %}
+  <p class="headline-bar">{% if sigs %}오늘의 신호: {% for r in sigs %}{{ r.name }} {{ r.us_1d | pct(1) }}{% if not loop.last %} · {% endif %}{% endfor %}{% else %}오늘은 ±{{ p.signal_pct }}% 넘게 움직인 미국 테마가 없습니다{% endif %}</p>
+
+  <section class="panel" aria-labelledby="h-px">
+    <div class="panel-head">
+      <div><span class="kicker">US → KR</span><h2 id="h-px">테마별 프록시 현황</h2></div>
+      <a class="note" href="{{ root }}data/proxy/latest.csv" download>엑셀·구글시트용 CSV 받기</a>
+    </div>
+    <div class="tbl-wrap">
+      <table class="px-table">
+        <thead><tr>
+          <th>테마</th><th class="r">미국 1일</th><th class="r">미국 5일</th><th>신호</th>
+          <th class="r">한국 1일</th><th class="r">한국 5일</th>
+          <th class="r">선행 상관</th><th class="r">적중률</th><th>최근 60일 <span class="note"><i class="lg us"></i>미국 <i class="lg kr"></i>한국</span></th>
+        </tr></thead>
+        <tbody>
+        {%- for r in p.themes %}
+          <tr class="{% if r.signal %}px-sig{% endif %}">
+            <td><b>{{ r.name }}</b>
+              <details class="px-more"><summary>종목 보기</summary>
+                <p><span class="note">미국 {{ r.us_date | md }}</span> {% for m in r.us_members %}<span class="tk">{{ m.ticker }}</span> <span class="num {{ m.chg | sign }}">{{ m.chg | pct(1) }}</span>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+                <p><span class="note">한국 {{ r.kr_date | md }}</span> {% for m in r.kr_members %}{{ m.name }} <span class="num {{ m.chg | sign }}">{{ m.chg | pct(1) }}</span>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+                <p class="note">최근 짝: {% for x in r.recent %}미국 {{ x.us_date | md }} <span class="num {{ x.us | sign }}">{{ x.us | pct(1) }}</span> → 한국 {{ x.kr_date | md }} <span class="num {{ x.kr | sign }}">{{ x.kr | pct(1) }}</span>{% if not loop.last %} / {% endif %}{% endfor %}</p>
+              </details>
+            </td>
+            <td class="r num {{ r.us_1d | sign }}"><b>{{ r.us_1d | pct(2) }}</b></td>
+            <td class="r num {{ r.us_5d | sign }}">{{ r.us_5d | pct(1) }}</td>
+            <td>{% if r.signal %}<span class="flag {{ 'up' if '강세' in r.signal else 'down' }}">{{ r.signal }}</span>{% else %}<span class="note">–</span>{% endif %}</td>
+            <td class="r num {{ r.kr_1d | sign }}">{{ r.kr_1d | pct(2) }}</td>
+            <td class="r num {{ r.kr_5d | sign }}">{{ r.kr_5d | pct(1) }}</td>
+            <td class="r num">{{ '%.2f' | format(r.corr) if r.corr is not none else '–' }}</td>
+            <td class="r num">{% if r.hit_rate is not none %}{{ r.hit_rate }}% <span class="note">({{ r.hit_n }}회)</span>{% else %}–{% endif %}</td>
+            <td>{{ (r.us_curve, r.kr_curve) | spark2 }}</td>
+          </tr>
+        {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+    <div class="bb-note note">
+      <p><b>보는 법</b> — 아침에 <b>미국 1일</b>이 크게 움직인 테마(신호)를 찾고, <b>선행 상관</b>과 <b>적중률</b>이 높은 테마일수록 한국장이 따라갈 가능성이 컸다는 뜻이에요.</p>
+      <p><b>선행 상관</b>: 미국 테마 하루 등락과 <b>그다음 한국 거래일</b> 테마 등락의 상관계수(-1~1, 0.3 이상이면 꽤 따라감). <b>적중률</b>: 미국 테마가 ±{{ p.signal_pct }}% 넘게 움직인 날, 다음 날 한국 테마가 같은 방향이었던 비율.</p>
+      <p><b>한국 1일</b>은 가장 최근 한국 장의 등락이라, 오늘 아침 기준으로는 아직 미국 움직임이 반영되기 전 값이에요. 테마·종목은 <code>proxy_map.yaml</code>에서 고칠 수 있어요. 과거 통계일 뿐 투자 판단은 본인 책임입니다.</p>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>데이터: Yahoo Finance (동일 비중 바스켓)</span>
+    <span>생성: {{ p.generated_at[:16] | replace('T', ' ') }} KST</span>
+  </div>
+</footer>
+{%- if standalone %}
+</body>
+</html>
+{%- endif %}

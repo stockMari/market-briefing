@@ -18,7 +18,7 @@ KST = timezone(timedelta(hours=9))
 
 def main():
     ap = argparse.ArgumentParser(description="마켓 브리핑 만들기")
-    ap.add_argument("--mode", choices=["daily", "weekly", "earnings", "buyback", "kr_earnings"])
+    ap.add_argument("--mode", choices=["daily", "weekly", "earnings", "buyback", "kr_earnings", "proxy"])
     ap.add_argument("--date", help="실행일 (YYYY-MM-DD). 비우면 오늘")
     ap.add_argument("--sample", action="store_true", help="샘플 데이터로 만들기")
     ap.add_argument("--preview", help="미리보기용 HTML 저장 경로")
@@ -37,10 +37,13 @@ def main():
         return
     if args.mode == "earnings":
         update_earnings(run_date, cfg, site_dir)
-        if args.mode == "daily":
-            update_buyback(run_date, cfg, site_dir)
         pages = build_site(site_dir, preview_path=args.preview and ROOT / args.preview)
         print(f"[완료] 실적 캘린더 · 페이지 {len(pages)}개 생성")
+        return
+    if args.mode == "proxy":
+        update_proxy(run_date, site_dir)
+        pages = build_site(site_dir, preview_path=args.preview and ROOT / args.preview)
+        print(f"[완료] 프록시 시트 · 페이지 {len(pages)}개 생성")
         return
     if args.mode == "kr_earnings":
         update_kr_earnings(run_date, cfg, site_dir)
@@ -61,6 +64,7 @@ def main():
         print("[7] 시장 요약 3줄")
         report["summary"], report["summary_source"] = make_summary(report, cfg)
         update_earnings(run_date, cfg, site_dir)
+        update_proxy(run_date, site_dir)
         if args.mode == "daily":
             update_kr_earnings(run_date, cfg, site_dir)
             update_buyback(run_date, cfg, site_dir)
@@ -98,6 +102,19 @@ def update_buyback(run_date, cfg: dict, site_dir):
         save_buyback(collect_buybacks(run_date, cfg), site_dir)
     except Exception as e:  # noqa: BLE001
         print(f"  ! 자사주 스크리닝 실패: {e}")
+
+
+def update_proxy(run_date, site_dir):
+    """프록시 매매 시트 (미국 테마 → 한국 테마). 실패해도 리포트는 계속 만듦."""
+    print("[11] 프록시 시트")
+    try:
+        from briefing.proxy import collect_proxy, to_csv
+        from briefing.site import PROXY_FILE, save_latest
+        data = collect_proxy(run_date)
+        save_latest(data, site_dir, PROXY_FILE)
+        (site_dir / PROXY_FILE).with_suffix(".csv").write_text(to_csv(data), encoding="utf-8")
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! 프록시 시트 실패: {e}")
 
 
 def update_kr_earnings(run_date, cfg: dict, site_dir):

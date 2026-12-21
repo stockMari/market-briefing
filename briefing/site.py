@@ -19,6 +19,7 @@ from .judge import HIGH_VERDICTS, LOW_VERDICTS
 MODES = ("daily", "weekly")
 HAS_BUYBACK = False
 HAS_KR_EARN = False
+HAS_PROXY = False
 
 
 # ── 숫자 표시 형식 ─────────────────────────────────────────
@@ -67,10 +68,28 @@ def f_spark(vals, w=96, h=26):
         f'<circle cx="{pts[-1][0]:.1f}" cy="{pts[-1][1]:.1f}" r="2.2" fill="{color}"/></svg>')
 
 
+def f_spark2(pair, w=150, h=34):
+    """미국(청록)·한국(보라) 누적 등락 두 줄 그래프."""
+    us, kr = [x for x in pair[0] or [] if x is not None], [x for x in pair[1] or [] if x is not None]
+    if len(us) < 2 or len(kr) < 2:
+        return ""
+    lo, hi = min(us + kr + [0]), max(us + kr + [0])
+    span = hi - lo or 1
+    y = lambda v: h - 2 - (v - lo) / span * (h - 4)  # noqa: E731
+
+    def line(v, color):
+        pts = " ".join(f"{2 + i * (w - 4) / (len(v) - 1):.1f},{y(x):.1f}" for i, x in enumerate(v))
+        return f'<polyline points="{pts}" fill="none" stroke="{color}" stroke-width="1.5"/>'
+    return Markup(f'<svg class="spark" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" '
+                  f'aria-label="최근 60일 누적: 미국 {us[-1]:+.1f}%, 한국 {kr[-1]:+.1f}%">'
+                  f'<line x1="0" x2="{w}" y1="{y(0):.1f}" y2="{y(0):.1f}" stroke="var(--line)"/>'
+                  f'{line(us, "var(--s-foreign)")}{line(kr, "var(--s-inst)")}</svg>')
+
+
 def _env() -> Environment:
     env = Environment(loader=FileSystemLoader(ROOT / "templates"),
                       autoescape=select_autoescape(["html"]))
-    env.filters.update(num=f_num, signed=f_signed, pct=f_pct, pp=f_pp, sign=f_sign, md=f_md, spark=f_spark)
+    env.filters.update(num=f_num, signed=f_signed, pct=f_pct, pp=f_pp, sign=f_sign, md=f_md, spark=f_spark, spark2=f_spark2)
     env.globals.update(is_small_cap=is_small_cap, small_cap_limit=small_cap_limit)
     return env
 
@@ -165,6 +184,7 @@ def load_earnings(site_dir: Path) -> list[dict]:
 
 BUYBACK_FILE = Path("data") / "buyback" / "latest.json"
 KR_EARN_FILE = Path("data") / "kr_earnings" / "latest.json"
+PROXY_FILE = Path("data") / "proxy" / "latest.json"
 
 
 def save_latest(data: dict, site_dir: Path, rel: Path) -> Path:
@@ -189,7 +209,8 @@ def manifest(reports: dict[str, list[dict]], earnings: list[dict] | None = None)
     out = {"earnings": [{"label": w["label"], "start": w["start"], "end": w["end"], "total": w["total"]}
                         for w in earnings or []],
            "buyback": [{"label": "index"}] if HAS_BUYBACK else [],
-           "kr_earnings": [{"label": "index"}] if HAS_KR_EARN else []}
+           "kr_earnings": [{"label": "index"}] if HAS_KR_EARN else [],
+           "proxy": [{"label": "index"}] if HAS_PROXY else []}
     for m, items in reports.items():
         out[m] = []
         for r in items:
@@ -235,7 +256,9 @@ def _chart_payload(report: dict) -> dict:
 
 def build_site(site_dir: Path, preview_path: Path | None = None) -> list[Path]:
     """data/ 에 쌓인 모든 리포트로 페이지를 다시 만듭니다 (지난 리포트 목록이 항상 최신이 되도록)."""
-    global HAS_BUYBACK, HAS_KR_EARN
+    global HAS_BUYBACK, HAS_KR_EARN, HAS_PROXY
+    px_path = site_dir / PROXY_FILE
+    HAS_PROXY = px_path.exists()
     bb_path = site_dir / BUYBACK_FILE
     HAS_BUYBACK = bb_path.exists()
     ke_path = site_dir / KR_EARN_FILE
@@ -244,6 +267,13 @@ def build_site(site_dir: Path, preview_path: Path | None = None) -> list[Path]:
     weeks = load_earnings(site_dir)
     man = manifest(reports, weeks)
     written = []
+    if HAS_PROXY:
+        out = site_dir / "proxy" / "index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        px = json.loads(px_path.read_text(encoding="utf-8"))
+        out.write_text(_env().get_template("proxy.html").render(p=px, manifest=man, root="../", standalone=True),
+                       encoding="utf-8")
+        written.append(out)
     if HAS_KR_EARN:
         out = site_dir / "kr_earnings" / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
