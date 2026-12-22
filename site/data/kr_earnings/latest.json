@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "lookback_days": 14,
- "generated_at": "2026-12-22T16:25+09:00",
+ "generated_at": "2026-12-23T06:21+09:00",
  "results": [
   {
    "period": "26년 4Q",
@@ -39,7 +39,7 @@
    "date": "2026-12-16",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801175",
-   "mcap_eok": 289693,
+   "mcap_eok": 293891,
    "op_margin": null
   },
   {
@@ -78,7 +78,7 @@
    "date": "2026-12-16",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801247",
-   "mcap_eok": 185072,
+   "mcap_eok": 188610,
    "op_margin": null
   },
   {
@@ -126,7 +126,7 @@
    "date": "2026-12-10",
    "consolidated": true,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800165",
-   "mcap_eok": 45340,
+   "mcap_eok": 45774,
    "op_margin": null
   },
   {
@@ -165,7 +165,7 @@
    "date": "2026-12-10",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800127",
-   "mcap_eok": 33371,
+   "mcap_eok": 34063,
    "op_margin": null
   },
   {
@@ -204,7 +204,7 @@
    "date": "2026-12-09",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800511",
-   "mcap_eok": 24557,
+   "mcap_eok": 26163,
    "op_margin": null
   },
   {
@@ -243,7 +243,7 @@
    "date": "2026-12-16",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800597",
-   "mcap_eok": 18670,
+   "mcap_eok": 19048,
    "op_margin": null
   },
   {
@@ -282,33 +282,11 @@
    "date": "2026-12-09",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800624",
-   "mcap_eok": 2650,
+   "mcap_eok": 2677,
    "op_margin": null
   }
  ],
  "events": [
-  {
-   "date": "2026-12-21",
-   "time": "",
-   "name": "아이지넷",
-   "code": "462980",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900204"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "",
-   "name": "오픈놀",
-   "code": "440320",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900647"
-  },
   {
    "date": "2026-12-22",
    "time": "10:00",
@@ -363,6 +341,17 @@
    "how": "간담회",
    "earnings": true,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800817"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "",
+   "name": "삼진",
+   "code": "032750",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900664"
   }
  ],
  "stats": {
@@ -370,6 +359,6 @@
   "op_up": 0,
   "op_down": 0,
   "turnaround": 0,
-  "ir_upcoming": 5
+  "ir_upcoming": 2
  }
 }
