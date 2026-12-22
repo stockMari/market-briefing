@@ -19,6 +19,59 @@
     <div><span class="note">최근 2주 소각 결정</span><b class="num">{{ st.cancels_2w }}건</b></div>
   </div>
 
+  {%- if b.pace_rule %}
+  {%- set paced = b.plans | selectattr('pace') | list %}
+  {%- set rush = paced | selectattr('pace.group', 'equalto', 'rush') | sort(attribute='pace.ratio', reverse=True) | list %}
+  {%- set light = paced | selectattr('pace.group', 'equalto', 'light') | sort(attribute='pace.ratio') | list %}
+  {%- macro eok(v) %}{{ '{:,.0f}'.format(v / 1e8) if v >= 1e10 else '%.1f' | format(v / 1e8) if v >= 1e8 else '%.2f' | format(v / 1e8) }}억{% endmacro %}
+  {%- macro pace_table(items) %}
+    <div class="tbl-wrap">
+      <table class="bb-table">
+        <thead><tr>
+          <th>회사</th><th class="r">속도</th><th class="r">원래<br>하루</th><th class="r">앞으로<br>하루</th>
+          <th class="r">남은 금액</th><th class="r">남은<br>거래일</th><th class="r">하루 거래량<br>대비</th><th>참고</th>
+        </tr></thead>
+        <tbody>
+        {%- for p in items %}{% set c = p.pace %}
+          <tr>
+            <td><a href="{{ p.url }}" target="_blank" rel="noopener"><b>{{ p.name }}</b></a> <span class="code">{{ p.code }}</span>{% if p.market == 'KOSDAQ' %} <span class="mkt">KQ</span>{% endif %}
+              <br><span class="co">총 {{ eok(p.amount or 0) }} · {{ p.start | md }}~{{ p.end | md }} · 추정 {{ p.progress_pct }}% 매입</span></td>
+            <td class="r num"><b>{{ '%.1f' | format(c.ratio) }}배</b></td>
+            <td class="r num">{{ eok(c.base_amt) }}</td>
+            <td class="r num"><b>{{ eok(c.need_amt) }}</b></td>
+            <td class="r num">{{ eok(c.remain_amt) }}</td>
+            <td class="r num">{{ c.days_left }}일</td>
+            <td class="r num">{{ '%.1f%%' | format(c.vol_pct) if c.vol_pct is not none else '–' }}</td>
+            <td>{% if c.full %}<span class="bst">다 산 듯</span> {% endif %}{% if c.limited %}<span class="bst">한도 부족</span> {% endif %}{% if c.heavy %}<span class="bst">거래량 부담</span> {% endif %}{% if c.unseen %}<span class="bst">매입 흔적 없음</span>{% endif %}</td>
+          </tr>
+        {%- else %}<tr><td colspan="8" class="note">해당 없음</td></tr>{% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {%- endmacro %}
+  <section class="panel" id="rush" aria-labelledby="h-rush">
+    <div class="panel-head">
+      <div><span class="kicker">Catch-up buying</span><h2 id="h-rush">몰아서 사야 하는 곳</h2></div>
+      <span class="note">원래 하루 금액의 {{ b.pace_rule.rush_x }}배 이상 · {{ rush | length }}곳</span>
+    </div>
+    {{ pace_table(rush) }}
+  </section>
+  <section class="panel" id="light" aria-labelledby="h-light">
+    <div class="panel-head">
+      <div><span class="kicker">Little left to buy</span><h2 id="h-light">더 살 여력이 적은 곳</h2></div>
+      <span class="note">원래 하루 금액의 {{ b.pace_rule.light_x }}배 이하 · {{ light | length }}곳</span>
+    </div>
+    {{ pace_table(light) }}
+    <p class="note bb-note">
+      <b>계산</b>: 원래 하루 = 총 예정 수량 ÷ 전체 거래일, 앞으로 하루 = 남은 수량 ÷ 남은 거래일 (금액은 현재가 기준). 예) 100억을 20일이면 하루 5억인데, 5일 남기고 50억이 남았으면 하루 10억 = <b>2.0배</b>.
+      산 수량은 <b>기타법인 순매수로 추정</b>한 값이라 실제와 다를 수 있어요. 특히 <b>매입 흔적 없음</b>은 정말 안 샀을 수도, 다른 법인의 매도에 가려졌을 수도 있습니다.
+      신탁·공개매수·장외취득은 이 방법으로 추정할 수 없어 뺐습니다.
+      <br><b>거래량 부담</b>: 앞으로 하루 살 수량이 최근 20일 평균 거래량의 {{ b.pace_rule.heavy_vol_pct }}% 이상. <b>한도 부족</b>: 매일 하루 매수 한도까지 사도 기간 안에 다 못 삼.
+      {%- if b.pace_rule.relief %} 하루 매수 한도는 {{ b.pace_rule.relief.start }}~{{ b.pace_rule.relief.end }} 동안 한시 완화되어, 이 기간이 남아 있는 회사에는 한도 부족을 표시하지 않습니다.{% endif %}
+    </p>
+  </section>
+  {%- endif %}
+
   <section class="panel" id="plans" aria-labelledby="h-plans">
     <div class="panel-head">
       <div><span class="kicker">Buyback plans</span><h2 id="h-plans">자사주 매입 현황</h2></div>

@@ -143,9 +143,10 @@ def collect_buybacks(run_date: date, cfg: dict, log=print) -> dict:
                 bgn, edd = _date(it.get("aqexpd_bgd")), _date(it.get("aqexpd_edd"))
                 shares, amount = _num(it.get("aqpln_stk_ostk")), _num(it.get("aqpln_prc_ostk"))
                 how, why = it.get("aq_mth", ""), it.get("aq_pp", "")
+                limit = _num(it.get("d1_prodlm_ostk"))      # 공시에 적힌 1일 매수 주문수량 한도
             else:
                 bgn, edd = _date(it.get("ctr_pd_bgd")), _date(it.get("ctr_pd_edd"))
-                shares, amount = None, _num(it.get("ctr_prc"))
+                shares, amount, limit = None, _num(it.get("ctr_prc")), None
                 how, why = f"신탁계약 ({it.get('ctr_cns_int', '')})", it.get("ctr_pp", "")
             if not bgn or not edd:
                 continue
@@ -154,7 +155,7 @@ def collect_buybacks(run_date: date, cfg: dict, log=print) -> dict:
                           "rcept_no": it.get("rcept_no", f["rcept_no"]),
                           "decided": f"{f['rcept_dt'][:4]}-{f['rcept_dt'][4:6]}-{f['rcept_dt'][6:]}",
                           "start": bgn.isoformat(), "end": edd.isoformat(),
-                          "shares": shares, "amount": amount, "how": how.strip(), "why": why.strip()})
+                          "shares": shares, "amount": amount, "day_limit": limit, "how": how.strip(), "why": why.strip()})
     # 같은 공시가 정정으로 여러 번 오면 접수번호 기준 최신 하나만
     dedup = {}
     for p in sorted(plans, key=lambda p: p["rcept_no"]):
@@ -176,9 +177,9 @@ def collect_buybacks(run_date: date, cfg: dict, log=print) -> dict:
         else:
             p["status"] = "진행 중"
 
-    add_progress(plans, run_date, log)
+    add_progress(plans, run_date, log, bc)
     for p in plans:   # 값을 못 구한 칸은 화면에 '–'로
-        for k in ("cap_pct", "time_pct", "progress_pct", "other_corp_net", "price_chg", "shares_est"):
+        for k in ("cap_pct", "time_pct", "progress_pct", "other_corp_net", "price_chg", "shares_est", "pace"):
             p.setdefault(k, None)
 
     def simple(kind):
@@ -198,6 +199,7 @@ def collect_buybacks(run_date: date, cfg: dict, log=print) -> dict:
         "as_of": run_date.isoformat(), "lookback_days": look,
         "generated_at": datetime.now(KST).isoformat(timespec="minutes"),
         "plans": plans,
+        "pace_rule": {**pace_rule(bc), "relief": bc.get("limit_relief") or None},
         "cancels": simple("cancel"), "disposals": simple("dispose"),
         "stats": {
             "active": sum(p["status"] == "진행 중" for p in plans),
@@ -208,7 +210,54 @@ def collect_buybacks(run_date: date, cfg: dict, log=print) -> dict:
     }
 
 
-def add_progress(plans: list[dict], run_date: date, log):
+def pace_rule(bc: dict) -> dict:
+    return {"rush_x": bc.get("rush_x", 1.5), "light_x": bc.get("light_x", 0.5), "heavy_vol_pct": bc.get("heavy_vol_pct", 25)}
+
+
+def future_days(after: date, end: date, holidays) -> list[date]:
+    """after 다음 날부터 end 까지의 거래일 (주말·휴장일 제외)."""
+    off = {str(h) for h in holidays or []}
+    n = (end - after).days
+    days = [after + timedelta(days=i) for i in range(1, n + 1)]
+    return [d for d in days if d.weekday() < 5 and d.isoformat() not in off]
+
+
+def calc_pace(p: dict, last: date, days_done: int, price: float | None, avg_vol: float | None, bc: dict) -> dict | None:
+    """남은 기간에 하루 얼마씩 사야 하는지. 예) 100억을 20일 → 하루 5억이 원래 속도,
+    5일 남았는데 50억이 남았으면 하루 10억 = 2배 → '몰아서 사야 함'.
+
+    직접 장내매수만 계산: 신탁은 기타법인 수급에 거의 안 잡히고, 공개매수·장외취득은 매일 사는 방식이 아님."""
+    if p["kind"] != "direct" or p["status"] != "진행 중" or not p["shares"] or p.get("other_corp_net") is None:
+        return None
+    if re.search("공개매수|장외", p["how"]):
+        return None
+    left = future_days(last, date.fromisoformat(p["end"]), bc.get("krx_holidays"))
+    if not left or not days_done:
+        return None
+    price = price or (p["amount"] or 0) / p["shares"]      # 현재가가 없으면 공시 단가
+    remain = max(p["shares"] - max(p["other_corp_net"], 0), 0)
+    base, need = p["shares"] / (days_done + len(left)), remain / len(left)
+    ratio = need / base
+    r = pace_rule(bc)
+    # 하루 매수 한도 (한시 완화 기간에 걸친 날이 하루라도 있으면 전량 주문이 가능하므로 막히지 않음)
+    relief = bc.get("limit_relief") or {}
+    free = any(str(relief.get("start", "9999")) <= d.isoformat() <= str(relief.get("end", "")) for d in left)
+    limit = p.get("day_limit")
+    vol_pct = round(need / avg_vol * 100, 1) if avg_vol else None
+    return {
+        "as_of": last.isoformat(), "days_left": len(left), "days_total": days_done + len(left),
+        "base_amt": round(base * price), "need_amt": round(need * price), "remain_amt": round(remain * price),
+        "ratio": round(ratio, 2), "vol_pct": vol_pct,
+        "group": "rush" if ratio >= r["rush_x"] else "light" if ratio <= r["light_x"] else "normal",
+        "full": remain == 0,
+        "unseen": p["other_corp_net"] < p["shares"] * 0.01,          # 산 흔적이 거의 없음 → 추정이 틀렸을 수 있음
+        "limited": bool(limit and not free and need > limit),        # 매일 한도까지 사도 다 못 채움
+        "limit_amt": round(limit * price) if limit else None,
+        "heavy": bool(vol_pct and vol_pct >= r["heavy_vol_pct"]),
+    }
+
+
+def add_progress(plans: list[dict], run_date: date, log, bc: dict | None = None):
     """KRX 기타법인 순매수로 매입 진행 정도 추정 + 시총 대비 규모, 결정 후 주가 변화."""
     try:
         from pykrx import stock
@@ -235,7 +284,7 @@ def add_progress(plans: list[dict], run_date: date, log):
             continue
         try:
             vol = call(stock.get_market_trading_volume_by_date, ymd(s), ymd(e), p["code"])
-            px = call(stock.get_market_ohlcv, ymd(s - timedelta(days=7)), ymd(e), p["code"])
+            px = call(stock.get_market_ohlcv, ymd(min(s - timedelta(days=7), last - timedelta(days=40))), ymd(e), p["code"])
         except Exception as ex:  # noqa: BLE001
             log(f"  · {p['name']} 수급 조회 실패: {ex}")
             continue
@@ -251,5 +300,7 @@ def add_progress(plans: list[dict], run_date: date, log):
             before = px[px.index < pd.Timestamp(s)]["종가"]
             base = float(before.iloc[-1]) if len(before) else float(px["종가"].iloc[0])
             p["price_chg"] = round((float(px["종가"].iloc[-1]) / base - 1) * 100, 2)
+        avg_vol = float(px["거래량"].tail(20).mean()) if "거래량" in px.columns and not px.empty else None
+        p["pace"] = calc_pace(p, last, len(vol), price, avg_vol, bc or {})
         n_ok += 1
     log(f"  · 기타법인 수급으로 진행률 추정 {n_ok}건")
