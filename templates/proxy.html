@@ -14,7 +14,8 @@
   {%- set sigs = p.themes | selectattr('signal') | list %}
   {%- set good = sigs | selectattr('grade', 'in', ['잘 따라감', '보통']) | list %}
   {%- set strong_n = p.themes | selectattr('grade', 'equalto', '잘 따라감') | list | length %}
-  <p class="headline-bar">{% if good %}오늘 볼 만한 신호 {{ good | length }}개{% if sigs | length > good | length %} · 한국이 잘 안 따라가는 테마의 신호 {{ sigs | length - good | length }}개는 뺐어요{% endif %}{% elif sigs %}신호 {{ sigs | length }}개 · 다만 모두 한국이 잘 안 따라가던 테마예요{% else %}±{{ p.signal_pct }}% 넘게 움직인 미국 테마가 없습니다{% endif %}</p>
+  {%- set us_last = p.themes | map(attribute='us_date') | max %}{%- set kr_last = p.themes | map(attribute='kr_date') | max %}
+  <p class="headline-bar">{% if kr_last > us_last %}미국 {{ us_last | md }} 신호는 {{ kr_last | md }} 한국장에서 이미 지나갔어요 · 새 신호는 다음 미국장이 끝난 뒤에 나와요{% elif good %}오늘 볼 만한 신호 {{ good | length }}개{% if sigs | length > good | length %} · 한국이 잘 안 따라가는 테마의 신호 {{ sigs | length - good | length }}개는 뺐어요{% endif %}{% elif sigs %}신호 {{ sigs | length }}개 · 다만 모두 한국이 잘 안 따라가던 테마예요{% else %}±{{ p.signal_pct }}% 넘게 움직인 미국 테마가 없습니다{% endif %}</p>
 
   {%- if good %}
   <section class="px-cards" aria-label="오늘 볼 만한 신호">
