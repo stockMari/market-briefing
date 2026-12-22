@@ -87,6 +87,57 @@ def _full_prices(tickers, idx, start, end, log, tries=3, wait=30):
     return close, open_, _missing_last_day(close, idx)
 
 
+def fill_from_krx(close: pd.DataFrame, open_: pd.DataFrame, kr_end: date, log) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """야후가 빠뜨린 최근 한국 거래일을 거래소(KRX) 시세로 채움.
+
+    야후는 새벽에 직전 한국 거래일을 지수까지 통째로 비워 보내는 일이 있어, 그냥 두면 하루 늦은 시트가 됨.
+    종가는 '전 거래일 값 × (1 + 거래소 등락률)' 로 이어 붙임 (액면분할 등이 있어도 끊기지 않게).
+    """
+    try:
+        from pykrx import stock
+        from .krx import INDEX_CODE, call, index_daily, ymd
+        idx = index_daily(INDEX_CODE["KOSPI"], kr_end - timedelta(days=14), kr_end)["종가"]
+        days = [d for d in idx.index if d <= kr_end]
+        close, open_ = close.copy(), open_.copy()
+        tick = [t for t in close.columns if t != KR_IDX]
+        for i, d in enumerate(days):
+            row = close.loc[d] if d in close.index else pd.Series(np.nan, index=close.columns)
+            # 상장폐지·거래정지로 원래 비는 종목이 있으니, 그 전날보다 확실히 많이 비었을 때만 채움
+            before = close[close.index < d]
+            usual = before[tick].notna().sum(axis=1).tail(5).median() if len(before) else 0
+            if i == 0 or (pd.notna(row.get(KR_IDX)) and row[tick].notna().sum() >= usual * 0.8):
+                continue
+            q = pd.concat([call(stock.get_market_ohlcv, ymd(d), market=m) for m in ("KOSPI", "KOSDAQ")])
+            q.index = q.index.astype(str).str.zfill(6)
+            if (q["종가"] == 0).all():
+                raise RuntimeError(f"{d} 거래소 시세가 비어 있음")
+            if d not in close.index:
+                close.loc[d], open_.loc[d] = np.nan, np.nan
+                close, open_ = close.sort_index(), open_.sort_index()
+            if pd.isna(close.loc[d, KR_IDX]):
+                close.loc[d, KR_IDX] = float(idx[d])
+            prev, n = days[i - 1], 0
+            for t in tick:
+                code = t.split(".")[0]
+                if pd.notna(close.loc[d, t]) or code not in q.index or prev not in close.index or pd.isna(close.loc[prev, t]):
+                    continue
+                r = q.loc[code]
+                if not r["종가"]:
+                    continue
+                close.loc[d, t] = close.loc[prev, t] * (1 + float(r["등락률"]) / 100)
+                if r["시가"]:
+                    open_.loc[d, t] = close.loc[d, t] * float(r["시가"]) / float(r["종가"])
+                n += 1
+            log(f"  · 야후에 없는 한국 {d} 시세를 거래소 자료로 채움 ({n}종목)")
+        last = close[KR_IDX].last_valid_index()
+        if days and last < days[-1]:
+            log(f"  ! 한국 시세가 {last} 까지만 있음 (거래소 최신 {days[-1]})")
+        return close, open_
+    except Exception as e:  # noqa: BLE001
+        log(f"  ! 거래소 시세로 확인·보충 실패, 야후 자료만 사용: {e}")
+        return close, open_
+
+
 def market_caps(tickers, log) -> dict[str, float]:
     """미국 종목 시가총액(달러). 7일간 보관. 새로 못 받으면 예전 값을 사용."""
     cache = json.loads(MCAP_CACHE.read_text()) if MCAP_CACHE.exists() else {}
@@ -207,6 +258,7 @@ def collect_proxy(run_date: date, log=print) -> dict:
     if bad:   # 옛 신호를 오늘 신호처럼 보여주지 않도록 중단 (기존 시트 유지)
         raise RuntimeError(f"미국 {bad} 가격을 받지 못했습니다")
     kr, kr_open, _ = _full_prices(kr_t + [KR_IDX], KR_IDX, start, kr_end, log)
+    kr, kr_open = fill_from_krx(kr, kr_open, kr_end, log)
     us = us[[d <= us_end for d in us.index]]
     kr = kr[[d <= kr_end for d in kr.index]]
     # 최근 5거래일 안에 시세가 있는 종목만 (상장폐지·합병 종목 제외)
@@ -298,7 +350,7 @@ def collect_proxy(run_date: date, log=print) -> dict:
                         "kr": round(float(r["kr"]), 2)} for r in sig_rows[-5:]][::-1],
         })
     out.sort(key=lambda r: (-(r["score"] if r["score"] is not None else -1), -abs(r["us_1d"])))
-    log(f"  · 프록시 테마 {len(out)}개")
+    log(f"  · 프록시 테마 {len(out)}개 (미국 {us.index[-1]}, 한국 {kr_days[-1]} 까지)")
     return {"as_of": run_date.isoformat(), "signal_pct": sig, "lookback_days": look, "us_top": top,
             "score_strong": st.get("score_strong", 60), "score_mid": st.get("score_mid", 40), "recent_days": recent_n,
             "generated_at": datetime.now(KST).isoformat(timespec="minutes"), "themes": out}
