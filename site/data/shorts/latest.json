@@ -2,11 +2,12 @@
  "as_of": "2026-12-21",
  "balance_date": "2026-12-17",
  "balance_prev_date": "2026-12-10",
- "generated_at": "2026-12-22T17:13+09:00",
+ "generated_at": "2026-12-22T17:16+09:00",
  "universe": 433,
  "top": 50,
  "min_mcap_eok": 5000,
  "rule": {
+  "min_ratio": 2,
   "cover_days": 3,
   "up_1d": 5,
   "up_5d": 10,
@@ -1415,7 +1416,7 @@
     "price": true,
     "value": true
    },
-   "state": "squeeze",
+   "state": "",
    "covering": false
   },
   {
@@ -1631,7 +1632,7 @@
     "price": true,
     "value": false
    },
-   "state": "watch",
+   "state": "",
    "covering": false
   },
   {
@@ -1874,7 +1875,7 @@
     "price": true,
     "value": false
    },
-   "state": "watch",
+   "state": "",
    "covering": false
   },
   {

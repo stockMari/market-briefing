@@ -1,11 +1,11 @@
 [12] 공매도 시트
 KRX 로그인 시도...
 KRX 로그인 완료.
-  로그인 시간: 2026-12-22 17:12:06
-  만료 시간: 2026-12-22 18:12:06
+  로그인 시간: 2026-12-22 17:15:30
+  만료 시간: 2026-12-22 18:15:30
   · 시세 2026-11-23 ~ 2026-12-21
 Error occurred in get_shorting_balance_by_ticker: "None of [Index(['ISU_CD', 'BAL_QTY', 'LIST_SHRS', 'BAL_AMT', 'MKTCAP', 'BAL_RTO'], dtype='object')] are in the [columns]"
 Error occurred in get_shorting_balance_by_ticker: "None of [Index(['ISU_CD', 'BAL_QTY', 'LIST_SHRS', 'BAL_AMT', 'MKTCAP', 'BAL_RTO'], dtype='object')] are in the [columns]"
   · 공매도 잔고 기준일 2026-12-17 (비교 2026-12-10)
-  · 시총 5,000억 이상 433종목 → 비중·금액 상위 50 · 스퀴즈 조짐 1
+  · 시총 5,000억 이상 433종목 → 비중·금액 상위 50 · 스퀴즈 조짐 0
 [완료] 공매도 시트 · 페이지 68개 생성
