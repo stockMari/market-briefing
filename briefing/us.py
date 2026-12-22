@@ -82,13 +82,14 @@ def company_info(tickers: list[str], log) -> dict[str, dict]:
     """섹터·업종·상장주식수. 한 번 받은 건 cache/us_info.json 에 30일간 보관."""
     cache = json.loads(INFO_CACHE.read_text()) if INFO_CACHE.exists() else {}
     today = date.today().isoformat()
-    stale = [t for t in tickers if t not in cache
+    stale = [t for t in tickers if t not in cache or "implied" not in cache[t]
              or (date.today() - date.fromisoformat(cache[t].get("ts", "2000-01-01"))).days > 30]
     for t in stale:
         try:
             i = yf.Ticker(t).info or {}
             cache[t] = {"sector": i.get("sector", ""), "industry": i.get("industry", ""),
-                        "name": i.get("shortName") or "", "shares": i.get("sharesOutstanding"), "ts": today}
+                        "name": i.get("shortName") or "", "shares": i.get("impliedSharesOutstanding") or i.get("sharesOutstanding"),
+                        "implied": True, "ts": today}   # implied = A주·C주 등을 합친 전체 주식수
         except Exception as e:  # noqa: BLE001
             log(f"    · {t} 회사 정보 실패: {e}")
         time.sleep(0.3)
@@ -134,11 +135,28 @@ def collect_us(per, run_date: date, cfg: dict, log=print) -> dict | None:
     now_max = src.loc[during, liquid].max()
     is_high = now_max > prior_max
     highs_all = [t for t in liquid if is_high.get(t, False)]
-    # 너무 많으면 거래대금이 큰 순으로 자르기
-    highs = sorted(highs_all, key=lambda t: -dollar_vol[t])[:u.get("max_highs", 60)]
-    gainers = chg.sort_values(ascending=False).head(u.get("top_gainers", 15)).index.tolist()
+    # 시총이 작은 종목은 빼고, 너무 많으면 거래대금이 큰 순으로 자르기
+    min_cap, n_gain = u.get("min_mcap_b", 0), u.get("top_gainers", 15)
+    ranked = chg.dropna().sort_values(ascending=False).index.tolist()
+    info = company_info(sorted(set(highs_all) | set(ranked[:n_gain])), log)
 
-    info = company_info(sorted(set(highs) | set(gainers)), log)
+    def big_enough(t):
+        """시총이 기준 이상인지. 시총을 모르는 종목은 빼지 않음."""
+        shares = info.get(t, {}).get("shares")
+        return not shares or shares * close.at[end, t] / 1e9 >= min_cap
+
+    # 급등주: 작은 종목을 뺀 자리는 다음 순위로 채움
+    gainers, i = [], 0
+    while len(gainers) < n_gain and i < len(ranked):
+        chunk = ranked[i:i + n_gain]
+        info = company_info(chunk, log) if i else info
+        gainers += [t for t in chunk if big_enough(t)]
+        i += n_gain
+    gainers = gainers[:n_gain]
+    n_before = len(highs_all)
+    highs_all = [t for t in highs_all if big_enough(t)]
+    highs = sorted(highs_all, key=lambda t: -dollar_vol[t])[:u.get("max_highs", 60)]
+    log(f"  · 시총 {min_cap}B 미만 신고가 {n_before - len(highs_all)}종목 제외")
     spark_days = [d for d in days if d <= end][-u.get("spark_days", 60):]
 
     def row(t):
@@ -162,7 +180,7 @@ def collect_us(per, run_date: date, cfg: dict, log=print) -> dict | None:
     return {
         "as_of": end.isoformat(), "base": base.isoformat(), "universe": len(liquid),
         "filters": {"min_price": u.get("min_price", 5), "min_dollar_volume_m": u.get("min_dollar_volume_m", 10),
-                    "small_cap_b": u.get("small_cap_b", 20)},
+                    "small_cap_b": u.get("small_cap_b", 20), "min_mcap_b": min_cap},
         "gainers": [row(t) for t in gainers],
         "highs": high_rows, "highs_total": len(highs_all),
         "high_sectors": sorted(sectors.items(), key=lambda kv: -kv[1]),
