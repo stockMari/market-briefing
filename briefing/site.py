@@ -158,6 +158,8 @@ def _by_region(indices):
 def save_report(report: dict, site_dir: Path) -> Path:
     path = site_dir / "data" / report["mode"] / f"{report['label']}.json"
     path.parent.mkdir(parents=True, exist_ok=True)
+    if report.get("us") is None and path.exists():   # 이번에 나스닥을 못 받았으면 같은 리포트의 이전 내용 유지
+        report["us"] = json.loads(path.read_text(encoding="utf-8")).get("us")
     path.write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
     return path
 

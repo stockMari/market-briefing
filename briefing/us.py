@@ -102,6 +102,29 @@ def _r(x, n=2):
     return None if x is None or pd.isna(x) else round(float(x), n)
 
 
+def _last_day(close: pd.DataFrame, run_date: date, per) -> date:
+    return max(d for d in close.index if (d < run_date if per.mode == "daily" else d <= per.target_end))
+
+
+def fill_last_day(data: dict, run_date: date, per, log, tries: int = 3, wait: int = 45) -> dict:
+    """야후가 가끔 마지막 날 가격을 빈칸으로 줌 → 최근 며칠만 다시 받아 채움. 끝내 안 되면 오류."""
+    for n in range(tries + 1):
+        close = data["Close"]
+        end = _last_day(close, run_date, per)
+        prev = [d for d in close.index if d < end][-5:]
+        usual = close.loc[prev].notna().sum(axis=1).median()
+        have = close.loc[end].notna().sum()
+        if have >= usual * 0.8:
+            return data
+        log(f"  ! {end} 가격이 {int(have)}/{int(usual)}종목뿐" + (f" → 다시 받기 {n + 1}/{tries}" if n < tries else ""))
+        if n == tries:
+            raise RuntimeError(f"나스닥 {end} 가격을 받지 못했습니다")
+        if n:
+            time.sleep(wait)
+        fresh = history(list(close.columns), end - timedelta(days=7), run_date, lambda *_: None)
+        data = {k: data[k].combine_first(fresh[k]) for k in data}
+
+
 def collect_us(per, run_date: date, cfg: dict, log=print) -> dict | None:
     u = cfg.get("us", {})
     if not u.get("enabled", True):
@@ -109,6 +132,7 @@ def collect_us(per, run_date: date, cfg: dict, log=print) -> dict | None:
     names = universe(u.get("markets", ["Q"]))
     log(f"  · 나스닥 대상 {len(names)}종목 1년치 시세 받는 중")
     data = history(sorted(names), per.target_base - timedelta(days=400), run_date, log)
+    data = fill_last_day(data, run_date, per, log)
     close, high, vol = data["Close"], data["High"], data["Volume"]
 
     # 기간: Daily = 실행 전날까지 마감된 마지막 거래일, Weekly = 이번 주 금요일까지
