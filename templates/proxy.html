@@ -63,7 +63,9 @@
               <details class="px-more"><summary>자세히</summary>
                 <p><span class="note">미국 {{ r.us_date | md }}</span> {% for m in r.us_members %}<span class="tk">{{ m.ticker }}</span>{% if m.mcap_b %} <span class="note">${{ '{:,.0f}'.format(m.mcap_b) if m.mcap_b >= 10 else m.mcap_b }}B</span>{% endif %} <span class="num {{ m.chg | sign }}">{{ m.chg | pct(1) }}</span>{% if not loop.last %} · {% endif %}{% endfor %} <span class="note">/ 5일</span> <span class="num {{ r.us_5d | sign }}">{{ r.us_5d | pct(1) }}</span></p>
                 <p><span class="note">한국 {{ r.kr_date | md }}</span> <span class="num {{ r.kr_1d | sign }}">{{ r.kr_1d | pct(1) }}</span> <span class="note">/ 5일</span> <span class="num {{ r.kr_5d | sign }}">{{ r.kr_5d | pct(1) }}</span></p>
-                <p><span class="note">종목별 상관·적중률</span><br>{% for m in r.kr_members %}{{ m.name }} <span class="num">{{ '%.2f' | format(m.corr) if m.corr is not none else '–' }}</span>{% if m.hit is not none %} <span class="note num">{{ m.hit }}%</span>{% endif %}{% if not loop.last %} · {% endif %}{% endfor %}</p>
+                {%- if r.note %}<p class="px-warn">⚠ {{ r.note }}</p>{% endif %}
+                <p><span class="note">한국 종목: 관계 · 이유 (상관, 적중률)</span></p>
+                <ul class="px-why">{% for m in r.kr_members %}<li>{% if m.link %}<span class="px-link{{ ' l1' if m.link == '직접' }}">{{ m.link }}</span> {% endif %}<b>{{ m.name }}</b>{% if m.why %} {{ m.why }}{% endif %} <span class="note num">({{ '%.2f' | format(m.corr) if m.corr is not none else '–' }}{% if m.hit is not none %}, {{ m.hit }}%{% endif %})</span></li>{% endfor %}</ul>
                 {%- if r.recent %}
                 <p><span class="note">최근 신호와 결과</span><br>{% for x in r.recent %}미국 {{ x.us_date | md }} <span class="num {{ x.us | sign }}">{{ x.us | pct(1) }}</span> → 한국 {{ x.kr_date | md }} <span class="num {{ x.kr | sign }}">{{ x.kr | pct(1) }}</span> {{ '⭕' if (x.us > 0) == (x.kr > 0) else '❌' }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>
                 {%- endif %}
@@ -92,6 +94,7 @@
       <p><b>상관</b>: 미국 테마와 다음 한국 거래일 테마가 얼마나 같이 움직였는지(-1~1). <b>시장 제외</b>는 S&amp;P500과 KOSPI가 같이 오르내린 몫을 뺀 값이라, 이게 높아야 정말 그 테마를 따라간 거예요. <b>적중률</b>: 미국이 ±{{ p.signal_pct }}% 넘게 움직인 다음 날 한국이 같은 방향이었던 비율.</p>
       <p><b>신호 다음 날 한국</b>: 과거 신호 다음 날의 평균이에요. 하락 신호는 부호를 뒤집어서 <b>+면 신호대로 움직였다</b>는 뜻이에요. <b>시가</b>는 전날 종가에서 아침 시가까지, <b>장중</b>은 시가에서 종가까지예요. 시가에 이미 다 움직였다면 아침에 사도 남는 게 별로 없어요.</p>
       <p><b>장중 성격</b>: 시가 이후에도 신호 방향으로 더 갔으면 "장중에도 이어짐", 반대로 갔으면 "장중 되돌림", 우연과 구분이 안 되면 "장중 방향 없음"이에요.</p>
+      <p><b>한국 종목 고르는 기준</b>: 주가 흐름이 아니라 실제 사업으로 골랐어요. <b>직접</b>은 미국 종목과 같은 사업, <b>공급망</b>은 부품·장비·원료를 대는 회사, <b>간접</b>은 지분을 갖고 있거나 준비 단계인 회사예요. 테마의 "자세히"에서 종목별 이유를 볼 수 있어요.</p>
       <p>미국은 테마 후보 중 시가총액 상위 {{ p.us_top }}개의 평균이에요. 최근 {{ p.lookback_days }}거래일의 과거 통계이고 수수료·세금은 빼지 않았어요. 투자 판단은 본인 책임입니다. 테마와 기준은 <code>proxy_map.yaml</code>에서 고칠 수 있어요.</p>
     </div>
   </section>

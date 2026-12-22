@@ -13,6 +13,7 @@
 import csv
 import io
 import json
+import re
 import time
 from bisect import bisect_right
 from datetime import date, datetime, timedelta, timezone
@@ -169,11 +170,35 @@ def _basket(ret: pd.DataFrame, tickers) -> pd.Series:
     return ret[cols].mean(axis=1, skipna=True) if cols else pd.Series(dtype=float)
 
 
+def kr_info(v) -> dict:
+    """proxy_map.yaml 의 한국 종목 한 줄: "이름" 또는 {name, link, why}."""
+    return {"link": "", "why": "", **v} if isinstance(v, dict) else {"name": v, "link": "", "why": ""}
+
+
+def check_names(themes, log):
+    """적어 둔 이름과 거래소에 등록된 이름이 다르면 알려줌 (종목 코드를 잘못 적는 실수 방지)."""
+    try:
+        from pykrx import stock
+        want = {t.split(".")[0]: kr_info(v)["name"] for th in themes for t, v in th["kr"].items()}
+        clean = lambda s: re.sub(r"[^0-9a-z가-힣]", "", s.lower())  # noqa: E731
+        bad = []
+        for code, name in want.items():
+            real = stock.get_market_ticker_name(code)
+            if not isinstance(real, str) or not real:
+                bad.append(f"{code} {name}→이름 없음")
+            elif clean(real) not in clean(name) and clean(name) not in clean(real):
+                bad.append(f"{code} {name}→{real}")
+        log(f"  · 종목 이름 확인 {len(want)}개" + (f", 다른 이름: {', '.join(bad)}" if bad else ", 모두 일치"))
+    except Exception as e:  # noqa: BLE001
+        log(f"  · 종목 이름 확인 건너뜀: {e}")
+
+
 def collect_proxy(run_date: date, log=print) -> dict:
     conf = yaml.safe_load((ROOT / "proxy_map.yaml").read_text(encoding="utf-8"))
     st = conf.get("settings", {})
     sig, look = st.get("signal_pct", 2.0), st.get("lookback_days", 120)
     themes = conf.get("themes", [])
+    check_names(themes, log)
     us_t = [t for th in themes for t in th["us"]]
     kr_t = [t for th in themes for t in th["kr"]]
     start = run_date - timedelta(days=int(look * 1.6) + 30)
@@ -212,7 +237,7 @@ def collect_proxy(run_date: date, log=print) -> dict:
     out = []
     for th in themes:
         leaders = pick_leaders(th["us"], caps, live, top)
-        kr_names = {t: n for t, n in th["kr"].items() if t in kr_live}
+        kr_names = {t: kr_info(v) for t, v in th["kr"].items() if t in kr_live}
         u, k = _basket(us_ret, leaders).dropna(), _basket(kr_ret, kr_names).dropna()
         if u.empty or k.empty:
             log(f"  ! {th['name']}: 시세가 없어 제외")
@@ -254,13 +279,13 @@ def collect_proxy(run_date: date, log=print) -> dict:
         members_us = [{"ticker": t, "chg": round(float(us_ret[t].dropna().iloc[-1]), 2),
                        "mcap_b": round(caps[t] / 1e9, 1) if caps.get(t) else None}
                       for t in leaders if t in us_ret.columns and not us_ret[t].dropna().empty]
-        members_kr = [{"ticker": t, "name": n, "chg": round(float(kr_ret[t].dropna().iloc[-1]), 2), **stocks[t]}
+        members_kr = [{"ticker": t, **n, "chg": round(float(kr_ret[t].dropna().iloc[-1]), 2), **stocks[t]}
                       for t, n in kr_names.items() if t in kr_ret.columns and not kr_ret[t].dropna().empty]
         hit_rate = round(sum(hits) / len(hits) * 100) if hits else None
         members_kr.sort(key=lambda m: -(m["corr"] if m["corr"] is not None else -9))
         score = follow_score(corr, corr_own, hit_rate, len(hits), st)
         out.append({
-            "name": th["name"], "group": th.get("group", ""), "grade": grade(score, st), "score": score,
+            "name": th["name"], "group": th.get("group", ""), "note": th.get("note", ""), "grade": grade(score, st), "score": score,
             "us_date": last_us_d.isoformat(), "kr_date": k.index[-1].isoformat(),
             "us_1d": round(us_1d, 2), "us_5d": round(us_5d, 2),
             "kr_1d": round(float(k.iloc[-1]), 2), "kr_5d": round(float(((1 + k.tail(5) / 100).prod() - 1) * 100), 2),
@@ -285,12 +310,14 @@ def to_csv(p: dict) -> str:
     w = csv.writer(buf)
     w.writerow(["분류", "테마", "따라가기 점수", "등급", "최근 추세", "미국 기준일", "미국 1일%", "미국 5일%", "신호",
                 "선행상관", "고유상관(시장 제외)", "적중률%", "신호 횟수", "신호 다음날 한국 평균%", "그중 시가 갭%", "그중 장중%",
-                "장중 성격", "한국 기준일", "한국 1일%", "한국 5일%", "미국 종목(시총 상위)", "한국 종목(잘 따라간 순, 상관)"])
+                "장중 성격", "한국 기준일", "한국 1일%", "한국 5일%", "미국 종목(시총 상위)", "한국 종목(잘 따라간 순, 상관)",
+                "종목별 관계와 이유", "주의"])
     for r in p["themes"]:
         x = r["react"] or {}
         w.writerow([r["group"], r["name"], r["score"], r["grade"], r["trend"], r["us_date"], r["us_1d"], r["us_5d"], r["signal"],
                     r["corr"], r["corr_own"], r["hit_rate"], r["hit_n"], x.get("total"), x.get("gap"), x.get("intra"),
                     x.get("kind"), r["kr_date"], r["kr_1d"], r["kr_5d"],
                     " ".join(f"{m['ticker']}({m['chg']:+.1f})" for m in r["us_members"]),
-                    " ".join(f"{m['name']}({m['corr'] if m['corr'] is not None else '-'})" for m in r["kr_members"])])
+                    " ".join(f"{m['name']}({m['corr'] if m['corr'] is not None else '-'})" for m in r["kr_members"]),
+                    " / ".join(f"{m['name']}[{m.get('link', '')}] {m.get('why', '')}" for m in r["kr_members"]), r.get("note", "")])
     return "\ufeff" + buf.getvalue()   # 엑셀에서 한글이 깨지지 않게 BOM
