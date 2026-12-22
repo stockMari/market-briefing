@@ -351,6 +351,17 @@ table.us-fixed col.c-name { width: 40%; }
 .px-grade { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 99px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
 .px-grade.g3 { background: var(--ink); border-color: var(--ink); color: var(--surface); font-weight: 600; }
 .px-grade.g2 { color: var(--ink); }
+.px-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 12px; margin-bottom: 16px; }
+.px-card { margin: 0; font-size: 14px; }
+.px-card p { margin: 8px 0 0; line-height: 1.6; }
+.px-card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.px-big .num { font-size: 20px; font-weight: 700; }
+.px-score { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
+.px-score i { display: block; width: 64px; height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.px-score u { display: block; height: 100%; background: var(--ink); }
+.px-kind { font-size: 12px; color: var(--muted); white-space: nowrap; }
+.px-kind.k1, .px-kind.k2 { color: var(--ink); font-weight: 600; }
+.px-trend { white-space: nowrap; }
 .px-more summary { cursor: pointer; font-size: 12px; color: var(--muted); }
 .px-more p { margin: 4px 0; font-size: 12.5px; white-space: normal; line-height: 1.6; }
 .lg { display: inline-block; width: 10px; height: 2px; vertical-align: middle; margin: 0 2px 0 6px; }
