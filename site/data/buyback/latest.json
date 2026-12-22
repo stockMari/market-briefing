@@ -1,7 +1,7 @@
 {
  "as_of": "2026-12-22",
  "lookback_days": 180,
- "generated_at": "2026-12-22T12:05+09:00",
+ "generated_at": "2026-12-22T14:37+09:00",
  "plans": [
   {
    "corp_code": "00317681",
@@ -12185,53 +12185,6 @@
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260626000389"
   },
   {
-   "corp_code": "00255619",
-   "name": "강원랜드",
-   "code": "035250",
-   "market": "KOSPI",
-   "kind": "direct",
-   "rcept_no": "20261119000369",
-   "decided": "2026-11-19",
-   "start": "2026-11-20",
-   "end": "2026-12-28",
-   "shares": 1430615.0,
-   "amount": 20000000000.0,
-   "how": "장내 직접 매수(직접 취득)",
-   "why": "주주가치 제고",
-   "status": "진행 중",
-   "cap_pct": 0.7,
-   "time_pct": 84,
-   "other_corp_net": 1421477,
-   "other_corp_curve": [
-    -7246,
-    52876,
-    116614,
-    176351,
-    235464,
-    295682,
-    361583,
-    420210,
-    489132,
-    546971,
-    614741,
-    694481,
-    770383,
-    849683,
-    929724,
-    1029087,
-    1128965,
-    1237976,
-    1282030,
-    1381410,
-    1419536,
-    1421477
-   ],
-   "progress_pct": 99.4,
-   "price_chg": -6.78,
-   "shares_est": null,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119000369"
-  },
-  {
    "corp_code": "00664181",
    "name": "인텔리안테크",
    "code": "189300",
@@ -17701,6 +17654,53 @@
    "price_chg": 5.65,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261022000289"
+  },
+  {
+   "corp_code": "00255619",
+   "name": "강원랜드",
+   "code": "035250",
+   "market": "KOSPI",
+   "kind": "direct",
+   "rcept_no": "20261119000369",
+   "decided": "2026-11-19",
+   "start": "2026-11-20",
+   "end": "2026-12-28",
+   "shares": 1430615.0,
+   "amount": 20000000000.0,
+   "how": "장내 직접 매수(직접 취득)",
+   "why": "주주가치 제고",
+   "status": "완료",
+   "cap_pct": 0.7,
+   "time_pct": 84,
+   "other_corp_net": 1421477,
+   "other_corp_curve": [
+    -7246,
+    52876,
+    116614,
+    176351,
+    235464,
+    295682,
+    361583,
+    420210,
+    489132,
+    546971,
+    614741,
+    694481,
+    770383,
+    849683,
+    929724,
+    1029087,
+    1128965,
+    1237976,
+    1282030,
+    1381410,
+    1419536,
+    1421477
+   ],
+   "progress_pct": 99.4,
+   "price_chg": -6.78,
+   "shares_est": null,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119000369"
   },
   {
    "corp_code": "00137997",
@@ -23972,11 +23972,32 @@
  ],
  "cancels": [
   {
+   "name": "상상인",
+   "code": "038540",
+   "market": "KOSDAQ",
+   "date": "2026-12-22",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900291"
+  },
+  {
    "name": "삐아",
    "code": "451250",
    "market": "KOSDAQ",
    "date": "2026-12-22",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900193"
+  },
+  {
+   "name": "HJ중공업",
+   "code": "097230",
+   "market": "KOSPI",
+   "date": "2026-12-22",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800351"
+  },
+  {
+   "name": "MH머트리얼즈",
+   "code": "001080",
+   "market": "KOSPI",
+   "date": "2026-12-22",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800318"
   },
   {
    "name": "오리엔트정공",
@@ -24229,27 +24250,6 @@
    "market": "KOSDAQ",
    "date": "2026-12-11",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900901"
-  },
-  {
-   "name": "대창스틸",
-   "code": "140520",
-   "market": "KOSDAQ",
-   "date": "2026-12-11",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900467"
-  },
-  {
-   "name": "시지메드텍",
-   "code": "056090",
-   "market": "KOSDAQ",
-   "date": "2026-12-11",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900396"
-  },
-  {
-   "name": "SIMPAC",
-   "code": "009160",
-   "market": "KOSPI",
-   "date": "2026-12-11",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800659"
   }
  ],
  "disposals": [
@@ -24535,8 +24535,8 @@
   }
  ],
  "stats": {
-  "active": 191,
-  "active_amount": 3860360782645.0,
+  "active": 190,
+  "active_amount": 3840360782645.0,
   "new_2w": 25,
   "cancels_2w": 40
  }
