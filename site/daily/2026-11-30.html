@@ -344,6 +344,7 @@ table.us-fixed col.c-name { width: 40%; }
 
 /* proxy sheet */
 .px-table td:first-child { white-space: normal; min-width: 170px; }
+.px-table td:first-child:has(details[open]) { min-width: min(340px, 78vw); }
 .px-table tr.px-sig td { background: var(--accent-soft); }
 .px-filter { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin-bottom: 10px; }
 .px-filter select { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 5px 8px; }
@@ -366,6 +367,10 @@ table.us-fixed col.c-name { width: 40%; }
 .sh-table td:nth-child(2) { white-space: normal; min-width: 170px; }
 .sh-on { font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .px-more summary { cursor: pointer; font-size: 12px; color: var(--muted); }
+.px-why { list-style: none; margin: 4px 0; padding: 0; display: grid; gap: 4px; font-size: 12.5px; white-space: normal; line-height: 1.5; }
+.px-link { font-size: 11px; padding: 0 5px; border-radius: 4px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+.px-link.l1 { color: var(--ink); border-color: var(--ink); }
+.px-warn { color: var(--accent); }
 .px-more p { margin: 4px 0; font-size: 12.5px; white-space: normal; line-height: 1.6; }
 .lg { display: inline-block; width: 10px; height: 2px; vertical-align: middle; margin: 0 2px 0 6px; }
 .lg.us { background: var(--s-foreign); } .lg.kr { background: var(--s-inst); }
