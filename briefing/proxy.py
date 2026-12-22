@@ -43,6 +43,31 @@ def _prices(tickers: list[str], start: date, end: date, log) -> tuple[pd.DataFra
     return close, open_.reindex(close.index).where(lambda x: x > 0)
 
 
+def _missing_last_day(close: pd.DataFrame, idx: str) -> date | None:
+    """지수는 있는데 개별 종목 가격이 대부분 빈 마지막 날이 있으면 그 날짜."""
+    if idx not in close.columns or close[idx].dropna().empty:
+        raise RuntimeError(f"{idx} 시세를 받지 못했습니다")
+    end = close[idx].last_valid_index()
+    prev = [d for d in close.index if d < end][-5:]
+    usual = close.loc[prev].notna().sum(axis=1).median()
+    return end if close.loc[end].notna().sum() < usual * 0.8 else None
+
+
+def _full_prices(tickers, idx, start, end, log, tries=3, wait=30):
+    """_prices + 야후가 마지막 날을 빈칸으로 주면 다시 받아 채움. (종가, 시가, 끝내 빈 날짜)"""
+    close, open_ = _prices(tickers, start, end, log)
+    for n in range(tries):
+        bad = _missing_last_day(close, idx)
+        if not bad:
+            return close, open_, None
+        log(f"  ! {bad} 가격이 대부분 비어 있음 ({idx}) → 다시 받기 {n + 1}/{tries}")
+        if n:
+            time.sleep(wait)
+        c2, o2 = _prices(tickers, bad - timedelta(days=7), end, lambda *_: None)
+        close, open_ = close.combine_first(c2), open_.combine_first(o2)
+    return close, open_, _missing_last_day(close, idx)
+
+
 def market_caps(tickers, log) -> dict[str, float]:
     """미국 종목 시가총액(달러). 7일간 보관. 새로 못 받으면 예전 값을 사용."""
     cache = json.loads(MCAP_CACHE.read_text()) if MCAP_CACHE.exists() else {}
@@ -134,8 +159,10 @@ def collect_proxy(run_date: date, log=print) -> dict:
     us_t = [t for th in themes for t in th["us"]]
     kr_t = [t for th in themes for t in th["kr"]]
     start = run_date - timedelta(days=int(look * 1.6) + 30)
-    us, _ = _prices(us_t + [US_IDX], start, run_date - timedelta(days=1), log)
-    kr, kr_open = _prices(kr_t + [KR_IDX], start, run_date - timedelta(days=1), log)
+    us, _, bad = _full_prices(us_t + [US_IDX], US_IDX, start, run_date - timedelta(days=1), log)
+    if bad:   # 옛 신호를 오늘 신호처럼 보여주지 않도록 중단 (기존 시트 유지)
+        raise RuntimeError(f"미국 {bad} 가격을 받지 못했습니다")
+    kr, kr_open, _ = _full_prices(kr_t + [KR_IDX], KR_IDX, start, run_date - timedelta(days=1), log)
     us = us[[d < run_date for d in us.index]]
     kr = kr[[d < run_date for d in kr.index]]
     # 최근 5거래일 안에 시세가 있는 종목만 (상장폐지·합병 종목 제외)

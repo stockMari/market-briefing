@@ -7,6 +7,7 @@
   python run.py --mode weekly --date 2026-10-17   특정 날짜에 실행한 것처럼 만들기
   python run.py --rebuild                저장된 숫자로 페이지만 다시 만들기
 """
+import json
 import argparse
 from datetime import date, datetime, timedelta, timezone
 
@@ -111,6 +112,11 @@ def update_proxy(run_date, site_dir):
         from briefing.proxy import collect_proxy, to_csv
         from briefing.site import PROXY_FILE, save_latest
         data = collect_proxy(run_date)
+        old = site_dir / PROXY_FILE
+        last = lambda p: max((t["us_date"] for t in p["themes"]), default="")  # noqa: E731
+        if old.exists() and last(data) < last(json.loads(old.read_text(encoding="utf-8"))):
+            print("  ! 새로 받은 가격이 기존 시트보다 오래돼서 기존 시트를 유지합니다")
+            return
         save_latest(data, site_dir, PROXY_FILE)
         (site_dir / PROXY_FILE).with_suffix(".csv").write_text(to_csv(data), encoding="utf-8")
     except Exception as e:  # noqa: BLE001
