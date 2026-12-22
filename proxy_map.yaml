@@ -79,6 +79,39 @@ themes:
       "034220.KS": { name: "LG디스플레이", link: 공급망, why: "아이폰·애플워치용 OLED 패널" }
       "090460.KS": { name: "비에이치", link: 공급망, why: "아이폰 OLED용 연성기판" }
 
+  - name: "AI 서버 기판·부품"
+    group: "반도체·AI 하드웨어"
+    us: [TTMI, CLS, FLEX, SANM]
+    kr:
+      "009150.KS": { name: "삼성전기", link: 직접, why: "AI 서버용 MLCC와 고급 반도체 기판" }
+      "007660.KS": { name: "이수페타시스", link: 직접, why: "AI 서버·가속기용 고다층 기판(TTM과 같은 사업)" }
+      "007810.KS": { name: "코리아써키트", link: 직접, why: "인쇄회로기판·반도체 기판" }
+
+  - name: "맞춤형 AI칩 설계"
+    group: "반도체·AI 하드웨어"
+    us: [MRVL, ARM, SNPS, CDNS]
+    kr:
+      "399720.KQ": { name: "가온칩스", link: 직접, why: "주문형 반도체 설계(삼성 파운드리 협력사)" }
+      "200710.KQ": { name: "에이디테크놀로지", link: 직접, why: "주문형 반도체 설계, 해외 수주" }
+      "445090.KQ": { name: "에이직랜드", link: 직접, why: "주문형 반도체 설계(TSMC 협력사)" }
+
+  - name: "반도체 소재"
+    group: "반도체·AI 하드웨어"
+    us: [ENTG, Q, LIN]
+    kr:
+      "357780.KQ": { name: "솔브레인", link: 직접, why: "반도체 식각액·연마재" }
+      "005290.KQ": { name: "동진쎄미켐", link: 직접, why: "반도체 감광액" }
+      "014680.KS": { name: "한솔케미칼", link: 직접, why: "반도체용 과산화수소·전구체" }
+
+  - name: "전력반도체"
+    group: "반도체·AI 하드웨어"
+    us: ['ON', MPWR, NVTS, WOLF]
+    note: "한국 회사들은 차세대(SiC·GaN) 매출이 아직 초기"
+    kr:
+      "000990.KS": { name: "DB하이텍", link: 직접, why: "전력반도체 위탁생산, SiC·GaN 양산 준비" }
+      "218410.KQ": { name: "RFHIC", link: 직접, why: "GaN 반도체. 주로 통신·방산용" }
+      "092220.KS": { name: "KEC", link: 직접, why: "전력반도체 제조" }
+
   # ── 소프트웨어·인터넷 ──
   - name: "빅테크·클라우드"
     group: "소프트웨어·인터넷"
@@ -384,6 +417,14 @@ themes:
       "234340.KQ": { name: "헥토파이낸셜", link: 직접, why: "계좌 결제·정산" }
       "094480.KQ": { name: "갤럭시아머니트리", link: 직접, why: "전자결제, 토큰증권·스테이블코인 준비" }
 
+  - name: "보험"
+    group: "금융·가상자산"
+    us: [PGR, MET, AIG]
+    kr:
+      "032830.KS": { name: "삼성생명", link: 직접, why: "생명보험. 삼성전자 지분 가치의 영향도 큼" }
+      "000810.KS": { name: "삼성화재", link: 직접, why: "손해보험" }
+      "005830.KS": { name: "DB손해보험", link: 직접, why: "손해보험" }
+
   # ── 헬스케어·소비 ──
   - name: "비만치료제"
     group: "헬스케어·소비"
@@ -418,6 +459,23 @@ themes:
       "338220.KQ": { name: "뷰노", link: 직접, why: "의료 AI(심정지 예측)" }
       "394800.KQ": { name: "쓰리빌리언", link: 직접, why: "AI 유전체 진단(템퍼스의 유전자 검사와 비슷)" }
 
+  - name: "미용의료"
+    group: "헬스케어·소비"
+    us: [ABBV, EOLS, INMD]
+    kr:
+      "069620.KS": { name: "대웅제약", link: 공급망, why: "미국 에볼루스에 보툴리눔 톡신 공급" }
+      "145020.KQ": { name: "휴젤", link: 직접, why: "보툴리눔 톡신·필러(애브비 보톡스와 경쟁)" }
+      "214150.KQ": { name: "클래시스", link: 직접, why: "피부미용 의료기기(인모드와 같은 분야)" }
+      "214450.KQ": { name: "파마리서치", link: 직접, why: "피부 재생 주사(리쥬란)" }
+
+  - name: "백신·감염병"
+    group: "헬스케어·소비"
+    us: [MRNA, BNTX, NVAX]
+    kr:
+      "302440.KS": { name: "SK바이오사이언스", link: 직접, why: "백신 개발·위탁생산(노바백스와 협력 이력)" }
+      "006280.KS": { name: "녹십자", link: 직접, why: "독감 백신·혈액제제" }
+      "237690.KQ": { name: "에스티팜", link: 공급망, why: "mRNA·RNA 치료제 원료 생산" }
+
   - name: "화장품"
     group: "헬스케어·소비"
     us: [EL, ULTA, ELF, COTY]
@@ -428,6 +486,14 @@ themes:
       "192820.KS": { name: "코스맥스", link: 공급망, why: "화장품 위탁생산" }
       "161890.KS": { name: "한국콜마", link: 공급망, why: "화장품 위탁생산" }
       "257720.KQ": { name: "실리콘투", link: 공급망, why: "K뷰티 해외 유통" }
+
+  - name: "스포츠웨어·신발"
+    group: "헬스케어·소비"
+    us: [NKE, LULU, ONON]
+    kr:
+      "111770.KS": { name: "영원무역", link: 공급망, why: "룰루레몬·노스페이스 옷 위탁생산" }
+      "241590.KS": { name: "화승엔터프라이즈", link: 공급망, why: "아디다스 신발 위탁생산" }
+      "105630.KS": { name: "한세실업", link: 공급망, why: "미국 의류 브랜드 옷 위탁생산" }
 
   - name: "항공"
     group: "헬스케어·소비"
