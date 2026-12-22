@@ -1,7 +1,7 @@
 {
  "as_of": "2026-12-22",
  "lookback_days": 180,
- "generated_at": "2026-12-22T15:03+09:00",
+ "generated_at": "2026-12-22T15:18+09:00",
  "plans": [
   {
    "corp_code": "00317681",
@@ -1184,13 +1184,16 @@
     "need_amt": 84908938,
     "remain_amt": 3735993275,
     "ratio": 1.2,
-    "vol_pct": 39.7,
+    "avg_value": 195976142,
+    "value_pct": 43.3,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 374500000,
-    "heavy": true
+    "big": true,
+    "heavy": true,
+    "done_pct": 18.8
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001241"
@@ -1848,13 +1851,16 @@
     "need_amt": 12097949,
     "remain_amt": 447624100,
     "ratio": 1.11,
-    "vol_pct": 21.9,
+    "avg_value": 50781778,
+    "value_pct": 23.8,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 66333565,
-    "heavy": false
+    "big": true,
+    "heavy": false,
+    "done_pct": 16.4
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000061"
@@ -2026,13 +2032,16 @@
     "need_amt": 20439912829,
     "remain_amt": 429238169400,
     "ratio": 1.09,
-    "vol_pct": 15.4,
+    "avg_value": 119463547680,
+    "value_pct": 17.1,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 118062884000,
-    "heavy": false
+    "big": true,
+    "heavy": false,
+    "done_pct": 9.1
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261022000004"
@@ -2253,13 +2262,16 @@
     "need_amt": 16302625,
     "remain_amt": 831433875,
     "ratio": 0.87,
-    "vol_pct": 24.6,
+    "avg_value": 68088184,
+    "value_pct": 23.9,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 108418350,
-    "heavy": false
+    "big": true,
+    "heavy": false,
+    "done_pct": 22.8
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000483"
@@ -2440,13 +2452,16 @@
     "need_amt": 208916001,
     "remain_amt": 5640732040,
     "ratio": 1.19,
-    "vol_pct": 39.2,
+    "avg_value": 502167372,
+    "value_pct": 41.6,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 1110302340,
-    "heavy": true
+    "big": true,
+    "heavy": true,
+    "done_pct": 28.0
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030000228"
@@ -2532,13 +2547,16 @@
     "need_amt": 32326918,
     "remain_amt": 420249936,
     "ratio": 1.89,
-    "vol_pct": 58.6,
+    "avg_value": 53358471,
+    "value_pct": 60.6,
     "group": "rush",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 107890879,
-    "heavy": true
+    "big": true,
+    "heavy": true,
+    "done_pct": 30.9
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261012000167"
@@ -2798,13 +2816,16 @@
     "need_amt": 25028797,
     "remain_amt": 700806315,
     "ratio": 1.41,
-    "vol_pct": 139.6,
+    "avg_value": 17924374,
+    "value_pct": 139.6,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 111580215,
-    "heavy": true
+    "big": true,
+    "heavy": true,
+    "done_pct": 31.2
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261102000278"
@@ -3050,13 +3071,16 @@
     "need_amt": 15473322,
     "remain_amt": 371359732,
     "ratio": 0.82,
-    "vol_pct": 31.1,
+    "avg_value": 48723175,
+    "value_pct": 31.8,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 119112304,
-    "heavy": true
+    "big": true,
+    "heavy": true,
+    "done_pct": 42.2
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027000118"
@@ -3262,13 +3286,16 @@
     "need_amt": 46796823,
     "remain_amt": 280780938,
     "ratio": 0.32,
-    "vol_pct": 6.8,
+    "avg_value": 607859760,
+    "value_pct": 7.7,
     "group": "light",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 259480260,
-    "heavy": false
+    "big": false,
+    "heavy": false,
+    "done_pct": 42.8
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000158"
@@ -3969,13 +3996,16 @@
     "need_amt": 54795199,
     "remain_amt": 2246603150,
     "ratio": 1.02,
-    "vol_pct": 22.9,
+    "avg_value": 210054831,
+    "value_pct": 26.1,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 300755290,
-    "heavy": false
+    "big": true,
+    "heavy": true,
+    "done_pct": 17.4
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001638"
@@ -4090,13 +4120,16 @@
     "need_amt": 44749705,
     "remain_amt": 626495870,
     "ratio": 1.15,
-    "vol_pct": 74.1,
+    "avg_value": 58372848,
+    "value_pct": 76.7,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 245471135,
-    "heavy": true
+    "big": true,
+    "heavy": true,
+    "done_pct": 30.0
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261013000261"
@@ -4606,13 +4639,16 @@
     "need_amt": 178318314,
     "remain_amt": 1069909883,
     "ratio": 0.86,
-    "vol_pct": 26.9,
+    "avg_value": 641080369,
+    "value_pct": 27.8,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 374701993,
-    "heavy": true
+    "big": true,
+    "heavy": true,
+    "done_pct": 36.3
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000165"
@@ -4850,13 +4886,16 @@
     "need_amt": 4265957017,
     "remain_amt": 123712753500,
     "ratio": 0.85,
-    "vol_pct": 20.3,
+    "avg_value": 22079583740,
+    "value_pct": 19.3,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 31584969100,
-    "heavy": false
+    "big": true,
+    "heavy": false,
+    "done_pct": 24.5
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261103000268"
@@ -4920,13 +4959,16 @@
     "need_amt": 120161801,
     "remain_amt": 3965339430,
     "ratio": 0.67,
-    "vol_pct": 6.8,
+    "avg_value": 1751319088,
+    "value_pct": 6.9,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 1093845060,
-    "heavy": false
+    "big": false,
+    "heavy": false,
+    "done_pct": 13.1
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000136"
@@ -5354,13 +5396,16 @@
     "need_amt": 52279162,
     "remain_amt": 2038887308,
     "ratio": 0.89,
-    "vol_pct": 19.6,
+    "avg_value": 249875160,
+    "value_pct": 20.9,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 351373392,
-    "heavy": false
+    "big": true,
+    "heavy": false,
+    "done_pct": 22.8
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000117"
@@ -5650,13 +5695,16 @@
     "need_amt": 121838745,
     "remain_amt": 3167807370,
     "ratio": 0.09,
-    "vol_pct": 0.9,
+    "avg_value": 14213243054,
+    "value_pct": 0.9,
     "group": "light",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 6289616970,
-    "heavy": false
+    "big": false,
+    "heavy": false,
+    "done_pct": 21.6
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000020"
@@ -6117,13 +6165,16 @@
     "need_amt": 2660548,
     "remain_amt": 47889870,
     "ratio": 0.15,
-    "vol_pct": 3.3,
+    "avg_value": 74726892,
+    "value_pct": 3.6,
     "group": "light",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 112788690,
-    "heavy": false
+    "big": false,
+    "heavy": false,
+    "done_pct": 27.4
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261019000035"
@@ -6348,13 +6399,16 @@
     "need_amt": 23916296,
     "remain_amt": 860986650,
     "ratio": 0.9,
-    "vol_pct": 22.3,
+    "avg_value": 103415766,
+    "value_pct": 23.1,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 162550905,
-    "heavy": false
+    "big": true,
+    "heavy": false,
+    "done_pct": 17.7
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000437"
@@ -6615,13 +6669,16 @@
     "need_amt": 23424715,
     "remain_amt": 773015600,
     "ratio": 0.65,
-    "vol_pct": 16.3,
+    "avg_value": 137037370,
+    "value_pct": 17.1,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 218211600,
-    "heavy": false
+    "big": true,
+    "heavy": false,
+    "done_pct": 28.2
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000127"
@@ -6842,13 +6899,16 @@
     "need_amt": 26135923,
     "remain_amt": 548854380,
     "ratio": 1.09,
-    "vol_pct": 5.7,
+    "avg_value": 507058428,
+    "value_pct": 5.2,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 149078070,
-    "heavy": false
+    "big": false,
+    "heavy": false,
+    "done_pct": 7.7
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261023000138"
@@ -7106,13 +7166,16 @@
     "need_amt": 89810000,
     "remain_amt": 4939550000,
     "ratio": 0.98,
-    "vol_pct": 16.7,
+    "avg_value": 526764308,
+    "value_pct": 17.0,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 532870800,
-    "heavy": false
+    "big": true,
+    "heavy": false,
+    "done_pct": 7.0
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000372"
@@ -7167,13 +7230,16 @@
     "need_amt": 727039940,
     "remain_amt": 30535677500,
     "ratio": 0.37,
-    "vol_pct": 1.0,
+    "avg_value": 69817139818,
+    "value_pct": 1.0,
     "group": "light",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 16289403000,
-    "heavy": false
+    "big": false,
+    "heavy": false,
+    "done_pct": 6.6
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000377"
@@ -7593,13 +7659,16 @@
     "need_amt": 96289920,
     "remain_amt": 2888697600,
     "ratio": 0.45,
-    "vol_pct": 9.8,
+    "avg_value": 924446370,
+    "value_pct": 10.4,
     "group": "light",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 1314000000,
-    "heavy": false
+    "big": true,
+    "heavy": false,
+    "done_pct": 23.3
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261105000183"
@@ -8259,13 +8328,16 @@
     "need_amt": 35242782,
     "remain_amt": 916312320,
     "ratio": 0.82,
-    "vol_pct": 17.3,
+    "avg_value": 188435050,
+    "value_pct": 18.7,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 265894860,
-    "heavy": false
+    "big": true,
+    "heavy": false,
+    "done_pct": 18.4
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030000255"
@@ -8348,13 +8420,16 @@
     "need_amt": 41829625,
     "remain_amt": 669274000,
     "ratio": 1.43,
-    "vol_pct": 35.0,
+    "avg_value": 118168402,
+    "value_pct": 35.4,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 184332000,
-    "heavy": true
+    "big": true,
+    "heavy": true,
+    "done_pct": 19.6
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261015000207"
@@ -8403,13 +8478,16 @@
     "need_amt": 110221957,
     "remain_amt": 4959988080,
     "ratio": 1.23,
-    "vol_pct": 0.2,
+    "avg_value": 65880600946,
+    "value_pct": 0.2,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 1757568600,
-    "heavy": false
+    "big": false,
+    "heavy": false,
+    "done_pct": 0.0
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000448"
@@ -8659,13 +8737,16 @@
     "need_amt": 34049336,
     "remain_amt": 1668417450,
     "ratio": 0.59,
-    "vol_pct": 8.7,
+    "avg_value": 344948264,
+    "value_pct": 9.9,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 328833400,
-    "heavy": false
+    "big": false,
+    "heavy": false,
+    "done_pct": 32.7
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000341"
@@ -8824,13 +8905,16 @@
     "need_amt": 13293477,
     "remain_amt": 305749977,
     "ratio": 1.54,
-    "vol_pct": 60.9,
+    "avg_value": 21342581,
+    "value_pct": 62.3,
     "group": "rush",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 54448217,
-    "heavy": true
+    "big": true,
+    "heavy": true,
+    "done_pct": 17.9
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261026000139"
@@ -8949,13 +9033,16 @@
     "need_amt": 11960830,
     "remain_amt": 334903240,
     "ratio": 1.17,
-    "vol_pct": 12.1,
+    "avg_value": 103077201,
+    "value_pct": 11.6,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 64571466,
-    "heavy": false
+    "big": true,
+    "heavy": false,
+    "done_pct": 7.8
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261102000180"
@@ -9569,13 +9656,16 @@
     "need_amt": 33072769,
     "remain_amt": 1289838000,
     "ratio": 0.7,
-    "vol_pct": 5.1,
+    "avg_value": 590119428,
+    "value_pct": 5.6,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 398208800,
-    "heavy": false
+    "big": false,
+    "heavy": false,
+    "done_pct": 10.1
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119000157"
@@ -9667,13 +9757,16 @@
     "need_amt": 10940463,
     "remain_amt": 481380360,
     "ratio": 1.27,
-    "vol_pct": 36.1,
+    "avg_value": 31490097,
+    "value_pct": 34.7,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 52356480,
-    "heavy": true
+    "big": true,
+    "heavy": true,
+    "done_pct": 12.0
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000191"
@@ -9760,13 +9853,16 @@
     "need_amt": 90127716,
     "remain_amt": 901277160,
     "ratio": 2.21,
-    "vol_pct": 33.1,
+    "avg_value": 274142008,
+    "value_pct": 32.9,
     "group": "rush",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 248885560,
-    "heavy": true
+    "big": true,
+    "heavy": true,
+    "done_pct": 5.1
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261008000416"
@@ -9960,13 +10056,16 @@
     "need_amt": 277174216,
     "remain_amt": 8869574900,
     "ratio": 1.38,
-    "vol_pct": 37.1,
+    "avg_value": 819173406,
+    "value_pct": 33.8,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 1223754880,
-    "heavy": true
+    "big": true,
+    "heavy": true,
+    "done_pct": 13.9
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000158"
@@ -10194,13 +10293,16 @@
     "need_amt": 2818659,
     "remain_amt": 129658320,
     "ratio": 0.49,
-    "vol_pct": 3.8,
+    "avg_value": 72849164,
+    "value_pct": 3.9,
     "group": "light",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 32769000,
-    "heavy": false
+    "big": false,
+    "heavy": false,
+    "done_pct": 24.7
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000264"
@@ -11011,13 +11113,16 @@
     "need_amt": 10366367,
     "remain_amt": 466486530,
     "ratio": 0.97,
-    "vol_pct": 7.2,
+    "avg_value": 134302092,
+    "value_pct": 7.7,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 61865085,
-    "heavy": false
+    "big": false,
+    "heavy": false,
+    "done_pct": 6.4
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000148"
@@ -11285,13 +11390,16 @@
     "need_amt": 58130464,
     "remain_amt": 3139045080,
     "ratio": 1.07,
-    "vol_pct": 9.1,
+    "avg_value": 604223384,
+    "value_pct": 9.6,
     "group": "normal",
     "full": false,
     "unseen": true,
     "limited": false,
     "limit_amt": 314371650,
-    "heavy": false
+    "big": false,
+    "heavy": false,
+    "done_pct": 0.1
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000456"
@@ -11886,13 +11994,16 @@
     "need_amt": 19052022000,
     "remain_amt": 438196506000,
     "ratio": 2.68,
-    "vol_pct": 21.2,
+    "avg_value": 92598686400,
+    "value_pct": 20.6,
     "group": "rush",
     "full": false,
     "unseen": true,
     "limited": false,
     "limit_amt": 43999934000,
-    "heavy": false
+    "big": true,
+    "heavy": false,
+    "done_pct": 0.1
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027000117"
@@ -11948,13 +12059,16 @@
     "need_amt": 53445260,
     "remain_amt": 106890520,
     "ratio": 0.9,
-    "vol_pct": 15.6,
+    "avg_value": 312357606,
+    "value_pct": 17.1,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 130203040,
-    "heavy": false
+    "big": true,
+    "heavy": false,
+    "done_pct": 17.4
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000200"
@@ -12004,13 +12118,16 @@
     "need_amt": 1646755932,
     "remain_amt": 72457261000,
     "ratio": 0.36,
-    "vol_pct": 2.7,
+    "avg_value": 61297187525,
+    "value_pct": 2.7,
     "group": "light",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 26348716500,
-    "heavy": false
+    "big": false,
+    "heavy": false,
+    "done_pct": 21.2
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000223"
@@ -12134,13 +12251,16 @@
     "need_amt": 23591922,
     "remain_amt": 1203188000,
     "ratio": 0.98,
-    "vol_pct": 20.2,
+    "avg_value": 116722912,
+    "value_pct": 20.2,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 140000000,
-    "heavy": false
+    "big": true,
+    "heavy": false,
+    "done_pct": 21.7
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000109"
@@ -12442,13 +12562,16 @@
     "need_amt": 5661423,
     "remain_amt": 317039688,
     "ratio": 1.03,
-    "vol_pct": 14.3,
+    "avg_value": 38313149,
+    "value_pct": 14.8,
     "group": "normal",
     "full": false,
     "unseen": true,
     "limited": false,
     "limit_amt": 31906602,
-    "heavy": false
+    "big": true,
+    "heavy": false,
+    "done_pct": 1.3
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000247"
@@ -12490,13 +12613,16 @@
     "need_amt": 37195133,
     "remain_amt": 967073460,
     "ratio": 1.2,
-    "vol_pct": 26.3,
+    "avg_value": 145314482,
+    "value_pct": 25.6,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 99419640,
-    "heavy": true
+    "big": true,
+    "heavy": true,
+    "done_pct": 2.4
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000311"
@@ -12703,13 +12829,16 @@
     "need_amt": 72538517,
     "remain_amt": 2103616980,
     "ratio": 0.86,
-    "vol_pct": 6.7,
+    "avg_value": 1086928954,
+    "value_pct": 6.7,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 529077780,
-    "heavy": false
+    "big": false,
+    "heavy": false,
+    "done_pct": 9.6
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261103000166"
@@ -12786,13 +12915,16 @@
     "need_amt": 10501170727,
     "remain_amt": 231025756000,
     "ratio": 2.86,
-    "vol_pct": 9.3,
+    "avg_value": 117755281135,
+    "value_pct": 8.9,
     "group": "rush",
     "full": false,
     "unseen": true,
     "limited": false,
     "limit_amt": 23102575600,
-    "heavy": false
+    "big": false,
+    "heavy": false,
+    "done_pct": 0.0
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261023000244"
@@ -12895,13 +13027,16 @@
     "need_amt": 37362380,
     "remain_amt": 1531857600,
     "ratio": 1.06,
-    "vol_pct": 1.8,
+    "avg_value": 2101084242,
+    "value_pct": 1.8,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 214812100,
-    "heavy": false
+    "big": false,
+    "heavy": false,
+    "done_pct": 1.4
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000313"
@@ -12963,13 +13098,16 @@
     "need_amt": 174280811,
     "remain_amt": 5402705140,
     "ratio": 1.84,
-    "vol_pct": 0.4,
+    "avg_value": 35556879700,
+    "value_pct": 0.5,
     "group": "rush",
     "full": false,
     "unseen": true,
     "limited": false,
     "limit_amt": 1965491840,
-    "heavy": false
+    "big": false,
+    "heavy": false,
+    "done_pct": 0.0
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000145"
@@ -13025,13 +13163,16 @@
     "need_amt": 39229277,
     "remain_amt": 1608400350,
     "ratio": 0.78,
-    "vol_pct": 0.4,
+    "avg_value": 10148016117,
+    "value_pct": 0.4,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 587218750,
-    "heavy": false
+    "big": false,
+    "heavy": false,
+    "done_pct": 0.7
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000385"
@@ -13749,13 +13890,16 @@
     "need_amt": 3806846,
     "remain_amt": 186535440,
     "ratio": 0.73,
-    "vol_pct": 3.9,
+    "avg_value": 91486657,
+    "value_pct": 4.2,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 30240000,
-    "heavy": false
+    "big": false,
+    "heavy": false,
+    "done_pct": 10.3
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000228"
@@ -13869,13 +14013,16 @@
     "need_amt": 14995382,
     "remain_amt": 644801440,
     "ratio": 0.77,
-    "vol_pct": 0.3,
+    "avg_value": 4420434124,
+    "value_pct": 0.3,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 2551281120,
-    "heavy": false
+    "big": false,
+    "heavy": false,
+    "done_pct": 0.6
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000442"
@@ -13913,13 +14060,16 @@
     "need_amt": 439298214,
     "remain_amt": 24600700000,
     "ratio": 1.02,
-    "vol_pct": 1.0,
+    "avg_value": 40144569815,
+    "value_pct": 1.1,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 9904152000,
-    "heavy": false
+    "big": false,
+    "heavy": false,
+    "done_pct": 0.5
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000343"
@@ -14003,13 +14153,16 @@
     "need_amt": 38258712,
     "remain_amt": 612139400,
     "ratio": 1.07,
-    "vol_pct": 22.7,
+    "avg_value": 166260125,
+    "value_pct": 23.0,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 228310000,
-    "heavy": false
+    "big": true,
+    "heavy": false,
+    "done_pct": 15.3
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261015000250"
@@ -14083,13 +14236,16 @@
     "need_amt": 18434192,
     "remain_amt": 460854800,
     "ratio": 0.54,
-    "vol_pct": 4.1,
+    "avg_value": 444340160,
+    "value_pct": 4.1,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 215952800,
-    "heavy": false
+    "big": false,
+    "heavy": false,
+    "done_pct": 8.5
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028000289"
@@ -14399,13 +14555,16 @@
     "need_amt": 4880000,
     "remain_amt": 244000000,
     "ratio": 1.16,
-    "vol_pct": 25.1,
+    "avg_value": 19062758,
+    "value_pct": 25.6,
     "group": "normal",
     "full": false,
     "unseen": true,
     "limited": false,
     "limit_amt": 24400000,
-    "heavy": true
+    "big": true,
+    "heavy": true,
+    "done_pct": 0.0
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000147"
@@ -14457,13 +14616,16 @@
     "need_amt": 946764318,
     "remain_amt": 41657630000,
     "ratio": 1.0,
-    "vol_pct": 0.6,
+    "avg_value": 154258537205,
+    "value_pct": 0.6,
     "group": "normal",
     "full": false,
     "unseen": false,
     "limited": false,
     "limit_amt": 20512860000,
-    "heavy": false
+    "big": false,
+    "heavy": false,
+    "done_pct": 0.5
    },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001039"
@@ -25399,7 +25561,8 @@
  "pace_rule": {
   "rush_x": 1.5,
   "light_x": 0.5,
-  "heavy_vol_pct": 25,
+  "heavy_pct": 25,
+  "big_pct": 10,
   "relief": {
    "start": "2026-11-24",
    "end": "2027-02-23"
