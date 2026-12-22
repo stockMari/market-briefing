@@ -3,7 +3,7 @@
 
 <section class="hero">
   <div class="wrap">
-    <div class="eyebrow"><b>Proxy Trading Sheet</b> · {{ p.as_of }}</div>
+    <div class="eyebrow"><b>Proxy Trading Sheet</b> · 미국 {{ p.themes | map(attribute='us_date') | max | md }} 장 마감 기준 · {{ p.generated_at[5:16] | replace('T', ' ') }} 업데이트</div>
     <h1>프록시 매매 시트</h1>
     <div class="period"><span>미국 테마가 움직이면 → 다음 날 한국 관련 테마도 따라갈까? · 신호 기준 ±{{ p.signal_pct }}% · 신뢰도는 최근 {{ p.lookback_days }}거래일</span></div>
   </div>

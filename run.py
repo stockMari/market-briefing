@@ -9,6 +9,7 @@
 """
 import json
 import argparse
+import time
 from datetime import date, datetime, timedelta, timezone
 
 from briefing.config import ROOT, load_config
@@ -42,7 +43,7 @@ def main():
         print(f"[완료] 실적 캘린더 · 페이지 {len(pages)}개 생성")
         return
     if args.mode == "proxy":
-        update_proxy(run_date, site_dir)
+        update_proxy(run_date, site_dir, wait_new=not args.date)
         pages = build_site(site_dir, preview_path=args.preview and ROOT / args.preview)
         print(f"[완료] 프록시 시트 · 페이지 {len(pages)}개 생성")
         return
@@ -105,15 +106,28 @@ def update_buyback(run_date, cfg: dict, site_dir):
         print(f"  ! 자사주 스크리닝 실패: {e}")
 
 
-def update_proxy(run_date, site_dir):
+def update_proxy(run_date, site_dir, wait_new=False):
     """프록시 매매 시트 (미국 테마 → 한국 테마). 실패해도 리포트는 계속 만듦."""
     print("[11] 프록시 시트")
     try:
         from briefing.proxy import collect_proxy, to_csv
         from briefing.site import PROXY_FILE, save_latest
-        data = collect_proxy(run_date)
-        old = site_dir / PROXY_FILE
+        from briefing.proxy import last_closed
         last = lambda p: max((t["us_date"] for t in p["themes"]), default="")  # noqa: E731
+        want = last_closed(run_date)[0]
+        # 장 마감 직후에는 야후에 그날 종가가 몇 분 늦게 올라옴 → 3분 간격으로 최대 4번 더 확인 (미국 휴장일이면 그대로 진행)
+        for left in range(4 if wait_new and want.weekday() < 5 else 0, -1, -1):
+            try:
+                data = collect_proxy(run_date)
+                if last(data) >= want.isoformat() or not left:
+                    break
+                print(f"  · 미국 {want} 종가가 아직 없음 → 3분 뒤 다시 확인")
+            except RuntimeError as e:
+                if not left:
+                    raise
+                print(f"  ! {e} → 3분 뒤 다시 확인")
+            time.sleep(180)
+        old = site_dir / PROXY_FILE
         if old.exists() and last(data) < last(json.loads(old.read_text(encoding="utf-8"))):
             print("  ! 새로 받은 가격이 기존 시트보다 오래돼서 기존 시트를 유지합니다")
             return

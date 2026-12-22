@@ -45,6 +45,8 @@ jobs:
           if [ -z "$MODE" ]; then
             if [ "${{ github.event.schedule }}" = "20 23 * * 5" ]; then MODE=weekly; else MODE=daily; fi
           fi
+          # GitHub 예약은 몇 시간씩 늦게 시작될 수 있음. 새벽(미국 장중)에 늦게 시작되면 덜 끝난 가격이 들어가므로 건너뜀
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date +%-H)" -lt 6 ]; then MODE=skip; fi
           echo "MODE=$MODE" >> "$GITHUB_ENV"
           echo "이번 실행: $MODE"
 
@@ -66,11 +68,22 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: 리포트 만들기
+        if: env.MODE != 'skip'
         run: |
           mkdir -p logs
           ARGS="--mode $MODE"
           if [ -n "${{ inputs.date }}" ]; then ARGS="$ARGS --date ${{ inputs.date }}"; fi
           set -o pipefail
+          # 예약 실행인데 오늘 아침에 이미 만들었으면 건너뜀 (늦게 온 예약이 같은 일을 또 하지 않게)
+          if [ "${{ github.event_name }}" = "schedule" ] && python - "$MODE" <<'PY'
+          import glob, json, sys
+          from datetime import date
+          files = sorted(glob.glob(f"site/data/{sys.argv[1]}/*.json"))
+          r = json.load(open(files[-1], encoding="utf-8")) if files else {}
+          at = r.get("generated_at", "")
+          sys.exit(0 if at[:10] == date.today().isoformat() and at[11:13] >= "06" and r.get("us") else 1)
+          PY
+          then echo "오늘 이미 만들어져 있어 건너뜀"; exit 0; fi
           if [ "$MODE" = "rebuild" ]; then python run.py --rebuild; exit 0; fi
           # pykrx 가 출력하는 로그인 아이디는 기록에서 지움
           # 거래소 서버가 일시적으로 응답을 못 할 때가 있어, 실패하면 3분 쉬고 최대 3번까지 다시 시도
@@ -81,7 +94,7 @@ jobs:
           exit 1
 
       - name: 결과 저장 (site 폴더 + 실행 기록)
-        if: always()
+        if: always() && env.MODE != 'skip'
         run: |
           git config user.name "market-briefing-bot"
           git config user.email "market-briefing-bot@users.noreply.github.com"

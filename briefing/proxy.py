@@ -17,6 +17,8 @@ import time
 from bisect import bisect_right
 from datetime import date, datetime, timedelta, timezone
 
+from zoneinfo import ZoneInfo
+
 import numpy as np
 import pandas as pd
 import yaml
@@ -25,6 +27,7 @@ import yfinance as yf
 from .config import ROOT
 
 KST = timezone(timedelta(hours=9))
+NY = ZoneInfo("America/New_York")
 US_IDX, KR_IDX = "^GSPC", "^KS11"
 MCAP_CACHE = ROOT / "cache" / "proxy_mcap.json"
 
@@ -41,6 +44,21 @@ def _prices(tickers: list[str], start: date, end: date, log) -> tuple[pd.DataFra
     if missing:
         log(f"  · 시세 없는 종목(코드 확인 필요): {', '.join(sorted(missing))}")
     return close, open_.reindex(close.index).where(lambda x: x > 0)
+
+
+def last_closed(run_date: date, now: datetime | None = None) -> tuple[date, date]:
+    """(미국, 한국) 장이 이미 끝난 마지막 날짜. 장중의 덜 끝난 가격을 종가로 쓰지 않기 위함.
+
+    과거 날짜로 실행하면(run_date < 오늘) 그 전날까지. 주말·휴일은 시세 표에 없으니 따로 빼지 않음.
+    """
+    now = now or datetime.now(KST)
+    before = run_date - timedelta(days=1)
+    if run_date < now.astimezone(KST).date():
+        return before, before
+    ny, kr = now.astimezone(NY), now.astimezone(KST)
+    us_end = ny.date() if (ny.hour, ny.minute) >= (16, 5) else ny.date() - timedelta(days=1)
+    kr_end = kr.date() if (kr.hour, kr.minute) >= (15, 45) else kr.date() - timedelta(days=1)
+    return us_end, kr_end
 
 
 def _missing_last_day(close: pd.DataFrame, idx: str) -> date | None:
@@ -159,12 +177,13 @@ def collect_proxy(run_date: date, log=print) -> dict:
     us_t = [t for th in themes for t in th["us"]]
     kr_t = [t for th in themes for t in th["kr"]]
     start = run_date - timedelta(days=int(look * 1.6) + 30)
-    us, _, bad = _full_prices(us_t + [US_IDX], US_IDX, start, run_date - timedelta(days=1), log)
+    us_end, kr_end = last_closed(run_date)
+    us, _, bad = _full_prices(us_t + [US_IDX], US_IDX, start, us_end, log)
     if bad:   # 옛 신호를 오늘 신호처럼 보여주지 않도록 중단 (기존 시트 유지)
         raise RuntimeError(f"미국 {bad} 가격을 받지 못했습니다")
-    kr, kr_open, _ = _full_prices(kr_t + [KR_IDX], KR_IDX, start, run_date - timedelta(days=1), log)
-    us = us[[d < run_date for d in us.index]]
-    kr = kr[[d < run_date for d in kr.index]]
+    kr, kr_open, _ = _full_prices(kr_t + [KR_IDX], KR_IDX, start, kr_end, log)
+    us = us[[d <= us_end for d in us.index]]
+    kr = kr[[d <= kr_end for d in kr.index]]
     # 최근 5거래일 안에 시세가 있는 종목만 (상장폐지·합병 종목 제외)
     live = {t for t in us.columns if t != US_IDX and us[t].tail(5).notna().any()}
     kr_live = {t for t in kr.columns if kr[t].tail(5).notna().any()}
