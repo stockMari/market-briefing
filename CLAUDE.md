@@ -22,4 +22,7 @@ git pull -q origin main && tail -20 logs/last-run.log     # 실행 기록 (Actio
 - `run.py` 실행 파일, `config.yaml` 설정, `calendar.yaml` 일정, `briefing/` 코드, `templates/` 화면
 - `site/` 결과물 (GitHub Pages 로 배포), `cache/` 는 Actions 캐시
 - 비밀값은 GitHub Secrets: KRX_ID, KRX_PW, (DART_API_KEY), (ANTHROPIC_API_KEY)
-- 자동 실행: 평일 06:50 KST Daily, 토 08:20 KST Weekly
+- 자동 실행(주): Claude 예약 작업 "마켓 브리핑: 미국장 마감 직후 갱신 (전용 대화)" — 뉴욕 16:12 월~금 (KST 화~토 06:12, 서머타임 05:12).
+  전용 대화 "마켓 브리핑 자동 갱신 (예약 전용)" 을 깨워 proxy → daily → (토) weekly 순서로 실행. 이 대화를 보관/삭제하면 자동 갱신이 멈춤
+- 자동 실행(예비): GitHub 예약 평일 06:50 KST Daily, 토 08:20 KST Weekly. 2026-11-17 부터 3~23시간씩 늦게 시작됨. 그날 이미 만들었으면 건너뜀
+- 워크플로 대기 줄은 하나뿐이라, 여러 mode 를 돌릴 때는 앞의 것이 끝난 뒤 다음 것을 실행할 것 (아니면 대기 중이던 것이 취소됨)
