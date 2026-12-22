@@ -12,8 +12,26 @@
 <main>
 <div class="wrap">
   {%- set sigs = p.themes | selectattr('signal') | list %}
-  {%- set good = sigs | selectattr('grade', 'equalto', '잘 따라감') | list %}
-  <p class="headline-bar">{% if good %}잘 따라가는 테마의 신호: {% for r in good[:6] %}{{ r.name }} {{ r.us_1d | pct(1) }}{% if not loop.last %} · {% endif %}{% endfor %}{% if good | length > 6 %} 외 {{ good | length - 6 }}개{% endif %}{% elif sigs %}신호 {{ sigs | length }}개 · 다만 한국이 잘 따라가던 테마에서는 신호가 없습니다{% else %}±{{ p.signal_pct }}% 넘게 움직인 미국 테마가 없습니다{% endif %}</p>
+  {%- set good = sigs | selectattr('grade', 'in', ['잘 따라감', '보통']) | list %}
+  {%- set strong_n = p.themes | selectattr('grade', 'equalto', '잘 따라감') | list | length %}
+  <p class="headline-bar">{% if good %}오늘 볼 만한 신호 {{ good | length }}개{% if sigs | length > good | length %} · 한국이 잘 안 따라가는 테마의 신호 {{ sigs | length - good | length }}개는 뺐어요{% endif %}{% elif sigs %}신호 {{ sigs | length }}개 · 다만 모두 한국이 잘 안 따라가던 테마예요{% else %}±{{ p.signal_pct }}% 넘게 움직인 미국 테마가 없습니다{% endif %}</p>
+
+  {%- if good %}
+  <section class="px-cards" aria-label="오늘 볼 만한 신호">
+    {%- for r in good %}
+    <article class="panel px-card">
+      <div class="px-card-top"><b>{{ r.name }}</b><span class="px-grade {{ 'g3' if r.grade == '잘 따라감' else 'g2' }}">{{ r.score }}점 · {{ r.grade }}</span></div>
+      <p class="px-big"><span class="note">미국 {{ r.us_date | md }}</span> <span class="num {{ r.us_1d | sign }}">{{ r.us_1d | pct(2) }}</span> <span class="flag {{ 'up' if r.us_1d > 0 else 'down' }}">{{ r.signal }}</span></p>
+      {%- if r.react %}
+      {%- set d = 1 if r.us_1d > 0 else -1 %}
+      <p>과거 신호 {{ r.react.n }}번, 다음 날 한국 평균 <b class="num">{{ r.react.total | pct(1) }}</b> <span class="note">(신호 방향 기준)</span><br>
+        <span class="note">시가에 {{ r.react.gap | pct(1) }} · 장중에 {{ r.react.intra | pct(1) }}</span> <span class="px-kind {{ {'장중에도 이어짐': 'k1', '장중 되돌림': 'k2'}.get(r.react.kind, '') }}">{{ r.react.kind }}</span></p>
+      {%- endif %}
+      <p><span class="note">잘 따라간 종목</span> {% for m in r.kr_members[:3] if m.corr is not none %}{{ m.name }} <span class="note num">{{ '%.2f' | format(m.corr) }}</span>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+    </article>
+    {%- endfor %}
+  </section>
+  {%- endif %}
 
   <section class="panel" aria-labelledby="h-px">
     <div class="panel-head">
@@ -24,47 +42,56 @@
       <span class="seg" role="group" aria-label="보기 선택">
         <button type="button" data-f="all" aria-pressed="true">전체 {{ p.themes | length }}</button>
         <button type="button" data-f="signal" aria-pressed="false">오늘 신호 {{ sigs | length }}</button>
-        <button type="button" data-f="strong" aria-pressed="false">잘 따라감 {{ p.themes | selectattr('grade', 'equalto', '잘 따라감') | list | length }}</button>
+<button type="button" data-f="strong" aria-pressed="false">잘 따라감 {{ strong_n }}</button>
       </span>
       <label class="note">분류 <select id="px-group"><option value="">모두</option>{% for g in p.themes | map(attribute='group') | unique | sort %}<option>{{ g }}</option>{% endfor %}</select></label>
+      <label class="note">순서 <select id="px-sort"><option value="score">따라가기 점수</option><option value="move">미국 움직임 큰 순</option></select></label>
     </div>
     <p class="note" id="px-empty" hidden>조건에 맞는 테마가 없습니다.</p>
     <div class="tbl-wrap">
       <table class="px-table">
         <thead><tr>
-          <th>테마</th><th>따라가는 정도</th><th class="r">미국 1일</th><th class="r">미국 5일</th><th>신호</th>
-          <th class="r">한국 1일</th><th class="r">한국 5일</th>
-          <th class="r">선행 상관</th><th class="r">적중률</th><th>최근 60일 <span class="note"><i class="lg us"></i>미국 <i class="lg kr"></i>한국</span></th>
+          <th>테마</th><th>따라가기 점수</th><th class="r">미국 1일</th>
+          <th class="r">신호 다음 날 한국</th><th>장중 성격</th><th>가장 잘 따라간 종목</th>
+          <th class="r">상관 <span class="note">(시장 제외)</span></th><th class="r">적중률</th>
         </tr></thead>
         <tbody>
         {%- for r in p.themes %}
-          <tr class="{% if r.signal %}px-sig{% endif %}" data-signal="{{ 1 if r.signal else 0 }}" data-grade="{{ r.grade }}" data-group="{{ r.group }}">
+          <tr class="{% if r.signal %}px-sig{% endif %}" data-signal="{{ 1 if r.signal else 0 }}" data-grade="{{ r.grade }}" data-group="{{ r.group }}" data-score="{{ r.score if r.score is not none else -1 }}" data-move="{{ r.us_1d | abs }}">
             <td><b>{{ r.name }}</b> <span class="note px-lead">{{ r.us_members | map(attribute='ticker') | join(' · ') }}</span>
-              <details class="px-more"><summary>종목 보기</summary>
-                <p><span class="note">미국 {{ r.us_date | md }}</span> {% for m in r.us_members %}<span class="tk">{{ m.ticker }}</span>{% if m.mcap_b %} <span class="note">${{ '{:,.0f}'.format(m.mcap_b) if m.mcap_b >= 10 else m.mcap_b }}B</span>{% endif %} <span class="num {{ m.chg | sign }}">{{ m.chg | pct(1) }}</span>{% if not loop.last %} · {% endif %}{% endfor %}</p>
-                <p><span class="note">한국 {{ r.kr_date | md }}</span> {% for m in r.kr_members %}{{ m.name }} <span class="num {{ m.chg | sign }}">{{ m.chg | pct(1) }}</span>{% if not loop.last %} · {% endif %}{% endfor %}</p>
-                <p class="note">최근 짝: {% for x in r.recent %}미국 {{ x.us_date | md }} <span class="num {{ x.us | sign }}">{{ x.us | pct(1) }}</span> → 한국 {{ x.kr_date | md }} <span class="num {{ x.kr | sign }}">{{ x.kr | pct(1) }}</span>{% if not loop.last %} / {% endif %}{% endfor %}</p>
+              <details class="px-more"><summary>자세히</summary>
+                <p><span class="note">미국 {{ r.us_date | md }}</span> {% for m in r.us_members %}<span class="tk">{{ m.ticker }}</span>{% if m.mcap_b %} <span class="note">${{ '{:,.0f}'.format(m.mcap_b) if m.mcap_b >= 10 else m.mcap_b }}B</span>{% endif %} <span class="num {{ m.chg | sign }}">{{ m.chg | pct(1) }}</span>{% if not loop.last %} · {% endif %}{% endfor %} <span class="note">/ 5일</span> <span class="num {{ r.us_5d | sign }}">{{ r.us_5d | pct(1) }}</span></p>
+                <p><span class="note">한국 {{ r.kr_date | md }}</span> <span class="num {{ r.kr_1d | sign }}">{{ r.kr_1d | pct(1) }}</span> <span class="note">/ 5일</span> <span class="num {{ r.kr_5d | sign }}">{{ r.kr_5d | pct(1) }}</span></p>
+                <p><span class="note">종목별 상관·적중률</span><br>{% for m in r.kr_members %}{{ m.name }} <span class="num">{{ '%.2f' | format(m.corr) if m.corr is not none else '–' }}</span>{% if m.hit is not none %} <span class="note num">{{ m.hit }}%</span>{% endif %}{% if not loop.last %} · {% endif %}{% endfor %}</p>
+                {%- if r.recent %}
+                <p><span class="note">최근 신호와 결과</span><br>{% for x in r.recent %}미국 {{ x.us_date | md }} <span class="num {{ x.us | sign }}">{{ x.us | pct(1) }}</span> → 한국 {{ x.kr_date | md }} <span class="num {{ x.kr | sign }}">{{ x.kr | pct(1) }}</span> {{ '⭕' if (x.us > 0) == (x.kr > 0) else '❌' }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>
+                {%- endif %}
+                <p><span class="note">최근 60일 <i class="lg us"></i>미국 <i class="lg kr"></i>한국</span><br>{{ (r.us_curve, r.kr_curve) | spark2 }}</p>
               </details>
             </td>
-            <td><span class="px-grade {{ {'잘 따라감': 'g3', '보통': 'g2'}.get(r.grade, 'g1') }}">{{ r.grade }}</span></td>
-            <td class="r num {{ r.us_1d | sign }}"><b>{{ r.us_1d | pct(2) }}</b></td>
-            <td class="r num {{ r.us_5d | sign }}">{{ r.us_5d | pct(1) }}</td>
-            <td>{% if r.signal %}<span class="flag {{ 'up' if '강세' in r.signal else 'down' }}">{{ r.signal }}</span>{% else %}<span class="note">–</span>{% endif %}</td>
-            <td class="r num {{ r.kr_1d | sign }}">{{ r.kr_1d | pct(2) }}</td>
-            <td class="r num {{ r.kr_5d | sign }}">{{ r.kr_5d | pct(1) }}</td>
-            <td class="r num">{{ '%.2f' | format(r.corr) if r.corr is not none else '–' }}</td>
+            <td>
+              {%- if r.score is not none %}<span class="px-score"><b class="num">{{ r.score }}</b><i><u style="width:{{ r.score }}%"></u></i></span>{% endif %}
+              <span class="px-grade {{ {'잘 따라감': 'g3', '보통': 'g2'}.get(r.grade, 'g1') }}">{{ r.grade }}</span>
+              {%- if r.trend %} <span class="px-trend note" title="최근 {{ p.recent_days }}일 상관 {{ r.corr_recent }}, 그 전 {{ r.corr_before }}">{{ '▲' if r.trend == '강해짐' else '▼' }} {{ r.trend }}</span>{% endif %}</td>
+            <td class="r"><b class="num {{ r.us_1d | sign }}">{{ r.us_1d | pct(2) }}</b>{% if r.signal %}<br><span class="flag {{ 'up' if r.us_1d > 0 else 'down' }}">{{ r.signal }}</span>{% endif %}</td>
+            {%- if r.react %}
+            <td class="r"><b class="num">{{ r.react.total | pct(1) }}</b><br><span class="note num">시가 {{ r.react.gap | pct(1) }} · 장중 {{ r.react.intra | pct(1) }}</span></td>
+            <td><span class="px-kind {{ {'장중에도 이어짐': 'k1', '장중 되돌림': 'k2'}.get(r.react.kind, '') }}">{{ r.react.kind }}</span></td>
+            {%- else %}<td class="r note">–</td><td class="note">–</td>{% endif %}
+            <td>{% for m in r.kr_members[:2] if m.corr is not none %}{{ m.name }} <span class="note num">{{ '%.2f' | format(m.corr) }}</span>{% if not loop.last %}<br>{% endif %}{% endfor %}</td>
+            <td class="r num">{{ '%.2f' | format(r.corr) if r.corr is not none else '–' }} <span class="note">({{ '%.2f' | format(r.corr_own) if r.corr_own is not none else '–' }})</span></td>
             <td class="r num">{% if r.hit_rate is not none %}{{ r.hit_rate }}% <span class="note">({{ r.hit_n }}회)</span>{% else %}–{% endif %}</td>
-            <td>{{ (r.us_curve, r.kr_curve) | spark2 }}</td>
           </tr>
         {%- endfor %}
         </tbody>
       </table>
     </div>
     <div class="bb-note note">
-      <p><b>보는 법</b> — 아침에 <b>미국 1일</b>이 크게 움직인 테마(신호)를 찾고, <b>선행 상관</b>과 <b>적중률</b>이 높은 테마일수록 한국장이 따라갈 가능성이 컸다는 뜻이에요.</p>
-      <p><b>선행 상관</b>: 미국 테마 하루 등락과 <b>그다음 한국 거래일</b> 테마 등락의 상관계수(-1~1, 0.3 이상이면 꽤 따라감). <b>적중률</b>: 미국 테마가 ±{{ p.signal_pct }}% 넘게 움직인 날, 다음 날 한국 테마가 같은 방향이었던 비율.</p>
-      <p><b>미국 종목</b>은 테마 후보 중 <b>시가총액 상위 {{ p.us_top }}개</b>를 자동으로 골라 평균 낸 값이에요. <b>잘 따라감</b>은 선행 상관 {{ p.grade_strong.corr }} 이상이면서 적중률 {{ p.grade_strong.hit }}% 이상인 테마예요. 두 나라 시장 전체가 같이 오르내린 영향도 섞여 있어요.</p>
-      <p><b>한국 1일</b>은 가장 최근 한국 장의 등락이라, 오늘 아침 기준으로는 아직 미국 움직임이 반영되기 전 값이에요. 테마·종목은 <code>proxy_map.yaml</code>에서 고칠 수 있어요. 과거 통계일 뿐 투자 판단은 본인 책임입니다.</p>
+      <p><b>따라가기 점수</b>(100점) = 상관 40점 + 시장을 뺀 상관 30점 + 적중률 30점. {{ p.score_strong }}점부터 "잘 따라감", {{ p.score_mid }}점부터 "보통"이에요. ▲▼는 최근 {{ p.recent_days }}거래일에 그 전보다 더 잘(덜) 따라갔다는 표시예요.</p>
+      <p><b>상관</b>: 미국 테마와 다음 한국 거래일 테마가 얼마나 같이 움직였는지(-1~1). <b>시장 제외</b>는 S&amp;P500과 KOSPI가 같이 오르내린 몫을 뺀 값이라, 이게 높아야 정말 그 테마를 따라간 거예요. <b>적중률</b>: 미국이 ±{{ p.signal_pct }}% 넘게 움직인 다음 날 한국이 같은 방향이었던 비율.</p>
+      <p><b>신호 다음 날 한국</b>: 과거 신호 다음 날의 평균이에요. 하락 신호는 부호를 뒤집어서 <b>+면 신호대로 움직였다</b>는 뜻이에요. <b>시가</b>는 전날 종가에서 아침 시가까지, <b>장중</b>은 시가에서 종가까지예요. 시가에 이미 다 움직였다면 아침에 사도 남는 게 별로 없어요.</p>
+      <p><b>장중 성격</b>: 시가 이후에도 신호 방향으로 더 갔으면 "장중에도 이어짐", 반대로 갔으면 "장중 되돌림", 우연과 구분이 안 되면 "장중 방향 없음"이에요.</p>
+      <p>미국은 테마 후보 중 시가총액 상위 {{ p.us_top }}개의 평균이에요. 최근 {{ p.lookback_days }}거래일의 과거 통계이고 수수료·세금은 빼지 않았어요. 투자 판단은 본인 책임입니다. 테마와 기준은 <code>proxy_map.yaml</code>에서 고칠 수 있어요.</p>
     </div>
   </section>
 </div>
@@ -91,6 +118,8 @@
   };
   btns.forEach(b => b.addEventListener('click', () => { f = b.dataset.f; btns.forEach(x => x.setAttribute('aria-pressed', x === b)); apply(); }));
   sel.addEventListener('change', apply);
+  const body = document.querySelector('.px-table tbody'), sort = document.getElementById('px-sort');
+  sort.addEventListener('change', () => [...rows].sort((a, b) => b.dataset[sort.value] - a.dataset[sort.value]).forEach(r => body.append(r)));
   apply();
 })();
 </script>

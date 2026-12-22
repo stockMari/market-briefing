@@ -3,16 +3,21 @@
 - 미국 쪽은 후보 종목 중 시가총액 상위 3개(us_top)만 사용
 - 테마 수익률 = 바스켓 종목들의 하루 등락률 평균 (동일 비중)
 - 짝짓기: 미국 거래일 d 의 테마 등락 ↔ d 다음에 열린 한국 거래일의 테마 등락
+  (한국이 쉬는 동안 미국이 여러 날 열렸으면 그동안의 등락을 합쳐서 한 번으로 셈)
 - 신뢰도: 최근 N 거래일 동안
-    · 선행 상관 = 미국 테마(d) 와 한국 테마(d 다음 날) 등락의 상관계수
-    · 적중률 = 미국 테마가 ±신호값 이상 움직인 날, 한국 테마가 다음 날 같은 방향으로 움직인 비율
+    · 선행 상관 = 미국 테마와 다음 한국 거래일 테마 등락의 상관계수
+    · 고유 상관 = 미국은 S&P500, 한국은 KOSPI 영향을 회귀로 뺀 나머지끼리의 상관
+    · 적중률 = 미국 테마가 ±신호값 이상 움직인 날, 한국 테마가 같은 방향으로 움직인 비율
+- 신호 다음 날 한국 반응 = 시가 갭(전일 종가→시가) + 장중(시가→종가). 하락 신호는 부호를 뒤집어 합산.
 """
 import csv
 import io
 import json
 import time
+from bisect import bisect_right
 from datetime import date, datetime, timedelta, timezone
 
+import numpy as np
 import pandas as pd
 import yaml
 import yfinance as yf
@@ -20,22 +25,22 @@ import yfinance as yf
 from .config import ROOT
 
 KST = timezone(timedelta(hours=9))
+US_IDX, KR_IDX = "^GSPC", "^KS11"
 MCAP_CACHE = ROOT / "cache" / "proxy_mcap.json"
 
 
-def _closes(tickers: list[str], start: date, end: date, log) -> pd.DataFrame:
+def _prices(tickers: list[str], start: date, end: date, log) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """(종가, 시가) 표."""
     df = yf.download(sorted(set(tickers)), start=start.isoformat(), end=(end + timedelta(days=1)).isoformat(),
                      interval="1d", auto_adjust=True, group_by="column", threads=True, progress=False)
     if df.empty:
-        return pd.DataFrame()
-    c = df["Close"]
-    if isinstance(c, pd.Series):
-        c = c.to_frame(tickers[0])
-    c.index = pd.to_datetime(c.index).date
-    missing = [t for t in set(tickers) if t not in c.columns or c[t].dropna().empty]
+        raise RuntimeError("시세를 받지 못했습니다")
+    df.index = pd.to_datetime(df.index).date
+    close, open_ = df["Close"].dropna(how="all"), df["Open"]
+    missing = [t for t in set(tickers) if t not in close.columns or close[t].dropna().empty]
     if missing:
         log(f"  · 시세 없는 종목(코드 확인 필요): {', '.join(sorted(missing))}")
-    return c.dropna(how="all")
+    return close, open_.reindex(close.index).where(lambda x: x > 0)
 
 
 def market_caps(tickers, log) -> dict[str, float]:
@@ -66,14 +71,54 @@ def pick_leaders(cands, caps: dict, live: set, top: int) -> list[str]:
     return sorted((t for t in cands if t in live), key=lambda t: -(caps.get(t) or 0))[:top]
 
 
-def grade(corr, hit_rate, hit_n, st: dict) -> str:
-    if corr is None or hit_rate is None or hit_n < st.get("grade_min_signals", 10):
+def _corr(a, b, need=20) -> float | None:
+    x = pd.DataFrame({"a": list(a), "b": list(b)}).dropna()
+    if len(x) < need or x["a"].std() == 0 or x["b"].std() == 0:
+        return None
+    return round(float(x["a"].corr(x["b"])), 2)
+
+
+def _resid(y, x) -> pd.Series:
+    """y 에서 시장(x) 영향을 뺀 나머지."""
+    d = pd.DataFrame({"y": list(y), "x": list(x)})
+    ok = d.dropna()
+    if len(ok) < 20 or ok["x"].var() == 0:
+        return pd.Series(np.nan, index=d.index)
+    beta = ok["y"].cov(ok["x"]) / ok["x"].var()
+    return d["y"] - ok["y"].mean() - beta * (d["x"] - ok["x"].mean())
+
+
+def follow_score(corr, corr_own, hit_rate, hit_n, st: dict) -> int | None:
+    """따라가기 점수(0~100) = 선행 상관 40 + 고유 상관 30 + 적중률 30. 신호 표본이 적으면 None."""
+    if corr is None or corr_own is None or hit_rate is None or hit_n < st.get("min_signals", 10):
+        return None
+    part = lambda v, full: min(max(v / full, 0), 1)  # noqa: E731
+    return round(40 * part(corr, 0.6) + 30 * part(corr_own, 0.4) + 30 * part(hit_rate - 50, 30))
+
+
+def grade(score, st: dict) -> str:
+    if score is None:
         return "표본 부족"
-    for key, label, d in (("grade_strong", "잘 따라감", (0.40, 65)), ("grade_mid", "보통", (0.25, 55))):
-        g = st.get(key) or {}
-        if corr >= g.get("corr", d[0]) and hit_rate >= g.get("hit", d[1]):
-            return label
-    return "약함"
+    return "잘 따라감" if score >= st.get("score_strong", 60) else "보통" if score >= st.get("score_mid", 40) else "약함"
+
+
+def reaction(sig_rows: list[dict], min_n: int) -> dict | None:
+    """신호 다음 날 한국 반응: 시가 갭과 장중을 나눠서 (신호 방향이 +)."""
+    d = pd.DataFrame(sig_rows)
+    if d.empty:
+        return None
+    d = d.dropna(subset=["gap", "intra", "kr"])
+    n = len(d)
+    if n < min_n:
+        return None
+    sgn = np.sign(d["us"])
+    gap, intra, tot = d["gap"] * sgn, d["intra"] * sgn, d["kr"] * sgn
+    se = intra.std() / n ** 0.5
+    t = intra.mean() / se if se else 0
+    # 우연일 수 있는 작은 차이는 '장중 방향 없음'으로 둠
+    kind = "장중에도 이어짐" if t >= 1.65 else "장중 되돌림" if t <= -1.65 else "장중 방향 없음"
+    return {"n": n, "total": round(float(tot.mean()), 2), "gap": round(float(gap.mean()), 2),
+            "intra": round(float(intra.mean()), 2), "intra_win": round(float((intra > 0).mean() * 100)), "kind": kind}
 
 
 def _basket(ret: pd.DataFrame, tickers) -> pd.Series:
@@ -89,16 +134,34 @@ def collect_proxy(run_date: date, log=print) -> dict:
     us_t = [t for th in themes for t in th["us"]]
     kr_t = [t for th in themes for t in th["kr"]]
     start = run_date - timedelta(days=int(look * 1.6) + 30)
-    us = _closes(us_t, start, run_date - timedelta(days=1), log)
-    kr = _closes(kr_t, start, run_date - timedelta(days=1), log)
+    us, _ = _prices(us_t + [US_IDX], start, run_date - timedelta(days=1), log)
+    kr, kr_open = _prices(kr_t + [KR_IDX], start, run_date - timedelta(days=1), log)
     us = us[[d < run_date for d in us.index]]
     kr = kr[[d < run_date for d in kr.index]]
     # 최근 5거래일 안에 시세가 있는 종목만 (상장폐지·합병 종목 제외)
-    live = {t for t in us.columns if us[t].tail(5).notna().any()}
+    live = {t for t in us.columns if t != US_IDX and us[t].tail(5).notna().any()}
     kr_live = {t for t in kr.columns if kr[t].tail(5).notna().any()}
     caps = market_caps(live, log)
     top = st.get("us_top", 3)
     us_ret, kr_ret = us.pct_change(fill_method=None) * 100, kr.pct_change(fill_method=None) * 100
+    kr_open = kr_open.reindex(kr.index)
+    gap_ret = (kr_open / kr.shift(1) - 1) * 100       # 전일 종가 → 시가
+    intra_ret = (kr / kr_open - 1) * 100              # 시가 → 종가
+    kr_days = list(kr[KR_IDX].dropna().index)
+    kr_ret, gap_ret, intra_ret = (x.loc[kr_days] for x in (kr_ret, gap_ret, intra_ret))
+    min_n, recent_n = st.get("min_signals", 10), st.get("recent_days", 40)
+
+    def by_kr_day(series) -> dict:
+        """미국 등락을 '그다음 한국 거래일'별로 묶어 합산: {한국일: (미국 마지막일, 등락)}"""
+        res = {}
+        for d, v in series.items():
+            i = bisect_right(kr_days, d)
+            if i < len(kr_days):
+                prev = res.get(kr_days[i], (d, 0.0))[1]
+                res[kr_days[i]] = (d, ((1 + prev / 100) * (1 + v / 100) - 1) * 100)
+        return res
+
+    us_mkt = by_kr_day(us_ret[US_IDX].dropna())
 
     out = []
     for th in themes:
@@ -108,23 +171,35 @@ def collect_proxy(run_date: date, log=print) -> dict:
         if u.empty or k.empty:
             log(f"  ! {th['name']}: 시세가 없어 제외")
             continue
-        # 미국 d → 그 다음 한국 거래일
-        pairs = []
-        for d, v in u.items():
-            nxt = [x for x in k.index if x > d]
-            if nxt:
-                pairs.append((d, v, nxt[0], k[nxt[0]]))
-        pairs = pairs[-look:]
-        pu = pd.Series([p[1] for p in pairs])
-        pk = pd.Series([p[3] for p in pairs])
-        corr = round(float(pu.corr(pk)), 2) if len(pairs) > 10 else None
-        hits = [(a > 0) == (b > 0) for _, a, _, b in pairs if abs(a) >= sig]
+        kg, ki = _basket(gap_ret, kr_names), _basket(intra_ret, kr_names)
+        paired = by_kr_day(u)
+        rows = [{"us_d": d, "us": v, "kr_d": n, "kr": k[n], "gap": kg.get(n), "intra": ki.get(n),
+                 "us_m": us_mkt.get(n, (None, np.nan))[1], "kr_m": kr_ret[KR_IDX].get(n)}
+                for n, (d, v) in sorted(paired.items()) if n in k.index][-look:]
+        pr = pd.DataFrame(rows)
+        if len(pr) < 20:
+            log(f"  ! {th['name']}: 비교할 날이 부족해 제외")
+            continue
+        corr = _corr(pr["us"], pr["kr"])
+        corr_own = _corr(_resid(pr["us"], pr["us_m"]), _resid(pr["kr"], pr["kr_m"]))
+        corr_recent = _corr(pr["us"].tail(recent_n), pr["kr"].tail(recent_n))
+        corr_before = _corr(pr["us"].iloc[:-recent_n], pr["kr"].iloc[:-recent_n])
+        diff = corr_recent - corr_before if None not in (corr_recent, corr_before) else 0
+        trend = "강해짐" if diff >= 0.2 else "약해짐" if diff <= -0.2 else ""
+        sig_rows = [r for r in rows if abs(r["us"]) >= sig]
+        hits = [(r["us"] > 0) == (r["kr"] > 0) for r in sig_rows]
+        react = reaction(sig_rows, min_n)
+        stocks = {}
+        for t in kr_names:
+            y = [kr_ret[t].get(n) for n in pr["kr_d"]]
+            sh = [(r["us"] > 0) == (kr_ret[t].get(r["kr_d"]) > 0) for r in sig_rows if pd.notna(kr_ret[t].get(r["kr_d"]))]
+            stocks[t] = {"corr": _corr(pr["us"], y, 40),
+                         "hit": round(sum(sh) / len(sh) * 100) if len(sh) >= min_n else None}
         last_us_d = u.index[-1]
         us_1d, us_5d = float(u.iloc[-1]), float(((1 + u.tail(5) / 100).prod() - 1) * 100)
-        # 한국이 그 미국 움직임에 이미 반응했는지 (미국 마지막 날 이후 한국 거래일이 있으면)
-        after = [x for x in k.index if x > last_us_d]
-        kr_react = round(float(k[after[0]]), 2) if after else None
         signal = "강세 전이 기대" if us_1d >= sig else "약세 전이 주의" if us_1d <= -sig else ""
+        if kr_days[-1] > last_us_d:      # 그 뒤로 한국장이 이미 열렸으면(미국 휴장 등) 지난 신호
+            signal = ""
         # 최근 60일 누적 흐름 (미국·한국)
         def curve(s):
             s = s.tail(60)
@@ -133,24 +208,28 @@ def collect_proxy(run_date: date, log=print) -> dict:
         members_us = [{"ticker": t, "chg": round(float(us_ret[t].dropna().iloc[-1]), 2),
                        "mcap_b": round(caps[t] / 1e9, 1) if caps.get(t) else None}
                       for t in leaders if t in us_ret.columns and not us_ret[t].dropna().empty]
-        members_kr = [{"ticker": t, "name": n, "chg": round(float(kr_ret[t].dropna().iloc[-1]), 2)}
+        members_kr = [{"ticker": t, "name": n, "chg": round(float(kr_ret[t].dropna().iloc[-1]), 2), **stocks[t]}
                       for t, n in kr_names.items() if t in kr_ret.columns and not kr_ret[t].dropna().empty]
         hit_rate = round(sum(hits) / len(hits) * 100) if hits else None
+        members_kr.sort(key=lambda m: -(m["corr"] if m["corr"] is not None else -9))
+        score = follow_score(corr, corr_own, hit_rate, len(hits), st)
         out.append({
-            "name": th["name"], "group": th.get("group", ""), "grade": grade(corr, hit_rate, len(hits), st), "us_date": last_us_d.isoformat(), "kr_date": k.index[-1].isoformat(),
+            "name": th["name"], "group": th.get("group", ""), "grade": grade(score, st), "score": score,
+            "us_date": last_us_d.isoformat(), "kr_date": k.index[-1].isoformat(),
             "us_1d": round(us_1d, 2), "us_5d": round(us_5d, 2),
             "kr_1d": round(float(k.iloc[-1]), 2), "kr_5d": round(float(((1 + k.tail(5) / 100).prod() - 1) * 100), 2),
-            "kr_react": kr_react, "signal": signal, "corr": corr,
+            "signal": signal, "corr": corr, "corr_own": corr_own,
+            "corr_recent": corr_recent, "corr_before": corr_before, "trend": trend, "react": react,
             "hit_rate": hit_rate, "hit_n": len(hits),
             "us_curve": curve(u), "kr_curve": curve(k),
             "us_members": members_us, "kr_members": members_kr,
-            "recent": [{"us_date": a.isoformat(), "us": round(b, 2), "kr_date": c.isoformat(), "kr": round(e, 2)}
-                       for a, b, c, e in pairs[-5:]][::-1],
+            "recent": [{"us_date": r["us_d"].isoformat(), "us": round(r["us"], 2), "kr_date": r["kr_d"].isoformat(),
+                        "kr": round(float(r["kr"]), 2)} for r in sig_rows[-5:]][::-1],
         })
-    out.sort(key=lambda r: -abs(r["us_1d"]))
+    out.sort(key=lambda r: (-(r["score"] if r["score"] is not None else -1), -abs(r["us_1d"])))
     log(f"  · 프록시 테마 {len(out)}개")
     return {"as_of": run_date.isoformat(), "signal_pct": sig, "lookback_days": look, "us_top": top,
-            "grade_strong": st.get("grade_strong") or {"corr": 0.40, "hit": 65},
+            "score_strong": st.get("score_strong", 60), "score_mid": st.get("score_mid", 40), "recent_days": recent_n,
             "generated_at": datetime.now(KST).isoformat(timespec="minutes"), "themes": out}
 
 
@@ -158,11 +237,14 @@ def to_csv(p: dict) -> str:
     """엑셀·구글 시트에서 열 수 있는 표."""
     buf = io.StringIO()
     w = csv.writer(buf)
-    w.writerow(["분류", "테마", "따라가는 정도", "미국 기준일", "미국 1일%", "미국 5일%", "신호", "한국 기준일", "한국 1일%", "한국 5일%",
-                "선행상관", "적중률%", "적중 표본수", "미국 종목(시총 상위)", "한국 종목"])
+    w.writerow(["분류", "테마", "따라가기 점수", "등급", "최근 추세", "미국 기준일", "미국 1일%", "미국 5일%", "신호",
+                "선행상관", "고유상관(시장 제외)", "적중률%", "신호 횟수", "신호 다음날 한국 평균%", "그중 시가 갭%", "그중 장중%",
+                "장중 성격", "한국 기준일", "한국 1일%", "한국 5일%", "미국 종목(시총 상위)", "한국 종목(잘 따라간 순, 상관)"])
     for r in p["themes"]:
-        w.writerow([r["group"], r["name"], r["grade"], r["us_date"], r["us_1d"], r["us_5d"], r["signal"], r["kr_date"], r["kr_1d"], r["kr_5d"],
-                    r["corr"], r["hit_rate"], r["hit_n"],
+        x = r["react"] or {}
+        w.writerow([r["group"], r["name"], r["score"], r["grade"], r["trend"], r["us_date"], r["us_1d"], r["us_5d"], r["signal"],
+                    r["corr"], r["corr_own"], r["hit_rate"], r["hit_n"], x.get("total"), x.get("gap"), x.get("intra"),
+                    x.get("kind"), r["kr_date"], r["kr_1d"], r["kr_5d"],
                     " ".join(f"{m['ticker']}({m['chg']:+.1f})" for m in r["us_members"]),
-                    " ".join(f"{m['name']}({m['chg']:+.1f})" for m in r["kr_members"])])
+                    " ".join(f"{m['name']}({m['corr'] if m['corr'] is not None else '-'})" for m in r["kr_members"])])
     return "\ufeff" + buf.getvalue()   # 엑셀에서 한글이 깨지지 않게 BOM
