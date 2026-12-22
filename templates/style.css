@@ -350,6 +350,9 @@ table.us-fixed col.c-name { width: 40%; }
 .px-kind { font-size: 12px; color: var(--muted); white-space: nowrap; }
 .px-kind.k1, .px-kind.k2 { color: var(--ink); font-weight: 600; }
 .px-trend { white-space: nowrap; }
+.sh-table td { vertical-align: middle; }
+.sh-table td:nth-child(2) { white-space: normal; min-width: 170px; }
+.sh-on { font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .px-more summary { cursor: pointer; font-size: 12px; color: var(--muted); }
 .px-more p { margin: 4px 0; font-size: 12.5px; white-space: normal; line-height: 1.6; }
 .lg { display: inline-block; width: 10px; height: 2px; vertical-align: middle; margin: 0 2px 0 6px; }

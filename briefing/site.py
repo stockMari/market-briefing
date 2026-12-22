@@ -20,6 +20,7 @@ MODES = ("daily", "weekly")
 HAS_BUYBACK = False
 HAS_KR_EARN = False
 HAS_PROXY = False
+HAS_SHORTS = False
 
 
 # ── 숫자 표시 형식 ─────────────────────────────────────────
@@ -187,6 +188,7 @@ def load_earnings(site_dir: Path) -> list[dict]:
 BUYBACK_FILE = Path("data") / "buyback" / "latest.json"
 KR_EARN_FILE = Path("data") / "kr_earnings" / "latest.json"
 PROXY_FILE = Path("data") / "proxy" / "latest.json"
+SHORTS_FILE = Path("data") / "shorts" / "latest.json"
 
 
 def save_latest(data: dict, site_dir: Path, rel: Path) -> Path:
@@ -212,7 +214,8 @@ def manifest(reports: dict[str, list[dict]], earnings: list[dict] | None = None)
                         for w in earnings or []],
            "buyback": [{"label": "index"}] if HAS_BUYBACK else [],
            "kr_earnings": [{"label": "index"}] if HAS_KR_EARN else [],
-           "proxy": [{"label": "index"}] if HAS_PROXY else []}
+           "proxy": [{"label": "index"}] if HAS_PROXY else [],
+           "shorts": [{"label": "index"}] if HAS_SHORTS else []}
     for m, items in reports.items():
         out[m] = []
         for r in items:
@@ -258,7 +261,9 @@ def _chart_payload(report: dict) -> dict:
 
 def build_site(site_dir: Path, preview_path: Path | None = None) -> list[Path]:
     """data/ 에 쌓인 모든 리포트로 페이지를 다시 만듭니다 (지난 리포트 목록이 항상 최신이 되도록)."""
-    global HAS_BUYBACK, HAS_KR_EARN, HAS_PROXY
+    global HAS_BUYBACK, HAS_KR_EARN, HAS_PROXY, HAS_SHORTS
+    sh_path = site_dir / SHORTS_FILE
+    HAS_SHORTS = sh_path.exists()
     px_path = site_dir / PROXY_FILE
     HAS_PROXY = px_path.exists()
     bb_path = site_dir / BUYBACK_FILE
@@ -274,6 +279,13 @@ def build_site(site_dir: Path, preview_path: Path | None = None) -> list[Path]:
         out.parent.mkdir(parents=True, exist_ok=True)
         px = json.loads(px_path.read_text(encoding="utf-8"))
         out.write_text(_env().get_template("proxy.html").render(p=px, manifest=man, root="../", standalone=True),
+                       encoding="utf-8")
+        written.append(out)
+    if HAS_SHORTS:
+        out = site_dir / "shorts" / "index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        sh = json.loads(sh_path.read_text(encoding="utf-8"))
+        out.write_text(_env().get_template("shorts.html").render(s=sh, manifest=man, root="../", standalone=True),
                        encoding="utf-8")
         written.append(out)
     if HAS_KR_EARN:

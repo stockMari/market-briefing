@@ -20,7 +20,7 @@ KST = timezone(timedelta(hours=9))
 
 def main():
     ap = argparse.ArgumentParser(description="마켓 브리핑 만들기")
-    ap.add_argument("--mode", choices=["daily", "weekly", "earnings", "buyback", "kr_earnings", "proxy"])
+    ap.add_argument("--mode", choices=["daily", "weekly", "earnings", "buyback", "kr_earnings", "proxy", "shorts"])
     ap.add_argument("--date", help="실행일 (YYYY-MM-DD). 비우면 오늘")
     ap.add_argument("--sample", action="store_true", help="샘플 데이터로 만들기")
     ap.add_argument("--preview", help="미리보기용 HTML 저장 경로")
@@ -47,6 +47,13 @@ def main():
         pages = build_site(site_dir, preview_path=args.preview and ROOT / args.preview)
         print(f"[완료] 프록시 시트 · 페이지 {len(pages)}개 생성")
         return
+    if args.mode == "shorts":
+        ok = update_shorts(run_date, cfg, site_dir)
+        pages = build_site(site_dir, preview_path=args.preview and ROOT / args.preview)
+        print(f"[완료] 공매도 시트 · 페이지 {len(pages)}개 생성")
+        if not ok:
+            raise SystemExit(1)
+        return
     if args.mode == "kr_earnings":
         update_kr_earnings(run_date, cfg, site_dir)
         pages = build_site(site_dir, preview_path=args.preview and ROOT / args.preview)
@@ -70,6 +77,7 @@ def main():
         if args.mode == "daily":
             update_kr_earnings(run_date, cfg, site_dir)
             update_buyback(run_date, cfg, site_dir)
+            update_shorts(run_date, cfg, site_dir)
 
     save_report(report, site_dir)
     pages = build_site(site_dir, preview_path=args.preview and ROOT / args.preview)
@@ -135,6 +143,23 @@ def update_proxy(run_date, site_dir, wait_new=False):
         (site_dir / PROXY_FILE).with_suffix(".csv").write_text(to_csv(data), encoding="utf-8")
     except Exception as e:  # noqa: BLE001
         print(f"  ! 프록시 시트 실패: {e}")
+
+
+def update_shorts(run_date, cfg: dict, site_dir) -> bool:
+    """공매도 잔고 상위 (숏스퀴즈 시트). 실패해도 리포트는 계속 만들고, 기존 시트는 그대로 둠."""
+    if not cfg.get("shorts", {}).get("enabled", True):
+        return True
+    print("[12] 공매도 시트")
+    try:
+        from briefing.shorts import collect_shorts, to_csv
+        from briefing.site import SHORTS_FILE, save_latest
+        data = collect_shorts(run_date, cfg)
+        save_latest(data, site_dir, SHORTS_FILE)
+        (site_dir / SHORTS_FILE).with_suffix(".csv").write_text(to_csv(data), encoding="utf-8")
+        return True
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! 공매도 시트 실패: {e}")
+        return False
 
 
 def update_kr_earnings(run_date, cfg: dict, site_dir):

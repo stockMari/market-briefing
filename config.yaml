@@ -128,6 +128,18 @@ earnings_calendar:
     GEV: "가스터빈 수주잔고"
     VRT: "냉각·전력 수주"
 
+# 공매도 시트 (숏스퀴즈 찾기)
+shorts:
+  enabled: true
+  top: 50                     # 잔고 상위 몇 개
+  min_mcap_eok: 5000          # 시가총액 하한 (억원)
+  # '스퀴즈 조짐' = 아래 3가지를 모두 만족
+  cover_days: 3               # ① 공매도를 다 갚는 데 걸리는 날 (평소 거래량 기준)
+  up_1d: 5                    # ② 주가가 1일에 이 % 이상 오르거나
+  up_5d: 10                   #    5일에 이 % 이상 올랐을 때
+  value_x: 2                  # ③ 거래대금이 평소(20일 평균)의 몇 배 이상
+  covering_pct: 10            # 잔고 비중이 5거래일 새 이 % 이상 줄면 '공매도가 줄고 있는 종목'
+
 # 자사주 스크리닝 페이지 (DART_API_KEY 필요, 평일 Daily 때 갱신)
 buyback:
   enabled: true

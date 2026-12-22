@@ -1,0 +1,105 @@
+{%- set current = 'shorts' %}{%- set page_title = 'Short Squeeze ' ~ s.as_of %}
+{% include "_top.html" %}
+{%- set rule = s.rule %}
+{%- macro eok(v) %}{% if v is none %}–{% elif v >= 1e12 %}{{ '%.1f' | format(v / 1e12) }}조{% else %}{{ '{:,.0f}'.format(v / 1e8) }}억{% endif %}{% endmacro %}
+{%- set hot = s.rows | selectattr('state', 'equalto', 'squeeze') | sort(attribute='cover_days', reverse=True) | list %}
+{%- set watch = s.rows | selectattr('state', 'equalto', 'watch') | list %}
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow"><b>Short Squeeze Sheet</b> · 주가 {{ s.as_of | md }} 종가 · 공매도 잔고 {{ s.balance_date | md }} 기준</div>
+    <h1>공매도 잔고 상위 {{ s.top }}</h1>
+    <div class="period"><span>시가총액 {{ s.min_mcap_eok | num }}억원 이상 · KOSPI+KOSDAQ · 공매도 잔고는 거래소가 며칠 늦게 공개해요</span></div>
+  </div>
+</section>
+
+<main>
+<div class="wrap">
+  <p class="headline-bar">{% if hot %}스퀴즈 조짐 {{ hot | length }}개 · {{ hot[:4] | map(attribute='name') | join(', ') }}{% if hot | length > 4 %} 외{% endif %}{% else %}오늘은 스퀴즈 조짐 종목이 없어요{% if watch %} · 지켜볼 종목 {{ watch | length }}개{% endif %}{% endif %}</p>
+
+  <section class="panel" aria-labelledby="h-sh">
+    <div class="panel-head">
+      <div><span class="kicker">Short interest</span><h2 id="h-sh">공매도 잔고가 많은 종목</h2></div>
+      <a class="note" href="{{ root }}data/shorts/latest.csv" download>엑셀·구글시트용 CSV 받기</a>
+    </div>
+    <div class="px-filter">
+      <span class="seg" role="group" aria-label="상위 {{ s.top }} 기준">
+        <button type="button" data-rank="ratio" aria-pressed="true">잔고 비중 순</button>
+        <button type="button" data-rank="amount" aria-pressed="false">잔고 금액 순</button>
+      </span>
+      <label class="note">보기 <select id="sh-view"><option value="">{{ s.top }}개 모두</option><option value="squeeze">스퀴즈 조짐만</option><option value="watch">조짐 + 지켜보기</option><option value="covering">공매도가 줄고 있는 종목</option></select></label>
+      <label class="note">순서 <select id="sh-sort"><option value="rank">잔고 순위</option><option value="cover">갚는 날수 긴 순</option><option value="x">거래대금 급증 순</option><option value="value">거래대금 큰 순</option><option value="d1">1일 상승률 순</option><option value="d5">5일 상승률 순</option></select></label>
+    </div>
+    <p class="note" id="sh-empty" hidden>조건에 맞는 종목이 없습니다.</p>
+    <div class="tbl-wrap">
+      <table class="sh-table">
+        <thead><tr>
+          <th class="r">순위</th><th>종목</th><th class="r">잔고 비중</th><th class="r">잔고 금액</th><th class="r">갚는 데<br>걸리는 날</th>
+          <th class="r">거래대금<br><span class="note">{{ s.as_of | md }}</span></th><th class="r">평소<br>대비</th><th class="r">1일</th><th class="r">5일</th><th class="r">20일</th><th class="r">시가총액</th>
+        </tr></thead>
+        <tbody>
+        {%- for r in s.rows %}
+          <tr class="{{ 'px-sig' if r.state == 'squeeze' }}" data-ratio="{{ r.rank_ratio or '' }}" data-amount="{{ r.rank_amount or '' }}" data-state="{{ r.state }}" data-covering="{{ 1 if r.covering else 0 }}"
+              data-cover="{{ r.cover_days if r.cover_days is not none else -1 }}" data-x="{{ r.value_x if r.value_x is not none else -1 }}" data-value="{{ r.value }}" data-d1="{{ r.chg_1d }}" data-d5="{{ r.chg_5d }}">
+            <td class="r num sh-rank">{{ r.rank_ratio or '' }}</td>
+            <td><b>{{ r.name }}</b>{% if r.market == 'KOSDAQ' %} <span class="mkt">KQ</span>{% endif %}
+              {%- if r.state == 'squeeze' %} <span class="px-grade g3">스퀴즈 조짐</span>{% elif r.state == 'watch' %} <span class="px-grade g2">지켜보기</span>{% endif %}
+              <br><span class="co">{{ r.code }} · {{ r.sector }}</span></td>
+            <td class="r"><b class="num">{{ '%.2f' | format(r.ratio) }}%</b><br><span class="note num" title="{{ s.balance_prev_date | md }} 대비">{% if r.bal_chg_pct is not none %}{{ '▲' if r.bal_chg_pct > 0 else '▼' if r.bal_chg_pct < 0 else '' }}{{ '%.1f' | format(r.bal_chg_pct | abs) }}%{% else %}–{% endif %}</span></td>
+            <td class="r num">{{ eok(r.amount) }}</td>
+            <td class="r num {{ 'sh-on' if r.checks.cover }}">{{ '%.1f일' | format(r.cover_days) if r.cover_days is not none else '–' }}</td>
+            <td class="r num"><b>{{ eok(r.value) }}</b><br><span class="note">평소 {{ eok(r.value_avg) }}</span></td>
+            <td class="r num {{ 'sh-on' if r.checks.value }}">{{ '%.1f배' | format(r.value_x) if r.value_x is not none else '–' }}</td>
+            <td class="r num {{ r.chg_1d | sign }}">{{ r.chg_1d | pct(1) }}</td>
+            <td class="r num {{ r.chg_5d | sign }}">{{ r.chg_5d | pct(1) }}</td>
+            <td class="r num {{ r.chg_20d | sign }}">{{ r.chg_20d | pct(1) }}</td>
+            <td class="r num">{{ eok(r.mcap) }}</td>
+          </tr>
+        {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+    <div class="bb-note note">
+      <p><b>숏스퀴즈</b>: 주가가 오르면 공매도한 쪽이 손실을 막으려고 주식을 되사고, 그 매수가 주가를 더 밀어 올리는 현상이에요.</p>
+      <p><b>스퀴즈 조짐</b>은 아래 3가지를 모두 만족한 종목, <b>지켜보기</b>는 ①과 나머지 중 하나를 만족한 종목이에요.<br>
+        ① 갚는 데 {{ rule.cover_days }}일 이상 &nbsp; ② 주가 1일 +{{ rule.up_1d }}% 또는 5일 +{{ rule.up_5d }}% 이상 &nbsp; ③ 거래대금이 평소의 {{ rule.value_x }}배 이상</p>
+      <p><b>잔고 비중</b>: 상장 주식 중 공매도로 팔고 아직 안 갚은 주식의 비율. 아래 ▲▼는 5거래일 전({{ s.balance_prev_date | md }})보다 비중이 늘고 준 정도예요. ▼가 크면 이미 되사는 중일 수 있어요.</p>
+      <p><b>갚는 데 걸리는 날</b>: 공매도 잔고를 최근 20일 평균 거래량으로 모두 되산다면 며칠 걸리는지. 길수록 급하게 갚기 어려워요. <b>평소 대비</b>: 마지막 날 거래대금 ÷ 그 전 20거래일 평균.</p>
+      <p><b>주의</b>: 공매도 잔고는 {{ s.balance_date | md }} 숫자라 그 뒤에 이미 갚았을 수 있어요. 잔고 금액은 이 잔고에 {{ s.as_of | md }} 종가를 곱한 값이에요. 조건을 만족해도 실제로 스퀴즈가 난다는 뜻은 아니고, 과거 성과로 검증한 기준도 아니에요. 기준은 <code>config.yaml</code>의 <code>shorts</code>에서 바꿀 수 있어요.</p>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>데이터: 한국거래소(KRX) · 조건에 맞는 {{ s.universe | num }}종목 중 상위 {{ s.top }}</span>
+    <span>생성: {{ s.generated_at[:16] | replace('T', ' ') }} KST</span>
+  </div>
+</footer>
+<script>
+(() => {
+  const body = document.querySelector('.sh-table tbody'), rows = [...body.rows], btns = [...document.querySelectorAll('.px-filter button')];
+  const view = document.getElementById('sh-view'), sort = document.getElementById('sh-sort');
+  let rank = 'ratio';
+  const apply = () => {
+    let n = 0;
+    rows.forEach(r => {
+      const d = r.dataset, v = view.value;
+      const ok = d[rank] !== '' && (!v || (v === 'covering' ? d.covering === '1' : v === 'watch' ? d.state !== '' : d.state === v));
+      r.hidden = !ok; n += ok;
+      r.querySelector('.sh-rank').textContent = d[rank];
+    });
+    const k = sort.value;
+    [...rows].sort((a, b) => k === 'rank' ? a.dataset[rank] - b.dataset[rank] : b.dataset[k] - a.dataset[k]).forEach(r => body.append(r));
+    document.getElementById('sh-empty').hidden = n > 0;
+  };
+  btns.forEach(b => b.addEventListener('click', () => { rank = b.dataset.rank; btns.forEach(x => x.setAttribute('aria-pressed', x === b)); apply(); }));
+  view.addEventListener('change', apply); sort.addEventListener('change', apply);
+  apply();
+})();
+</script>
+{%- if standalone %}
+</body>
+</html>
+{%- endif %}
