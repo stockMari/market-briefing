@@ -1,0 +1,1690 @@
+
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Short Squeeze 2026-12-21</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: one 1120px reading column; sticky header with Daily/Weekly tabs;
+   each data block is a white panel on a cool-grey page, numbers set in mono. */
+:root {
+  --bg: #f2f4f7;
+  --surface: #ffffff;
+  --surface-2: #f6f7f9;
+  --ink: #111722;
+  --ink-2: #465063;
+  --muted: #737d8f;
+  --line: #e0e4ea;
+  --accent: #9a5b00;
+  --accent-soft: #fff1d6;
+  --accent-line: #f0c77a;
+  --up: #c92a35;
+  --down: #1d5bbf;
+  --up-fill: #e34948;
+  --down-fill: #2a78d6;
+  --s-foreign: #0f9d9a;
+  --s-inst: #6250d6;
+  --s-kospi: #465063;
+  --s-kosdaq: #c98500;
+  --v-together: #1baf7a;
+  --v-leader: #6250d6;
+  --v-solo: #e87ba4;
+  --v-mixed: #b3bac6;
+  --font-sans: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --radius: 10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e1116; --surface: #161a21; --surface-2: #1c2129; --ink: #e8ecf2; --ink-2: #b3bbc7;
+    --muted: #8a93a3; --line: #2a303a; --accent: #e3a43c; --accent-soft: #33270f; --accent-line: #6b4f1c;
+    --up: #f27474; --down: #6aa3f5; --up-fill: #e66767; --down-fill: #3987e5;
+    --s-foreign: #16a19c; --s-inst: #9085e9; --s-kospi: #b3bbc7; --s-kosdaq: #e3a43c;
+    --v-together: #199e70; --v-leader: #9085e9; --v-solo: #d55181; --v-mixed: #5d6574;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e1116; --surface: #161a21; --surface-2: #1c2129; --ink: #e8ecf2; --ink-2: #b3bbc7;
+  --muted: #8a93a3; --line: #2a303a; --accent: #e3a43c; --accent-soft: #33270f; --accent-line: #6b4f1c;
+  --up: #f27474; --down: #6aa3f5; --up-fill: #e66767; --down-fill: #3987e5;
+  --s-foreign: #16a19c; --s-inst: #9085e9; --s-kospi: #b3bbc7; --s-kosdaq: #e3a43c;
+  --v-together: #199e70; --v-leader: #9085e9; --v-solo: #d55181; --v-mixed: #5d6574;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: var(--font-sans); font-size: 15px; line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.mono, .num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.up { color: var(--up); } .down { color: var(--down); } .flat { color: var(--muted); }
+
+.wrap {
+  max-width: 1120px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+
+/* ── header ── */
+body::before {
+  content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px);
+  z-index: 10; background: var(--surface);
+}
+.site-head {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 9;
+  background: var(--surface); border-bottom: 1px solid var(--line);
+}
+.site-head .wrap { display: flex; align-items: center; gap: 16px; padding-block: 10px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; margin-right: auto; }
+.brand svg { flex: none; }
+.brand b { font-weight: 700; font-size: 16px; letter-spacing: -0.01em; }
+.brand small { color: var(--muted); font-size: 12px; }
+@media (max-width: 600px) { .tabs { max-width: 100%; overflow-x: auto; scrollbar-width: none; } .tabs::-webkit-scrollbar { display: none; } }
+.tabs a, .tabs span { white-space: nowrap; }
+.tabs { display: inline-flex; background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 3px; }
+.tabs a, .tabs span {
+  font-size: 13px; font-weight: 600; padding: 5px 14px; border-radius: 6px; text-decoration: none; color: var(--ink-2);
+}
+.tabs a:hover { color: var(--ink); }
+.tabs .on { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(0,0,0,.08), inset 0 -2px 0 var(--accent); }
+.tabs .off { color: var(--muted); opacity: .6; cursor: not-allowed; }
+.head-link { font-size: 13px; color: var(--ink-2); text-decoration: none; }
+.head-link:hover { color: var(--ink); text-decoration: underline; }
+
+.sample-bar { background: var(--accent-soft); border-bottom: 1px solid var(--accent-line); color: var(--ink); font-size: 13px; }
+.sample-bar .wrap { padding-block: 8px; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.sample-bar b { color: var(--accent); }
+
+/* ── hero ── */
+.hero .wrap { padding-block: 28px 8px; display: grid; gap: 10px; }
+.eyebrow { font-family: var(--font-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.eyebrow b { color: var(--accent); font-weight: 500; }
+.hero h1 { margin: 0; font-size: clamp(28px, 5vw, 40px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.15; text-wrap: balance; }
+.period { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; color: var(--ink-2); font-size: 14px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; font-size: 12px; padding: 3px 9px;
+  border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink-2); white-space: nowrap;
+}
+.chip.warn { border-color: var(--accent-line); background: var(--accent-soft); color: var(--ink); }
+.toc { display: flex; gap: 6px; overflow-x: auto; padding-block: 6px 2px; scrollbar-width: none; }
+.toc::-webkit-scrollbar { display: none; }
+.toc a { font-size: 13px; text-decoration: none; padding: 5px 11px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); color: var(--ink-2); white-space: nowrap; }
+.toc a:hover { color: var(--ink); border-color: var(--muted); }
+
+/* ── panels ── */
+main .wrap { display: grid; gap: 16px; padding-block: 16px 40px; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; min-width: 0; }
+.panel-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 8px 16px; margin-bottom: 14px; }
+.panel-head h2 { margin: 0; font-size: 19px; font-weight: 700; letter-spacing: -0.01em; text-wrap: balance; }
+.panel-head .kicker { display: block; font-family: var(--font-mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
+.note { font-size: 12.5px; color: var(--muted); }
+.grid-2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; }
+.grid-2 > * { min-width: 0; }
+@media (max-width: 760px) { .grid-2 { grid-template-columns: minmax(0, 1fr); } .panel { padding: 16px; } }
+.sub { font-size: 14px; font-weight: 700; margin: 0 0 8px; display: flex; gap: 8px; align-items: baseline; }
+.sub .note { font-weight: 400; }
+
+.chart { width: 100%; height: 300px; }
+.chart.tall { height: var(--h, 520px); }
+.chart.short { height: 240px; }
+
+/* segmented control */
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; padding: 2px; background: var(--surface-2); }
+.seg button {
+  font: inherit; font-size: 12.5px; font-weight: 600; border: 0; background: transparent; color: var(--ink-2);
+  padding: 4px 12px; border-radius: 6px; cursor: pointer;
+}
+.seg button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+
+/* summary */
+.summary { border-style: dashed; background: transparent; }
+.summary ol { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+.placeholder { color: var(--muted); font-size: 14px; margin: 0; }
+
+/* tables */
+.tbl-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th { font-size: 12px; font-weight: 600; color: var(--muted); text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+td { padding: 9px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+th.r, td.r { text-align: right; }
+td.num { font-size: 13.5px; }
+tr.group td { background: var(--surface-2); font-size: 12px; font-weight: 600; color: var(--ink-2); padding-block: 5px; }
+.code { font-family: var(--font-mono); font-size: 11.5px; color: var(--muted); }
+.mkt { font-size: 10.5px; font-weight: 600; letter-spacing: .02em; padding: 1px 5px; border-radius: 4px; border: 1px solid var(--line); color: var(--ink-2); vertical-align: 1px; }
+.stock { display: inline-flex; align-items: baseline; gap: 6px; }
+.stock b { font-weight: 600; }
+
+/* top/bottom 5 */
+.rank5 { display: grid; gap: 14px; grid-template-columns: 1fr 1fr; }
+@media (max-width: 420px) { .rank5 { grid-template-columns: 1fr; } }
+.rank5 ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.rank5 li { display: flex; justify-content: space-between; gap: 8px; font-size: 14px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.rank5 li:last-child { border-bottom: 0; }
+.rank5 li span:first-child { color: var(--ink-2); }
+.rank5 h3 { margin: 0 0 4px; font-size: 12px; color: var(--muted); font-weight: 600; letter-spacing: .02em; }
+
+/* verdict chips & legend */
+.vchip { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: var(--ink); }
+.vchip i, .legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; flex: none; }
+.k-together { background: var(--v-together); } .k-leader { background: var(--v-leader); }
+.k-solo { background: var(--v-solo); } .k-mixed { background: var(--v-mixed); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12.5px; color: var(--ink-2); margin-bottom: 8px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.criteria { font-size: 12.5px; color: var(--ink-2); background: var(--surface-2); border-radius: 8px; padding: 10px 12px; margin-top: 12px; line-height: 1.6; }
+.criteria code { font-family: var(--font-mono); font-size: 12px; color: var(--ink); }
+
+.sector-groups { display: grid; gap: 14px; margin-top: 16px; }
+.sgroup { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.sgroup summary {
+  list-style: none; cursor: pointer; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px;
+  padding: 10px 12px; background: var(--surface-2);
+}
+.sgroup summary::-webkit-details-marker { display: none; }
+.sgroup summary::before { content: "▸"; color: var(--muted); font-size: 12px; transition: transform .15s; }
+.sgroup[open] summary::before { transform: rotate(90deg); }
+.sgroup summary b { font-size: 15px; }
+.sgroup summary .cnt { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
+.sgroup summary .rates { margin-left: auto; font-size: 12.5px; color: var(--ink-2); display: flex; gap: 10px; }
+
+table.fixed { table-layout: fixed; min-width: 600px; }
+table.fixed col.c-name { width: 34%; }
+table.fixed col.c-v { width: 15%; }
+table.fixed col.c-verdict { width: 21%; }
+table.fixed td:first-child { white-space: normal; }
+
+@media (max-width: 480px) { .hide-sm { display: none; } }
+
+/* top buyers */
+tr.both td { background: var(--accent-soft); }
+tr.both td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
+.badge-both { font-size: 10.5px; font-weight: 700; color: var(--accent); border: 1px solid var(--accent-line); border-radius: 4px; padding: 0 4px; margin-left: 4px; }
+.both-line { font-size: 13.5px; margin: 0 0 14px; padding: 10px 12px; border-radius: 8px; background: var(--accent-soft); border: 1px solid var(--accent-line); }
+.both-line b { color: var(--accent); }
+
+/* liquidity assets */
+.asset-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 860px) { .asset-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.asset { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; display: grid; gap: 2px; min-width: 0; }
+.asset-top { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; flex-direction: row-reverse; }
+.asset-top b { font-size: 14px; }
+.asset-val { font-size: 18px; font-weight: 600; }
+.asset .spark { margin-top: 4px; max-width: 100%; }
+
+/* intraday */
+.intraday { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
+.intraday-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 16px; }
+.ix-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.ix-chips button, .ix-btn {
+  font: inherit; font-size: 12.5px; font-weight: 600; cursor: pointer; color: var(--ink-2);
+  background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px;
+}
+.ix-chips button:hover, .ix-btn:hover { color: var(--ink); border-color: var(--muted); }
+.ix-chips button[aria-pressed="true"] { color: var(--ink); border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.ix-btn { font-size: 14px; font-weight: 700; color: var(--ink); padding: 2px 10px; }
+#c-intraday { height: 320px; }
+
+/* nasdaq */
+.tk { font-family: var(--font-mono); font-weight: 600; font-size: 13.5px; }
+.co { font-size: 12px; color: var(--muted); }
+.badge-high { font-size: 10.5px; font-weight: 700; color: var(--up); border: 1px solid currentColor; border-radius: 4px; padding: 0 4px; margin-left: 6px; vertical-align: 1px; }
+.badge-small { font-size: 10.5px; font-weight: 600; color: var(--ink-2); background: var(--surface-2); border: 1px dashed var(--muted); border-radius: 4px; padding: 0 4px; margin-left: 6px; vertical-align: 1px; }
+.legend .k-big { background: var(--up-fill); }
+.legend .k-small { background: transparent; border: 1.5px dashed var(--up-fill); box-sizing: border-box; }
+.us-table td { vertical-align: middle; }
+.us-table td:nth-child(2) { white-space: normal; min-width: 170px; }
+.spark { display: block; }
+table.fixed col.c-spark { width: 110px; }
+table.us-fixed col.c-name { width: 40%; }
+.us-highs-title { margin-top: 22px; }
+
+/* upcoming events */
+.cal-days { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.cal-day { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.cal-day:last-child { border-bottom: 0; }
+.cal-date { display: flex; flex-direction: column; line-height: 1.25; }
+.cal-date b { font-size: 15px; }
+.cal-date span { font-size: 12px; color: var(--muted); }
+.cal-events { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; min-width: 0; }
+.cal-events li { display: grid; grid-template-columns: 10px 42px 30px minmax(0, 1fr); align-items: baseline; gap: 2px 8px; font-size: 14px; }
+.cal-time { font-size: 12.5px; color: var(--ink-2); }
+.ctry { font-family: var(--font-mono); font-size: 10.5px; font-weight: 500; color: var(--ink-2); border: 1px solid var(--line); border-radius: 4px; text-align: center; padding: 0 2px; }
+.cal-title { min-width: 0; }
+.cal-cat { grid-column: 4; font-size: 11.5px; color: var(--muted); margin-top: -2px; }
+.dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; align-self: center; box-sizing: border-box; }
+.imp-3 .dot, .dot.d3 { background: var(--accent); }
+.imp-2 .dot, .dot.d2 { border: 2px solid var(--accent); }
+.imp-1 .dot, .dot.d1 { border: 1px solid var(--muted); }
+.imp-3 .cal-title { font-weight: 700; }
+.imp-1 .cal-title { color: var(--ink-2); }
+.cal-legend { margin: 12px 0 0; align-items: center; }
+.cal-legend i.dot { width: 8px; height: 8px; border-radius: 50%; }
+.cal-legend span.note { display: block; flex-basis: 100%; }
+.cal-legend code { font-family: var(--font-mono); font-size: 12px; color: var(--ink); }
+
+/* earnings calendar */
+.headline-bar { margin: 0; padding: 12px 16px; border-radius: var(--radius); background: var(--ink); color: var(--surface); font-weight: 700; font-size: 15.5px; text-wrap: balance; }
+.ecal { display: grid; gap: 12px; }
+.eday { display: grid; gap: 8px; }
+@media (min-width: 1000px) {
+  .ecal { grid-template-columns: repeat(5, minmax(0, 1fr)); column-gap: 10px; row-gap: 10px; }
+  .eday { display: contents; }
+  .eday > * { grid-column: var(--col); min-width: 0; }
+  .eday-head { grid-row: 1; } .eday-bmo { grid-row: 2; } .eday-amc { grid-row: 3; } .eday-ev { grid-row: 4; }
+}
+.eday-head { background: var(--ink); color: var(--surface); border-radius: var(--radius); padding: 12px 14px; display: grid; gap: 2px; }
+.eday-head b { font-size: 18px; }
+.eday-head span { font-size: 13px; opacity: .85; }
+.ebar { display: block; height: 4px; border-radius: 2px; background: color-mix(in srgb, var(--surface) 25%, transparent); margin-top: 6px; overflow: hidden; }
+.ebar i { display: block; height: 100%; background: var(--accent); border-radius: 2px; }
+.eslot { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; display: grid; gap: 8px; align-content: start; }
+.eslot h3 { margin: 0; font-size: 14px; display: inline-flex; align-items: center; gap: 6px; }
+.eslot-head { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+.tiles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 6px; }
+.tile { display: grid; justify-items: center; gap: 3px; padding: 8px 4px 6px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); min-width: 0; }
+.tile.watch { border: 2px solid var(--accent); padding: 7px 3px 5px; }
+.tile .tk { font-size: 12.5px; }
+/* 로고가 오기 전·실패했을 때는 첫 글자가 보이고, 로고가 오면 그 위를 덮음 */
+.logo { position: relative; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 6px; overflow: hidden; background: var(--surface-2); }
+.logo::before { content: attr(data-l); font-family: var(--font-mono); font-weight: 600; font-size: 13px; color: var(--ink-2); }
+.logo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #fff; }
+.sur { font-family: var(--font-mono); font-size: 10.5px; }
+.empty-s { margin: 0; font-size: 13px; color: var(--muted); }
+.emore summary { cursor: pointer; font-size: 12.5px; color: var(--ink-2); }
+.emore p { margin: 6px 0 0; font-family: var(--font-mono); font-size: 12px; color: var(--ink-2); line-height: 1.7; word-break: break-word; }
+.esmall { margin: 0; }
+.echecks { list-style: none; margin: 0; padding: 0; display: grid; gap: 5px; font-size: 13px; }
+.echecks .ev { font-weight: 600; }
+.echecks .ev.imp-3 { color: var(--accent); }
+.echecks .ck .tk { font-size: 12px; }
+.legend .k-watch { background: transparent; border: 2px solid var(--accent); box-sizing: border-box; }
+.ecal-legend { margin: 12px 0 0; }
+.ecal-legend code { font-family: var(--font-mono); font-size: 12px; }
+.later { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.later li { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+.later li:last-child { border-bottom: 0; }
+
+/* buyback */
+.bb-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 700px) { .bb-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.bb-stats > div { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; display: grid; gap: 2px; }
+.bb-stats b { font-size: 22px; }
+.bb-table td { vertical-align: middle; }
+.bb-table td:first-child { white-space: normal; min-width: 180px; }
+.bb-table a { text-decoration: none; }
+.bb-table a:hover { text-decoration: underline; }
+.pbar { width: 120px; height: 6px; border-radius: 3px; background: var(--surface-2); border: 1px solid var(--line); overflow: hidden; }
+.pbar i { display: block; height: 100%; background: var(--muted); }
+.pbar.acc i { background: var(--accent); }
+.bst { font-size: 12px; font-weight: 600; padding: 1px 7px; border-radius: 999px; border: 1px solid var(--line); white-space: nowrap; }
+.st-진행중 { color: var(--accent); border-color: var(--accent-line); background: var(--accent-soft); }
+.st-완료, .st-기간종료, .st-해지 { color: var(--muted); }
+.bb-note { margin: 12px 0 0; line-height: 1.7; }
+.bb-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: 14px; }
+.bb-list a { text-decoration: none; } .bb-list a:hover { text-decoration: underline; }
+
+/* kr earnings */
+.kr-table td:first-child { white-space: normal; min-width: 130px; }
+.kr-table a { text-decoration: none; } .kr-table a:hover { text-decoration: underline; }
+.flag { font-size: 11.5px; font-weight: 700; padding: 0 5px; border-radius: 4px; border: 1px solid currentColor; white-space: nowrap; }
+.later a { text-decoration: none; } .later a:hover { text-decoration: underline; }
+
+/* proxy sheet */
+.px-table td:first-child { white-space: normal; min-width: 170px; }
+.px-table tr.px-sig td { background: var(--accent-soft); }
+.px-filter { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin-bottom: 10px; }
+.px-filter select { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 5px 8px; }
+.px-lead { display: block; }
+.px-grade { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 99px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+.px-grade.g3 { background: var(--ink); border-color: var(--ink); color: var(--surface); font-weight: 600; }
+.px-grade.g2 { color: var(--ink); }
+.px-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 12px; margin-bottom: 16px; }
+.px-card { margin: 0; font-size: 14px; }
+.px-card p { margin: 8px 0 0; line-height: 1.6; }
+.px-card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.px-big .num { font-size: 20px; font-weight: 700; }
+.px-score { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
+.px-score i { display: block; width: 64px; height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.px-score u { display: block; height: 100%; background: var(--ink); }
+.px-kind { font-size: 12px; color: var(--muted); white-space: nowrap; }
+.px-kind.k1, .px-kind.k2 { color: var(--ink); font-weight: 600; }
+.px-trend { white-space: nowrap; }
+.sh-table td { vertical-align: middle; }
+.sh-table td:nth-child(2) { white-space: normal; min-width: 170px; }
+.sh-on { font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.px-more summary { cursor: pointer; font-size: 12px; color: var(--muted); }
+.px-more p { margin: 4px 0; font-size: 12.5px; white-space: normal; line-height: 1.6; }
+.lg { display: inline-block; width: 10px; height: 2px; vertical-align: middle; margin: 0 2px 0 6px; }
+.lg.us { background: var(--s-foreign); } .lg.kr { background: var(--s-inst); }
+.bb-note p { margin: 4px 0; }
+
+/* archive */
+.archive { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+@media (max-width: 760px) { .archive { grid-template-columns: 1fr; } }
+.archive ul { list-style: none; margin: 0; padding: 0; }
+.archive li a, .archive li .cur {
+  display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: baseline;
+  padding: 10px 6px; border-bottom: 1px solid var(--line); text-decoration: none;
+}
+.archive li a:hover { background: var(--surface-2); }
+.archive li .cur { background: var(--accent-soft); border-radius: 6px; }
+.archive .lbl { font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); }
+.archive .ttl { font-weight: 600; font-size: 14px; }
+.archive .ttl small { font-weight: 400; color: var(--muted); margin-left: 6px; }
+.empty { color: var(--muted); font-size: 13.5px; padding: 12px 6px; border: 1px dashed var(--line); border-radius: 8px; }
+
+.site-foot { color: var(--muted); font-size: 12.5px; }
+.site-foot .wrap { padding-block: 0 32px; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Market Briefing 첫 화면">
+      <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
+        <rect x="0.5" y="0.5" width="25" height="25" rx="6" fill="var(--ink)"/>
+        <line x1="8" y1="6" x2="8" y2="20" stroke="var(--surface)" stroke-width="1.5"/>
+        <rect x="5.5" y="9" width="5" height="7" rx="1" fill="var(--up-fill)"/>
+        <line x1="18" y1="5" x2="18" y2="19" stroke="var(--surface)" stroke-width="1.5"/>
+        <rect x="15.5" y="8" width="5" height="8" rx="1" fill="var(--down-fill)"/>
+      </svg>
+      <span><b>Market Briefing</b> <small>마켓 브리핑</small></span>
+    </a>
+    <nav class="tabs" aria-label="리포트 종류"><a href="../daily/2026-12-21.html">Daily</a><a href="../weekly/2026-W51.html">Weekly</a><a href="../earnings/2026-W52.html">미국 실적</a><a href="../kr_earnings/index.html">국내 실적</a><a href="../buyback/index.html">자사주</a><a href="../proxy/index.html">프록시</a><span class="on" aria-current="page">공매도</span>
+    </nav>
+    <a class="head-link" href="#archive">지난 리포트</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow"><b>Short Squeeze Sheet</b> · 주가 12/21 종가 · 공매도 잔고 12/17 기준</div>
+    <h1>공매도 잔고 상위 50</h1>
+    <div class="period"><span>시가총액 5,000억원 이상 · KOSPI+KOSDAQ · 공매도 잔고는 거래소가 며칠 늦게 공개해요</span></div>
+  </div>
+</section>
+
+<main>
+<div class="wrap">
+  <p class="headline-bar">스퀴즈 조짐 1개 · 현대차</p>
+
+  <section class="panel" aria-labelledby="h-sh">
+    <div class="panel-head">
+      <div><span class="kicker">Short interest</span><h2 id="h-sh">공매도 잔고가 많은 종목</h2></div>
+      <a class="note" href="../data/shorts/latest.csv" download>엑셀·구글시트용 CSV 받기</a>
+    </div>
+    <div class="px-filter">
+      <span class="seg" role="group" aria-label="상위 50 기준">
+        <button type="button" data-rank="ratio" aria-pressed="true">잔고 비중 순</button>
+        <button type="button" data-rank="amount" aria-pressed="false">잔고 금액 순</button>
+      </span>
+      <label class="note">보기 <select id="sh-view"><option value="">50개 모두</option><option value="squeeze">스퀴즈 조짐만</option><option value="watch">조짐 + 지켜보기</option><option value="covering">공매도가 줄고 있는 종목</option></select></label>
+      <label class="note">순서 <select id="sh-sort"><option value="rank">잔고 순위</option><option value="cover">갚는 날수 긴 순</option><option value="x">거래대금 급증 순</option><option value="value">거래대금 큰 순</option><option value="d1">1일 상승률 순</option><option value="d5">5일 상승률 순</option></select></label>
+    </div>
+    <p class="note" id="sh-empty" hidden>조건에 맞는 종목이 없습니다.</p>
+    <div class="tbl-wrap">
+      <table class="sh-table">
+        <thead><tr>
+          <th class="r">순위</th><th>종목</th><th class="r">잔고 비중</th><th class="r">잔고 금액</th><th class="r">갚는 데<br>걸리는 날</th>
+          <th class="r">거래대금<br><span class="note">12/21</span></th><th class="r">평소<br>대비</th><th class="r">1일</th><th class="r">5일</th><th class="r">20일</th><th class="r">시가총액</th>
+        </tr></thead>
+        <tbody>
+          <tr class="" data-ratio="1" data-amount="3" data-state="" data-covering="0"
+              data-cover="17.9" data-x="0.6" data-value="31370570150" data-d1="0.42" data-d5="-0.69">
+            <td class="r num sh-rank">1</td>
+            <td><b>에코프로</b> <span class="mkt">KQ</span>
+              <br><span class="co">086520 · 금융</span></td>
+            <td class="r"><b class="num">8.72%</b><br><span class="note num" title="12/10 대비">▼1.3%</span></td>
+            <td class="r num">8,556억</td>
+            <td class="r num sh-on">17.9일</td>
+            <td class="r num"><b>314억</b><br><span class="note">평소 485억</span></td>
+            <td class="r num ">0.6배</td>
+            <td class="r num up">+0.4%</td>
+            <td class="r num down">-0.7%</td>
+            <td class="r num up">+14.4%</td>
+            <td class="r num">9.8조</td>
+          </tr>
+          <tr class="" data-ratio="2" data-amount="2" data-state="" data-covering="0"
+              data-cover="10.6" data-x="0.6" data-value="65841301200" data-d1="1.12" data-d5="9.04">
+            <td class="r num sh-rank">2</td>
+            <td><b>한미반도체</b>
+              <br><span class="co">042700 · 기계·장비</span></td>
+            <td class="r"><b class="num">7.35%</b><br><span class="note num" title="12/10 대비">▼0.5%</span></td>
+            <td class="r num">1.3조</td>
+            <td class="r num sh-on">10.6일</td>
+            <td class="r num"><b>658억</b><br><span class="note">평소 1,141억</span></td>
+            <td class="r num ">0.6배</td>
+            <td class="r num up">+1.1%</td>
+            <td class="r num up">+9.0%</td>
+            <td class="r num up">+19.2%</td>
+            <td class="r num">17.1조</td>
+          </tr>
+          <tr class="" data-ratio="3" data-amount="45" data-state="" data-covering="0"
+              data-cover="6.0" data-x="1.0" data-value="18323573130" data-d1="0.12" data-d5="-0.37">
+            <td class="r num sh-rank">3</td>
+            <td><b>우리기술</b> <span class="mkt">KQ</span>
+              <br><span class="co">032820 · 전기·전자</span></td>
+            <td class="r"><b class="num">7.25%</b><br><span class="note num" title="12/10 대비">▼2.8%</span></td>
+            <td class="r num">1,045억</td>
+            <td class="r num sh-on">6.0일</td>
+            <td class="r num"><b>183억</b><br><span class="note">평소 180억</span></td>
+            <td class="r num ">1.0배</td>
+            <td class="r num up">+0.1%</td>
+            <td class="r num down">-0.4%</td>
+            <td class="r num up">+2.6%</td>
+            <td class="r num">1.4조</td>
+          </tr>
+          <tr class="" data-ratio="4" data-amount="29" data-state="" data-covering="0"
+              data-cover="2.3" data-x="0.6" data-value="38913727150" data-d1="-0.56" data-d5="-2.3">
+            <td class="r num sh-rank">4</td>
+            <td><b>에스피지</b> <span class="mkt">KQ</span>
+              <br><span class="co">058610 · 전기·전자</span></td>
+            <td class="r"><b class="num">6.34%</b><br><span class="note num" title="12/10 대비">▲6.4%</span></td>
+            <td class="r num">1,487억</td>
+            <td class="r num ">2.3일</td>
+            <td class="r num"><b>389억</b><br><span class="note">평소 618억</span></td>
+            <td class="r num ">0.6배</td>
+            <td class="r num down">-0.6%</td>
+            <td class="r num down">-2.3%</td>
+            <td class="r num up">+44.4%</td>
+            <td class="r num">2.3조</td>
+          </tr>
+          <tr class="" data-ratio="5" data-amount="43" data-state="" data-covering="0"
+              data-cover="2.7" data-x="0.7" data-value="27834629150" data-d1="2.26" data-d5="5.63">
+            <td class="r num sh-rank">5</td>
+            <td><b>제주반도체</b> <span class="mkt">KQ</span>
+              <br><span class="co">080220 · 전기·전자</span></td>
+            <td class="r"><b class="num">5.86%</b><br><span class="note num" title="12/10 대비">▲1.6%</span></td>
+            <td class="r num">1,097억</td>
+            <td class="r num ">2.7일</td>
+            <td class="r num"><b>278억</b><br><span class="note">평소 409억</span></td>
+            <td class="r num ">0.7배</td>
+            <td class="r num up">+2.3%</td>
+            <td class="r num up">+5.6%</td>
+            <td class="r num up">+11.0%</td>
+            <td class="r num">1.9조</td>
+          </tr>
+          <tr class="" data-ratio="6" data-amount="12" data-state="" data-covering="0"
+              data-cover="2.0" data-x="0.6" data-value="123450570650" data-d1="3.36" data-d5="10.43">
+            <td class="r num sh-rank">6</td>
+            <td><b>주성엔지니어링</b> <span class="mkt">KQ</span>
+              <br><span class="co">036930 · 기계·장비</span></td>
+            <td class="r"><b class="num">5.67%</b><br><span class="note num" title="12/10 대비">▼0.5%</span></td>
+            <td class="r num">4,133억</td>
+            <td class="r num ">2.0일</td>
+            <td class="r num"><b>1,235억</b><br><span class="note">평소 2,056억</span></td>
+            <td class="r num ">0.6배</td>
+            <td class="r num up">+3.4%</td>
+            <td class="r num up">+10.4%</td>
+            <td class="r num up">+10.6%</td>
+            <td class="r num">7.3조</td>
+          </tr>
+          <tr class="" data-ratio="7" data-amount="25" data-state="" data-covering="0"
+              data-cover="5.7" data-x="0.3" data-value="9695051700" data-d1="0.41" data-d5="-5.68">
+            <td class="r num sh-rank">7</td>
+            <td><b>엘앤에프</b>
+              <br><span class="co">066970 · 전기·전자</span></td>
+            <td class="r"><b class="num">5.62%</b><br><span class="note num" title="12/10 대비">▲7.4%</span></td>
+            <td class="r num">1,673억</td>
+            <td class="r num sh-on">5.7일</td>
+            <td class="r num"><b>97억</b><br><span class="note">평소 297억</span></td>
+            <td class="r num ">0.3배</td>
+            <td class="r num up">+0.4%</td>
+            <td class="r num down">-5.7%</td>
+            <td class="r num up">+10.6%</td>
+            <td class="r num">3.0조</td>
+          </tr>
+          <tr class="" data-ratio="8" data-amount="21" data-state="" data-covering="0"
+              data-cover="2.4" data-x="0.6" data-value="61839079750" data-d1="1.68" data-d5="-4.39">
+            <td class="r num sh-rank">8</td>
+            <td><b>로보티즈</b> <span class="mkt">KQ</span>
+              <br><span class="co">108490 · 기계·장비</span></td>
+            <td class="r"><b class="num">5.56%</b><br><span class="note num" title="12/10 대비">▲18.6%</span></td>
+            <td class="r num">2,222억</td>
+            <td class="r num ">2.4일</td>
+            <td class="r num"><b>618억</b><br><span class="note">평소 1,009억</span></td>
+            <td class="r num ">0.6배</td>
+            <td class="r num up">+1.7%</td>
+            <td class="r num down">-4.4%</td>
+            <td class="r num up">+10.8%</td>
+            <td class="r num">4.0조</td>
+          </tr>
+          <tr class="" data-ratio="9" data-amount="" data-state="" data-covering="0"
+              data-cover="5.8" data-x="0.5" data-value="8117706650" data-d1="1.33" data-d5="2.38">
+            <td class="r num sh-rank">9</td>
+            <td><b>태성</b> <span class="mkt">KQ</span>
+              <br><span class="co">323280 · 기계·장비</span></td>
+            <td class="r"><b class="num">5.53%</b><br><span class="note num" title="12/10 대비">▲3.2%</span></td>
+            <td class="r num">837억</td>
+            <td class="r num sh-on">5.8일</td>
+            <td class="r num"><b>81억</b><br><span class="note">평소 148억</span></td>
+            <td class="r num ">0.5배</td>
+            <td class="r num up">+1.3%</td>
+            <td class="r num up">+2.4%</td>
+            <td class="r num up">+20.4%</td>
+            <td class="r num">1.5조</td>
+          </tr>
+          <tr class="" data-ratio="10" data-amount="30" data-state="watch" data-covering="0"
+              data-cover="3.6" data-x="1.5" data-value="54842337300" data-d1="6.7" data-d5="5.36">
+            <td class="r num sh-rank">10</td>
+            <td><b>이수스페셜티케미컬</b> <span class="px-grade g2">지켜보기</span>
+              <br><span class="co">457190 · 화학</span></td>
+            <td class="r"><b class="num">5.32%</b><br><span class="note num" title="12/10 대비">▲6.5%</span></td>
+            <td class="r num">1,485억</td>
+            <td class="r num sh-on">3.6일</td>
+            <td class="r num"><b>548억</b><br><span class="note">평소 357억</span></td>
+            <td class="r num ">1.5배</td>
+            <td class="r num up">+6.7%</td>
+            <td class="r num up">+5.4%</td>
+            <td class="r num up">+34.7%</td>
+            <td class="r num">2.8조</td>
+          </tr>
+          <tr class="" data-ratio="11" data-amount="" data-state="" data-covering="1"
+              data-cover="8.4" data-x="0.3" data-value="1248644075" data-d1="0.26" data-d5="-0.25">
+            <td class="r num sh-rank">11</td>
+            <td><b>제룡전기</b> <span class="mkt">KQ</span>
+              <br><span class="co">033100 · 전기·전자</span></td>
+            <td class="r"><b class="num">5.14%</b><br><span class="note num" title="12/10 대비">▼14.6%</span></td>
+            <td class="r num">321억</td>
+            <td class="r num sh-on">8.4일</td>
+            <td class="r num"><b>12억</b><br><span class="note">평소 40억</span></td>
+            <td class="r num ">0.3배</td>
+            <td class="r num up">+0.3%</td>
+            <td class="r num down">-0.2%</td>
+            <td class="r num up">+10.3%</td>
+            <td class="r num">6,248억</td>
+          </tr>
+          <tr class="" data-ratio="12" data-amount="7" data-state="" data-covering="0"
+              data-cover="14.3" data-x="0.7" data-value="24319421250" data-d1="0.81" data-d5="1.84">
+            <td class="r num sh-rank">12</td>
+            <td><b>에코프로비엠</b> <span class="mkt">KQ</span>
+              <br><span class="co">247540 · 전기·전자</span></td>
+            <td class="r"><b class="num">5.10%</b><br><span class="note num" title="12/10 대비">▼2.2%</span></td>
+            <td class="r num">5,495억</td>
+            <td class="r num sh-on">14.3일</td>
+            <td class="r num"><b>243억</b><br><span class="note">평소 365억</span></td>
+            <td class="r num ">0.7배</td>
+            <td class="r num up">+0.8%</td>
+            <td class="r num up">+1.8%</td>
+            <td class="r num up">+26.0%</td>
+            <td class="r num">10.8조</td>
+          </tr>
+          <tr class="" data-ratio="13" data-amount="37" data-state="" data-covering="0"
+              data-cover="1.0" data-x="0.5" data-value="60082825450" data-d1="3.49" data-d5="4.71">
+            <td class="r num sh-rank">13</td>
+            <td><b>원익홀딩스</b> <span class="mkt">KQ</span>
+              <br><span class="co">030530 · 화학</span></td>
+            <td class="r"><b class="num">5.04%</b><br><span class="note num" title="12/10 대비">▲8.5%</span></td>
+            <td class="r num">1,210억</td>
+            <td class="r num ">1.0일</td>
+            <td class="r num"><b>601억</b><br><span class="note">평소 1,257억</span></td>
+            <td class="r num ">0.5배</td>
+            <td class="r num up">+3.5%</td>
+            <td class="r num up">+4.7%</td>
+            <td class="r num down">-3.0%</td>
+            <td class="r num">2.4조</td>
+          </tr>
+          <tr class="" data-ratio="14" data-amount="" data-state="" data-covering="0"
+              data-cover="11.7" data-x="1.1" data-value="5696248865" data-d1="-0.61" data-d5="-1.21">
+            <td class="r num sh-rank">14</td>
+            <td><b>네이처셀</b> <span class="mkt">KQ</span>
+              <br><span class="co">007390 · 제약</span></td>
+            <td class="r"><b class="num">4.83%</b><br><span class="note num" title="12/10 대비">▲2.0%</span></td>
+            <td class="r num">609억</td>
+            <td class="r num sh-on">11.7일</td>
+            <td class="r num"><b>57억</b><br><span class="note">평소 54억</span></td>
+            <td class="r num ">1.1배</td>
+            <td class="r num down">-0.6%</td>
+            <td class="r num down">-1.2%</td>
+            <td class="r num down">-4.1%</td>
+            <td class="r num">1.3조</td>
+          </tr>
+          <tr class="" data-ratio="15" data-amount="" data-state="" data-covering="0"
+              data-cover="0.8" data-x="0.4" data-value="20318234995" data-d1="0.56" data-d5="-3.25">
+            <td class="r num sh-rank">15</td>
+            <td><b>휴림로봇</b> <span class="mkt">KQ</span>
+              <br><span class="co">090710 · 기계·장비</span></td>
+            <td class="r"><b class="num">4.79%</b><br><span class="note num" title="12/10 대비">▲32.7%</span></td>
+            <td class="r num">412억</td>
+            <td class="r num ">0.8일</td>
+            <td class="r num"><b>203억</b><br><span class="note">평소 576억</span></td>
+            <td class="r num ">0.4배</td>
+            <td class="r num up">+0.6%</td>
+            <td class="r num down">-3.2%</td>
+            <td class="r num up">+25.4%</td>
+            <td class="r num">8,600억</td>
+          </tr>
+          <tr class="" data-ratio="16" data-amount="" data-state="" data-covering="0"
+              data-cover="1.8" data-x="1.0" data-value="33971511855" data-d1="-2.57" data-d5="15.66">
+            <td class="r num sh-rank">16</td>
+            <td><b>루닛</b> <span class="mkt">KQ</span>
+              <br><span class="co">328130 · IT 서비스</span></td>
+            <td class="r"><b class="num">4.77%</b><br><span class="note num" title="12/10 대비">▼2.1%</span></td>
+            <td class="r num">687억</td>
+            <td class="r num ">1.8일</td>
+            <td class="r num"><b>340억</b><br><span class="note">평소 340억</span></td>
+            <td class="r num ">1.0배</td>
+            <td class="r num down">-2.6%</td>
+            <td class="r num up">+15.7%</td>
+            <td class="r num up">+22.1%</td>
+            <td class="r num">1.4조</td>
+          </tr>
+          <tr class="" data-ratio="17" data-amount="36" data-state="" data-covering="0"
+              data-cover="3.2" data-x="1.0" data-value="33343332450" data-d1="1.49" data-d5="6.52">
+            <td class="r num sh-rank">17</td>
+            <td><b>올릭스</b> <span class="mkt">KQ</span>
+              <br><span class="co">226950 · 일반서비스</span></td>
+            <td class="r"><b class="num">4.62%</b><br><span class="note num" title="12/10 대비">▲18.2%</span></td>
+            <td class="r num">1,225억</td>
+            <td class="r num sh-on">3.2일</td>
+            <td class="r num"><b>333억</b><br><span class="note">평소 341억</span></td>
+            <td class="r num ">1.0배</td>
+            <td class="r num up">+1.5%</td>
+            <td class="r num up">+6.5%</td>
+            <td class="r num up">+54.2%</td>
+            <td class="r num">2.7조</td>
+          </tr>
+          <tr class="" data-ratio="18" data-amount="49" data-state="watch" data-covering="0"
+              data-cover="3.9" data-x="0.8" data-value="17483363450" data-d1="5.6" data-d5="22.05">
+            <td class="r num sh-rank">18</td>
+            <td><b>펩트론</b> <span class="mkt">KQ</span> <span class="px-grade g2">지켜보기</span>
+              <br><span class="co">087010 · 제약</span></td>
+            <td class="r"><b class="num">4.61%</b><br><span class="note num" title="12/10 대비">▲9.1%</span></td>
+            <td class="r num">993억</td>
+            <td class="r num sh-on">3.9일</td>
+            <td class="r num"><b>175억</b><br><span class="note">평소 216억</span></td>
+            <td class="r num ">0.8배</td>
+            <td class="r num up">+5.6%</td>
+            <td class="r num up">+22.1%</td>
+            <td class="r num up">+9.6%</td>
+            <td class="r num">2.2조</td>
+          </tr>
+          <tr class="" data-ratio="19" data-amount="10" data-state="" data-covering="0"
+              data-cover="3.0" data-x="0.6" data-value="94819143500" data-d1="3.98" data-d5="-2.85">
+            <td class="r num sh-rank">19</td>
+            <td><b>레인보우로보틱스</b> <span class="mkt">KQ</span>
+              <br><span class="co">277810 · 기계·장비</span></td>
+            <td class="r"><b class="num">4.27%</b><br><span class="note num" title="12/10 대비">▲24.7%</span></td>
+            <td class="r num">4,545억</td>
+            <td class="r num sh-on">3.0일</td>
+            <td class="r num"><b>948억</b><br><span class="note">평소 1,468억</span></td>
+            <td class="r num ">0.6배</td>
+            <td class="r num up">+4.0%</td>
+            <td class="r num down">-2.9%</td>
+            <td class="r num up">+36.3%</td>
+            <td class="r num">10.6조</td>
+          </tr>
+          <tr class="" data-ratio="20" data-amount="" data-state="" data-covering="0"
+              data-cover="1.5" data-x="0.7" data-value="36256191450" data-d1="3.33" data-d5="14.63">
+            <td class="r num sh-rank">20</td>
+            <td><b>RFHIC</b> <span class="mkt">KQ</span>
+              <br><span class="co">218410 · 전기·전자</span></td>
+            <td class="r"><b class="num">4.16%</b><br><span class="note num" title="12/10 대비">▲23.0%</span></td>
+            <td class="r num">928억</td>
+            <td class="r num ">1.5일</td>
+            <td class="r num"><b>363억</b><br><span class="note">평소 528억</span></td>
+            <td class="r num ">0.7배</td>
+            <td class="r num up">+3.3%</td>
+            <td class="r num up">+14.6%</td>
+            <td class="r num up">+48.3%</td>
+            <td class="r num">2.2조</td>
+          </tr>
+          <tr class="" data-ratio="21" data-amount="" data-state="" data-covering="0"
+              data-cover="3.7" data-x="0.7" data-value="5449196620" data-d1="-0.61" data-d5="0.62">
+            <td class="r num sh-rank">21</td>
+            <td><b>현대바이오</b> <span class="mkt">KQ</span>
+              <br><span class="co">048410 · 화학</span></td>
+            <td class="r"><b class="num">4.16%</b><br><span class="note num" title="12/10 대비">▼0.1%</span></td>
+            <td class="r num">262억</td>
+            <td class="r num sh-on">3.7일</td>
+            <td class="r num"><b>54억</b><br><span class="note">평소 75억</span></td>
+            <td class="r num ">0.7배</td>
+            <td class="r num down">-0.6%</td>
+            <td class="r num up">+0.6%</td>
+            <td class="r num up">+5.3%</td>
+            <td class="r num">6,302억</td>
+          </tr>
+          <tr class="" data-ratio="22" data-amount="5" data-state="" data-covering="0"
+              data-cover="12.8" data-x="1.7" data-value="86030207000" data-d1="-4.09" data-d5="-5.68">
+            <td class="r num sh-rank">22</td>
+            <td><b>포스코퓨처엠</b>
+              <br><span class="co">003670 · 전기·전자</span></td>
+            <td class="r"><b class="num">4.09%</b><br><span class="note num" title="12/10 대비">▼2.1%</span></td>
+            <td class="r num">6,389억</td>
+            <td class="r num sh-on">12.8일</td>
+            <td class="r num"><b>860억</b><br><span class="note">평소 493억</span></td>
+            <td class="r num ">1.7배</td>
+            <td class="r num down">-4.1%</td>
+            <td class="r num down">-5.7%</td>
+            <td class="r num up">+16.5%</td>
+            <td class="r num">15.6조</td>
+          </tr>
+          <tr class="" data-ratio="23" data-amount="" data-state="" data-covering="0"
+              data-cover="1.1" data-x="0.6" data-value="51935274785" data-d1="0.0" data-d5="-4.27">
+            <td class="r num sh-rank">23</td>
+            <td><b>대한광통신</b> <span class="mkt">KQ</span>
+              <br><span class="co">010170 · 전기·전자</span></td>
+            <td class="r"><b class="num">4.07%</b><br><span class="note num" title="12/10 대비">▲21.8%</span></td>
+            <td class="r num">937억</td>
+            <td class="r num ">1.1일</td>
+            <td class="r num"><b>519억</b><br><span class="note">평소 888억</span></td>
+            <td class="r num ">0.6배</td>
+            <td class="r num flat">+0.0%</td>
+            <td class="r num down">-4.3%</td>
+            <td class="r num up">+6.6%</td>
+            <td class="r num">2.3조</td>
+          </tr>
+          <tr class="" data-ratio="24" data-amount="" data-state="" data-covering="0"
+              data-cover="1.7" data-x="1.5" data-value="28562769100" data-d1="-5.94" data-d5="2.71">
+            <td class="r num sh-rank">24</td>
+            <td><b>지투지바이오</b> <span class="mkt">KQ</span>
+              <br><span class="co">456160 · 제약</span></td>
+            <td class="r"><b class="num">3.93%</b><br><span class="note num" title="12/10 대비">▲17.3%</span></td>
+            <td class="r num">374억</td>
+            <td class="r num ">1.7일</td>
+            <td class="r num"><b>286억</b><br><span class="note">평소 196억</span></td>
+            <td class="r num ">1.5배</td>
+            <td class="r num down">-5.9%</td>
+            <td class="r num up">+2.7%</td>
+            <td class="r num up">+42.3%</td>
+            <td class="r num">9,498억</td>
+          </tr>
+          <tr class="" data-ratio="25" data-amount="" data-state="" data-covering="0"
+              data-cover="4.2" data-x="0.4" data-value="7241678875" data-d1="-0.85" data-d5="2.44">
+            <td class="r num sh-rank">25</td>
+            <td><b>두산퓨얼셀</b>
+              <br><span class="co">336260 · 전기·전자</span></td>
+            <td class="r"><b class="num">3.93%</b><br><span class="note num" title="12/10 대비">▼0.2%</span></td>
+            <td class="r num">754억</td>
+            <td class="r num sh-on">4.2일</td>
+            <td class="r num"><b>72억</b><br><span class="note">평소 183억</span></td>
+            <td class="r num ">0.4배</td>
+            <td class="r num down">-0.8%</td>
+            <td class="r num up">+2.4%</td>
+            <td class="r num up">+28.2%</td>
+            <td class="r num">1.9조</td>
+          </tr>
+          <tr class="" data-ratio="26" data-amount="" data-state="" data-covering="0"
+              data-cover="3.7" data-x="0.5" data-value="8920739200" data-d1="-1.77" data-d5="-7.73">
+            <td class="r num sh-rank">26</td>
+            <td><b>달바글로벌</b>
+              <br><span class="co">483650 · 화학</span></td>
+            <td class="r"><b class="num">3.81%</b><br><span class="note num" title="12/10 대비">▼0.4%</span></td>
+            <td class="r num">662억</td>
+            <td class="r num sh-on">3.7일</td>
+            <td class="r num"><b>89억</b><br><span class="note">평소 181억</span></td>
+            <td class="r num ">0.5배</td>
+            <td class="r num down">-1.8%</td>
+            <td class="r num down">-7.7%</td>
+            <td class="r num up">+10.8%</td>
+            <td class="r num">1.7조</td>
+          </tr>
+          <tr class="" data-ratio="27" data-amount="" data-state="" data-covering="0"
+              data-cover="3.8" data-x="1.1" data-value="6763037150" data-d1="2.84" data-d5="0.44">
+            <td class="r num sh-rank">27</td>
+            <td><b>로보스타</b> <span class="mkt">KQ</span>
+              <br><span class="co">090360 · 기계·장비</span></td>
+            <td class="r"><b class="num">3.78%</b><br><span class="note num" title="12/10 대비">▲28.1%</span></td>
+            <td class="r num">253억</td>
+            <td class="r num sh-on">3.8일</td>
+            <td class="r num"><b>68억</b><br><span class="note">평소 64억</span></td>
+            <td class="r num ">1.1배</td>
+            <td class="r num up">+2.8%</td>
+            <td class="r num up">+0.4%</td>
+            <td class="r num up">+23.3%</td>
+            <td class="r num">6,698억</td>
+          </tr>
+          <tr class="" data-ratio="28" data-amount="" data-state="" data-covering="1"
+              data-cover="2.1" data-x="0.5" data-value="18445008875" data-d1="0.68" data-d5="1.37">
+            <td class="r num sh-rank">28</td>
+            <td><b>서진시스템</b> <span class="mkt">KQ</span>
+              <br><span class="co">178320 · 전기·전자</span></td>
+            <td class="r"><b class="num">3.65%</b><br><span class="note num" title="12/10 대비">▼11.4%</span></td>
+            <td class="r num">691억</td>
+            <td class="r num ">2.1일</td>
+            <td class="r num"><b>184억</b><br><span class="note">평소 349억</span></td>
+            <td class="r num ">0.5배</td>
+            <td class="r num up">+0.7%</td>
+            <td class="r num up">+1.4%</td>
+            <td class="r num up">+6.1%</td>
+            <td class="r num">1.9조</td>
+          </tr>
+          <tr class="" data-ratio="29" data-amount="" data-state="" data-covering="0"
+              data-cover="1.8" data-x="0.3" data-value="14282079600" data-d1="-0.66" data-d5="0.26">
+            <td class="r num sh-rank">29</td>
+            <td><b>코리아써키트</b>
+              <br><span class="co">007810 · 전기·전자</span></td>
+            <td class="r"><b class="num">3.60%</b><br><span class="note num" title="12/10 대비">▲17.9%</span></td>
+            <td class="r num">650억</td>
+            <td class="r num ">1.8일</td>
+            <td class="r num"><b>143억</b><br><span class="note">평소 415억</span></td>
+            <td class="r num ">0.3배</td>
+            <td class="r num down">-0.7%</td>
+            <td class="r num up">+0.3%</td>
+            <td class="r num down">-17.1%</td>
+            <td class="r num">1.8조</td>
+          </tr>
+          <tr class="" data-ratio="30" data-amount="" data-state="" data-covering="0"
+              data-cover="2.0" data-x="0.8" data-value="22656821800" data-d1="-1.49" data-d5="-3.91">
+            <td class="r num sh-rank">30</td>
+            <td><b>대주전자재료</b> <span class="mkt">KQ</span>
+              <br><span class="co">078600 · 전기·전자</span></td>
+            <td class="r"><b class="num">3.52%</b><br><span class="note num" title="12/10 대비">▲15.9%</span></td>
+            <td class="r num">584억</td>
+            <td class="r num ">2.0일</td>
+            <td class="r num"><b>227억</b><br><span class="note">평소 279억</span></td>
+            <td class="r num ">0.8배</td>
+            <td class="r num down">-1.5%</td>
+            <td class="r num down">-3.9%</td>
+            <td class="r num up">+44.7%</td>
+            <td class="r num">1.7조</td>
+          </tr>
+          <tr class="" data-ratio="31" data-amount="32" data-state="watch" data-covering="0"
+              data-cover="4.1" data-x="1.2" data-value="30848124000" data-d1="1.92" data-d5="12.42">
+            <td class="r num sh-rank">31</td>
+            <td><b>보로노이</b> <span class="mkt">KQ</span> <span class="px-grade g2">지켜보기</span>
+              <br><span class="co">310210 · 일반서비스</span></td>
+            <td class="r"><b class="num">3.51%</b><br><span class="note num" title="12/10 대비">▲14.0%</span></td>
+            <td class="r num">1,390억</td>
+            <td class="r num sh-on">4.1일</td>
+            <td class="r num"><b>308억</b><br><span class="note">평소 256억</span></td>
+            <td class="r num ">1.2배</td>
+            <td class="r num up">+1.9%</td>
+            <td class="r num up">+12.4%</td>
+            <td class="r num up">+109.7%</td>
+            <td class="r num">4.0조</td>
+          </tr>
+          <tr class="" data-ratio="32" data-amount="28" data-state="" data-covering="0"
+              data-cover="1.6" data-x="0.6" data-value="60305804300" data-d1="1.74" data-d5="13.92">
+            <td class="r num sh-rank">32</td>
+            <td><b>심텍</b> <span class="mkt">KQ</span>
+              <br><span class="co">222800 · 전기·전자</span></td>
+            <td class="r"><b class="num">3.46%</b><br><span class="note num" title="12/10 대비">▼3.0%</span></td>
+            <td class="r num">1,533억</td>
+            <td class="r num ">1.6일</td>
+            <td class="r num"><b>603억</b><br><span class="note">평소 977억</span></td>
+            <td class="r num ">0.6배</td>
+            <td class="r num up">+1.7%</td>
+            <td class="r num up">+13.9%</td>
+            <td class="r num up">+9.1%</td>
+            <td class="r num">4.4조</td>
+          </tr>
+          <tr class="" data-ratio="33" data-amount="" data-state="" data-covering="0"
+              data-cover="5.6" data-x="0.5" data-value="5939797000" data-d1="0.6" data-d5="0.84">
+            <td class="r num sh-rank">33</td>
+            <td><b>씨에스윈드</b>
+              <br><span class="co">112610 · 금속</span></td>
+            <td class="r"><b class="num">3.40%</b><br><span class="note num" title="12/10 대비">▼6.2%</span></td>
+            <td class="r num">603억</td>
+            <td class="r num sh-on">5.6일</td>
+            <td class="r num"><b>59억</b><br><span class="note">평소 109억</span></td>
+            <td class="r num ">0.5배</td>
+            <td class="r num up">+0.6%</td>
+            <td class="r num up">+0.8%</td>
+            <td class="r num up">+8.2%</td>
+            <td class="r num">1.8조</td>
+          </tr>
+          <tr class="" data-ratio="34" data-amount="" data-state="" data-covering="0"
+              data-cover="0.5" data-x="0.2" data-value="14167249660" data-d1="0.91" data-d5="5.91">
+            <td class="r num sh-rank">34</td>
+            <td><b>대원전선</b>
+              <br><span class="co">006340 · 전기·전자</span></td>
+            <td class="r"><b class="num">3.37%</b><br><span class="note num" title="12/10 대비">▼9.9%</span></td>
+            <td class="r num">294억</td>
+            <td class="r num ">0.5일</td>
+            <td class="r num"><b>142억</b><br><span class="note">평소 568억</span></td>
+            <td class="r num ">0.2배</td>
+            <td class="r num up">+0.9%</td>
+            <td class="r num up">+5.9%</td>
+            <td class="r num up">+50.4%</td>
+            <td class="r num">8,728억</td>
+          </tr>
+          <tr class="" data-ratio="35" data-amount="" data-state="" data-covering="0"
+              data-cover="6.3" data-x="0.6" data-value="7792038050" data-d1="1.46" data-d5="2.64">
+            <td class="r num sh-rank">35</td>
+            <td><b>롯데에너지머티리얼즈</b>
+              <br><span class="co">020150 · 전기·전자</span></td>
+            <td class="r"><b class="num">3.36%</b><br><span class="note num" title="12/10 대비">▼3.3%</span></td>
+            <td class="r num">854억</td>
+            <td class="r num sh-on">6.3일</td>
+            <td class="r num"><b>78억</b><br><span class="note">평소 128억</span></td>
+            <td class="r num ">0.6배</td>
+            <td class="r num up">+1.5%</td>
+            <td class="r num up">+2.6%</td>
+            <td class="r num up">+34.5%</td>
+            <td class="r num">2.5조</td>
+          </tr>
+          <tr class="" data-ratio="36" data-amount="35" data-state="watch" data-covering="0"
+              data-cover="8.9" data-x="0.9" data-value="11991099575" data-d1="5.25" data-d5="5.45">
+            <td class="r num sh-rank">36</td>
+            <td><b>HLB</b> <span class="mkt">KQ</span> <span class="px-grade g2">지켜보기</span>
+              <br><span class="co">028300 · 제약</span></td>
+            <td class="r"><b class="num">3.20%</b><br><span class="note num" title="12/10 대비">▲9.3%</span></td>
+            <td class="r num">1,237억</td>
+            <td class="r num sh-on">8.9일</td>
+            <td class="r num"><b>120억</b><br><span class="note">평소 139억</span></td>
+            <td class="r num ">0.9배</td>
+            <td class="r num up">+5.2%</td>
+            <td class="r num up">+5.5%</td>
+            <td class="r num up">+8.6%</td>
+            <td class="r num">3.9조</td>
+          </tr>
+          <tr class="" data-ratio="37" data-amount="" data-state="" data-covering="0"
+              data-cover="1.6" data-x="1.5" data-value="32930657375" data-d1="-3.13" data-d5="-8.64">
+            <td class="r num sh-rank">37</td>
+            <td><b>리브스메드</b> <span class="mkt">KQ</span>
+              <br><span class="co">491000 · 의료·정밀기기</span></td>
+            <td class="r"><b class="num">3.18%</b><br><span class="note num" title="12/10 대비">▲34.6%</span></td>
+            <td class="r num">323억</td>
+            <td class="r num ">1.6일</td>
+            <td class="r num"><b>329억</b><br><span class="note">평소 222억</span></td>
+            <td class="r num ">1.5배</td>
+            <td class="r num down">-3.1%</td>
+            <td class="r num down">-8.6%</td>
+            <td class="r num down">-0.3%</td>
+            <td class="r num">1.0조</td>
+          </tr>
+          <tr class="" data-ratio="38" data-amount="" data-state="" data-covering="0"
+              data-cover="8.8" data-x="0.7" data-value="1528373075" data-d1="2.91" data-d5="4.95">
+            <td class="r num sh-rank">38</td>
+            <td><b>필옵틱스</b> <span class="mkt">KQ</span>
+              <br><span class="co">161580 · 기계·장비</span></td>
+            <td class="r"><b class="num">3.18%</b><br><span class="note num" title="12/10 대비">▼3.4%</span></td>
+            <td class="r num">197억</td>
+            <td class="r num sh-on">8.8일</td>
+            <td class="r num"><b>15억</b><br><span class="note">평소 22억</span></td>
+            <td class="r num ">0.7배</td>
+            <td class="r num up">+2.9%</td>
+            <td class="r num up">+5.0%</td>
+            <td class="r num up">+19.1%</td>
+            <td class="r num">6,213억</td>
+          </tr>
+          <tr class="" data-ratio="39" data-amount="38" data-state="" data-covering="0"
+              data-cover="4.3" data-x="1.0" data-value="25415772950" data-d1="3.57" data-d5="1.57">
+            <td class="r num sh-rank">39</td>
+            <td><b>두산로보틱스</b>
+              <br><span class="co">454910 · 기계·장비</span></td>
+            <td class="r"><b class="num">3.12%</b><br><span class="note num" title="12/10 대비">▲10.5%</span></td>
+            <td class="r num">1,176억</td>
+            <td class="r num sh-on">4.3일</td>
+            <td class="r num"><b>254억</b><br><span class="note">평소 266억</span></td>
+            <td class="r num ">1.0배</td>
+            <td class="r num up">+3.6%</td>
+            <td class="r num up">+1.6%</td>
+            <td class="r num up">+22.2%</td>
+            <td class="r num">3.8조</td>
+          </tr>
+          <tr class="" data-ratio="40" data-amount="" data-state="" data-covering="1"
+              data-cover="2.4" data-x="0.9" data-value="13916528050" data-d1="0.15" data-d5="5.39">
+            <td class="r num sh-rank">40</td>
+            <td><b>테크윙</b> <span class="mkt">KQ</span>
+              <br><span class="co">089030 · 기계·장비</span></td>
+            <td class="r"><b class="num">3.11%</b><br><span class="note num" title="12/10 대비">▼26.2%</span></td>
+            <td class="r num">383억</td>
+            <td class="r num ">2.4일</td>
+            <td class="r num"><b>139억</b><br><span class="note">평소 162억</span></td>
+            <td class="r num ">0.9배</td>
+            <td class="r num up">+0.1%</td>
+            <td class="r num up">+5.4%</td>
+            <td class="r num up">+2.1%</td>
+            <td class="r num">1.2조</td>
+          </tr>
+          <tr class="" data-ratio="41" data-amount="" data-state="" data-covering="0"
+              data-cover="1.2" data-x="0.6" data-value="11498029450" data-d1="4.05" data-d5="0.19">
+            <td class="r num sh-rank">41</td>
+            <td><b>클로봇</b> <span class="mkt">KQ</span>
+              <br><span class="co">466100 · IT 서비스</span></td>
+            <td class="r"><b class="num">3.07%</b><br><span class="note num" title="12/10 대비">▲71.3%</span></td>
+            <td class="r num">246억</td>
+            <td class="r num ">1.2일</td>
+            <td class="r num"><b>115억</b><br><span class="note">평소 190억</span></td>
+            <td class="r num ">0.6배</td>
+            <td class="r num up">+4.0%</td>
+            <td class="r num up">+0.2%</td>
+            <td class="r num up">+61.0%</td>
+            <td class="r num">8,013억</td>
+          </tr>
+          <tr class="" data-ratio="42" data-amount="" data-state="" data-covering="0"
+              data-cover="2.9" data-x="1.5" data-value="14847006850" data-d1="4.68" data-d5="6.41">
+            <td class="r num sh-rank">42</td>
+            <td><b>케이엠더블유</b> <span class="mkt">KQ</span>
+              <br><span class="co">032500 · 전기·전자</span></td>
+            <td class="r"><b class="num">3.06%</b><br><span class="note num" title="12/10 대비">▲2.5%</span></td>
+            <td class="r num">332억</td>
+            <td class="r num ">2.9일</td>
+            <td class="r num"><b>148억</b><br><span class="note">평소 99억</span></td>
+            <td class="r num ">1.5배</td>
+            <td class="r num up">+4.7%</td>
+            <td class="r num up">+6.4%</td>
+            <td class="r num up">+35.7%</td>
+            <td class="r num">1.1조</td>
+          </tr>
+          <tr class="" data-ratio="43" data-amount="" data-state="" data-covering="0"
+              data-cover="1.1" data-x="0.8" data-value="36278637625" data-d1="0.76" data-d5="13.99">
+            <td class="r num sh-rank">43</td>
+            <td><b>디앤디파마텍</b> <span class="mkt">KQ</span>
+              <br><span class="co">347850 · 일반서비스</span></td>
+            <td class="r"><b class="num">2.94%</b><br><span class="note num" title="12/10 대비">▲4.7%</span></td>
+            <td class="r num">541억</td>
+            <td class="r num ">1.1일</td>
+            <td class="r num"><b>363억</b><br><span class="note">평소 442억</span></td>
+            <td class="r num ">0.8배</td>
+            <td class="r num up">+0.8%</td>
+            <td class="r num up">+14.0%</td>
+            <td class="r num up">+24.1%</td>
+            <td class="r num">1.8조</td>
+          </tr>
+          <tr class="" data-ratio="44" data-amount="" data-state="" data-covering="0"
+              data-cover="0.9" data-x="0.7" data-value="36118884610" data-d1="5.97" data-d5="7.23">
+            <td class="r num sh-rank">44</td>
+            <td><b>성호전자</b> <span class="mkt">KQ</span>
+              <br><span class="co">043260 · 전기·전자</span></td>
+            <td class="r"><b class="num">2.89%</b><br><span class="note num" title="12/10 대비">▲6.1%</span></td>
+            <td class="r num">433억</td>
+            <td class="r num ">0.9일</td>
+            <td class="r num"><b>361억</b><br><span class="note">평소 532억</span></td>
+            <td class="r num ">0.7배</td>
+            <td class="r num up">+6.0%</td>
+            <td class="r num up">+7.2%</td>
+            <td class="r num down">-15.4%</td>
+            <td class="r num">1.5조</td>
+          </tr>
+          <tr class="" data-ratio="45" data-amount="" data-state="" data-covering="0"
+              data-cover="7.3" data-x="0.8" data-value="1849280915" data-d1="1.68" data-d5="-0.81">
+            <td class="r num sh-rank">45</td>
+            <td><b>SK오션플랜트</b>
+              <br><span class="co">100090 · 금속</span></td>
+            <td class="r"><b class="num">2.88%</b><br><span class="note num" title="12/10 대비">▲6.8%</span></td>
+            <td class="r num">174억</td>
+            <td class="r num sh-on">7.3일</td>
+            <td class="r num"><b>18억</b><br><span class="note">평소 24억</span></td>
+            <td class="r num ">0.8배</td>
+            <td class="r num up">+1.7%</td>
+            <td class="r num down">-0.8%</td>
+            <td class="r num up">+4.3%</td>
+            <td class="r num">6,054억</td>
+          </tr>
+          <tr class="" data-ratio="46" data-amount="" data-state="" data-covering="0"
+              data-cover="6.6" data-x="0.8" data-value="2057521050" data-d1="2.23" data-d5="0.91">
+            <td class="r num sh-rank">46</td>
+            <td><b>피엔티</b> <span class="mkt">KQ</span>
+              <br><span class="co">137400 · 기계·장비</span></td>
+            <td class="r"><b class="num">2.88%</b><br><span class="note num" title="12/10 대비">▲0.8%</span></td>
+            <td class="r num">187억</td>
+            <td class="r num sh-on">6.6일</td>
+            <td class="r num"><b>21억</b><br><span class="note">평소 27억</span></td>
+            <td class="r num ">0.8배</td>
+            <td class="r num up">+2.2%</td>
+            <td class="r num up">+0.9%</td>
+            <td class="r num up">+28.6%</td>
+            <td class="r num">6,503억</td>
+          </tr>
+          <tr class="" data-ratio="47" data-amount="17" data-state="" data-covering="0"
+              data-cover="5.0" data-x="1.0" data-value="51151519500" data-d1="-2.11" data-d5="-8.84">
+            <td class="r num sh-rank">47</td>
+            <td><b>삼양식품</b>
+              <br><span class="co">003230 · 음식료·담배</span></td>
+            <td class="r"><b class="num">2.88%</b><br><span class="note num" title="12/10 대비">▲0.6%</span></td>
+            <td class="r num">2,414억</td>
+            <td class="r num sh-on">5.0일</td>
+            <td class="r num"><b>512억</b><br><span class="note">평소 531억</span></td>
+            <td class="r num ">1.0배</td>
+            <td class="r num down">-2.1%</td>
+            <td class="r num down">-8.8%</td>
+            <td class="r num down">-6.5%</td>
+            <td class="r num">8.4조</td>
+          </tr>
+          <tr class="" data-ratio="48" data-amount="" data-state="" data-covering="0"
+              data-cover="2.7" data-x="3.8" data-value="27406612800" data-d1="29.69" data-d5="19.53">
+            <td class="r num sh-rank">48</td>
+            <td><b>큐리옥스바이오시스템즈</b> <span class="mkt">KQ</span>
+              <br><span class="co">445680 · 의료·정밀기기</span></td>
+            <td class="r"><b class="num">2.86%</b><br><span class="note num" title="12/10 대비">▲32.6%</span></td>
+            <td class="r num">274억</td>
+            <td class="r num ">2.7일</td>
+            <td class="r num"><b>274억</b><br><span class="note">평소 72억</span></td>
+            <td class="r num sh-on">3.8배</td>
+            <td class="r num up">+29.7%</td>
+            <td class="r num up">+19.5%</td>
+            <td class="r num up">+31.2%</td>
+            <td class="r num">9,605억</td>
+          </tr>
+          <tr class="" data-ratio="49" data-amount="" data-state="" data-covering="0"
+              data-cover="2.6" data-x="0.3" data-value="6495366450" data-d1="2.3" data-d5="1.35">
+            <td class="r num sh-rank">49</td>
+            <td><b>티에스이</b> <span class="mkt">KQ</span>
+              <br><span class="co">131290 · 의료·정밀기기</span></td>
+            <td class="r"><b class="num">2.79%</b><br><span class="note num" title="12/10 대비">▲43.8%</span></td>
+            <td class="r num">576억</td>
+            <td class="r num ">2.6일</td>
+            <td class="r num"><b>65억</b><br><span class="note">평소 218억</span></td>
+            <td class="r num ">0.3배</td>
+            <td class="r num up">+2.3%</td>
+            <td class="r num up">+1.4%</td>
+            <td class="r num up">+10.8%</td>
+            <td class="r num">2.1조</td>
+          </tr>
+          <tr class="" data-ratio="50" data-amount="" data-state="" data-covering="0"
+              data-cover="4.0" data-x="0.4" data-value="5732663600" data-d1="0.69" data-d5="-7.65">
+            <td class="r num sh-rank">50</td>
+            <td><b>에스엠</b> <span class="mkt">KQ</span>
+              <br><span class="co">041510 · 오락·문화</span></td>
+            <td class="r"><b class="num">2.62%</b><br><span class="note num" title="12/10 대비">▲1.4%</span></td>
+            <td class="r num">521억</td>
+            <td class="r num sh-on">4.0일</td>
+            <td class="r num"><b>57억</b><br><span class="note">평소 157억</span></td>
+            <td class="r num ">0.4배</td>
+            <td class="r num up">+0.7%</td>
+            <td class="r num down">-7.7%</td>
+            <td class="r num down">-7.0%</td>
+            <td class="r num">2.0조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="1" data-state="" data-covering="0"
+              data-cover="7.2" data-x="0.3" data-value="64178339000" data-d1="-0.14" data-d5="1.74">
+            <td class="r num sh-rank"></td>
+            <td><b>LG에너지솔루션</b>
+              <br><span class="co">373220 · 전기·전자</span></td>
+            <td class="r"><b class="num">2.08%</b><br><span class="note num" title="12/10 대비">▲1.8%</span></td>
+            <td class="r num">1.7조</td>
+            <td class="r num sh-on">7.2일</td>
+            <td class="r num"><b>642억</b><br><span class="note">평소 2,189억</span></td>
+            <td class="r num ">0.3배</td>
+            <td class="r num down">-0.1%</td>
+            <td class="r num up">+1.7%</td>
+            <td class="r num up">+20.8%</td>
+            <td class="r num">82.4조</td>
+          </tr>
+          <tr class="px-sig" data-ratio="" data-amount="4" data-state="squeeze" data-covering="0"
+              data-cover="4.6" data-x="5.3" data-value="703242185500" data-d1="15.23" data-d5="15.85">
+            <td class="r num sh-rank"></td>
+            <td><b>현대차</b> <span class="px-grade g3">스퀴즈 조짐</span>
+              <br><span class="co">005380 · 운송장비·부품</span></td>
+            <td class="r"><b class="num">1.33%</b><br><span class="note num" title="12/10 대비">▲5.7%</span></td>
+            <td class="r num">8,517억</td>
+            <td class="r num sh-on">4.6일</td>
+            <td class="r num"><b>7,032억</b><br><span class="note">평소 1,322억</span></td>
+            <td class="r num sh-on">5.3배</td>
+            <td class="r num up">+15.2%</td>
+            <td class="r num up">+15.8%</td>
+            <td class="r num up">+26.9%</td>
+            <td class="r num">63.9조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="6" data-state="" data-covering="0"
+              data-cover="4.5" data-x="0.8" data-value="92124239600" data-d1="2.98" data-d5="6.8">
+            <td class="r num sh-rank"></td>
+            <td><b>두산에너빌리티</b>
+              <br><span class="co">034020 · 기계·장비</span></td>
+            <td class="r"><b class="num">1.66%</b><br><span class="note num" title="12/10 대비">▲0.2%</span></td>
+            <td class="r num">5,527억</td>
+            <td class="r num sh-on">4.5일</td>
+            <td class="r num"><b>921억</b><br><span class="note">평소 1,161억</span></td>
+            <td class="r num ">0.8배</td>
+            <td class="r num up">+3.0%</td>
+            <td class="r num up">+6.8%</td>
+            <td class="r num up">+30.7%</td>
+            <td class="r num">33.2조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="8" data-state="" data-covering="0"
+              data-cover="0.1" data-x="0.7" data-value="3288690047000" data-d1="1.8" data-d5="4.71">
+            <td class="r num sh-rank"></td>
+            <td><b>SK하이닉스</b>
+              <br><span class="co">000660 · 전기·전자</span></td>
+            <td class="r"><b class="num">0.06%</b><br><span class="note num" title="12/10 대비">▲20.0%</span></td>
+            <td class="r num">5,428억</td>
+            <td class="r num ">0.1일</td>
+            <td class="r num"><b>3.3조</b><br><span class="note">평소 4.5조</span></td>
+            <td class="r num ">0.7배</td>
+            <td class="r num up">+1.8%</td>
+            <td class="r num up">+4.7%</td>
+            <td class="r num up">+14.9%</td>
+            <td class="r num">881.4조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="9" data-state="" data-covering="0"
+              data-cover="5.7" data-x="1.0" data-value="85562389000" data-d1="-0.87" data-d5="-10.19">
+            <td class="r num sh-rank"></td>
+            <td><b>삼성바이오로직스</b>
+              <br><span class="co">207940 · 제약</span></td>
+            <td class="r"><b class="num">0.78%</b><br><span class="note num" title="12/10 대비">▲9.2%</span></td>
+            <td class="r num">5,154억</td>
+            <td class="r num sh-on">5.7일</td>
+            <td class="r num"><b>856억</b><br><span class="note">평소 889억</span></td>
+            <td class="r num ">1.0배</td>
+            <td class="r num down">-0.9%</td>
+            <td class="r num down">-10.2%</td>
+            <td class="r num up">+6.0%</td>
+            <td class="r num">66.3조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="11" data-state="" data-covering="0"
+              data-cover="1.8" data-x="0.7" data-value="167142156500" data-d1="0.0" data-d5="-3.0">
+            <td class="r num sh-rank"></td>
+            <td><b>삼성SDI</b>
+              <br><span class="co">006400 · 전기·전자</span></td>
+            <td class="r"><b class="num">1.16%</b><br><span class="note num" title="12/10 대비">▲7.0%</span></td>
+            <td class="r num">4,205억</td>
+            <td class="r num ">1.8일</td>
+            <td class="r num"><b>1,671억</b><br><span class="note">평소 2,382억</span></td>
+            <td class="r num ">0.7배</td>
+            <td class="r num flat">+0.0%</td>
+            <td class="r num down">-3.0%</td>
+            <td class="r num up">+18.7%</td>
+            <td class="r num">36.3조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="13" data-state="" data-covering="0"
+              data-cover="0.5" data-x="0.6" data-value="433970473500" data-d1="2.35" data-d5="9.4">
+            <td class="r num sh-rank"></td>
+            <td><b>삼성전기</b>
+              <br><span class="co">009150 · 전기·전자</span></td>
+            <td class="r"><b class="num">0.49%</b><br><span class="note num" title="12/10 대비">▲40.0%</span></td>
+            <td class="r num">3,679억</td>
+            <td class="r num ">0.5일</td>
+            <td class="r num"><b>4,340억</b><br><span class="note">평소 7,459억</span></td>
+            <td class="r num ">0.6배</td>
+            <td class="r num up">+2.4%</td>
+            <td class="r num up">+9.4%</td>
+            <td class="r num up">+28.5%</td>
+            <td class="r num">74.7조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="14" data-state="" data-covering="0"
+              data-cover="0.6" data-x="1.3" data-value="787266453300" data-d1="5.84" data-d5="7.89">
+            <td class="r num sh-rank"></td>
+            <td><b>삼성전자우</b>
+              <br><span class="co">005935 · 전기·전자</span></td>
+            <td class="r"><b class="num">0.27%</b><br><span class="note num" title="12/10 대비">▼5.0%</span></td>
+            <td class="r num">3,548억</td>
+            <td class="r num ">0.6일</td>
+            <td class="r num"><b>7,873억</b><br><span class="note">평소 5,891억</span></td>
+            <td class="r num ">1.3배</td>
+            <td class="r num up">+5.8%</td>
+            <td class="r num up">+7.9%</td>
+            <td class="r num up">+14.5%</td>
+            <td class="r num">129.5조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="15" data-state="" data-covering="0"
+              data-cover="12.2" data-x="0.6" data-value="17097981450" data-d1="1.98" data-d5="4.37">
+            <td class="r num sh-rank"></td>
+            <td><b>메리츠금융지주</b>
+              <br><span class="co">138040 · 기타금융</span></td>
+            <td class="r"><b class="num">1.56%</b><br><span class="note num" title="12/10 대비">▲1.1%</span></td>
+            <td class="r num">3,365억</td>
+            <td class="r num sh-on">12.2일</td>
+            <td class="r num"><b>171억</b><br><span class="note">평소 276억</span></td>
+            <td class="r num ">0.6배</td>
+            <td class="r num up">+2.0%</td>
+            <td class="r num up">+4.4%</td>
+            <td class="r num up">+6.4%</td>
+            <td class="r num">21.6조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="16" data-state="watch" data-covering="0"
+              data-cover="6.4" data-x="1.7" data-value="57091800950" data-d1="6.72" data-d5="7.2">
+            <td class="r num sh-rank"></td>
+            <td><b>한화시스템</b> <span class="px-grade g2">지켜보기</span>
+              <br><span class="co">272210 · 전기·전자</span></td>
+            <td class="r"><b class="num">1.93%</b><br><span class="note num" title="12/10 대비">▲6.9%</span></td>
+            <td class="r num">2,612억</td>
+            <td class="r num sh-on">6.4일</td>
+            <td class="r num"><b>571억</b><br><span class="note">평소 339억</span></td>
+            <td class="r num ">1.7배</td>
+            <td class="r num up">+6.7%</td>
+            <td class="r num up">+7.2%</td>
+            <td class="r num up">+61.0%</td>
+            <td class="r num">13.5조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="18" data-state="" data-covering="0"
+              data-cover="10.6" data-x="1.0" data-value="22982493900" data-d1="3.32" data-d5="-1.87">
+            <td class="r num sh-rank"></td>
+            <td><b>한국항공우주</b>
+              <br><span class="co">047810 · 운송장비·부품</span></td>
+            <td class="r"><b class="num">2.47%</b><br><span class="note num" title="12/10 대비">▼7.6%</span></td>
+            <td class="r num">2,400억</td>
+            <td class="r num sh-on">10.6일</td>
+            <td class="r num"><b>230억</b><br><span class="note">평소 238억</span></td>
+            <td class="r num ">1.0배</td>
+            <td class="r num up">+3.3%</td>
+            <td class="r num down">-1.9%</td>
+            <td class="r num up">+7.0%</td>
+            <td class="r num">9.7조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="19" data-state="" data-covering="0"
+              data-cover="2.0" data-x="0.5" data-value="58058807300" data-d1="1.16" data-d5="8.9">
+            <td class="r num sh-rank"></td>
+            <td><b>LS ELECTRIC</b>
+              <br><span class="co">010120 · 전기·전자</span></td>
+            <td class="r"><b class="num">1.01%</b><br><span class="note num" title="12/10 대비">▲2.4%</span></td>
+            <td class="r num">2,369억</td>
+            <td class="r num ">2.0일</td>
+            <td class="r num"><b>581억</b><br><span class="note">평소 1,113억</span></td>
+            <td class="r num ">0.5배</td>
+            <td class="r num up">+1.2%</td>
+            <td class="r num up">+8.9%</td>
+            <td class="r num up">+42.2%</td>
+            <td class="r num">23.5조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="20" data-state="" data-covering="0"
+              data-cover="5.0" data-x="1.2" data-value="48801987100" data-d1="-1.89" data-d5="0.96">
+            <td class="r num sh-rank"></td>
+            <td><b>한화오션</b>
+              <br><span class="co">042660 · 운송장비·부품</span></td>
+            <td class="r"><b class="num">1.41%</b><br><span class="note num" title="12/10 대비">▲17.5%</span></td>
+            <td class="r num">2,244억</td>
+            <td class="r num sh-on">5.0일</td>
+            <td class="r num"><b>488억</b><br><span class="note">평소 421억</span></td>
+            <td class="r num ">1.2배</td>
+            <td class="r num down">-1.9%</td>
+            <td class="r num up">+1.0%</td>
+            <td class="r num up">+30.3%</td>
+            <td class="r num">15.9조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="22" data-state="" data-covering="1"
+              data-cover="0.1" data-x="1.1" data-value="3630932130730" data-d1="4.21" data-d5="5.75">
+            <td class="r num sh-rank"></td>
+            <td><b>삼성전자</b>
+              <br><span class="co">005930 · 전기·전자</span></td>
+            <td class="r"><b class="num">0.02%</b><br><span class="note num" title="12/10 대비">▼57.7%</span></td>
+            <td class="r num">2,121억</td>
+            <td class="r num ">0.1일</td>
+            <td class="r num"><b>3.6조</b><br><span class="note">평소 3.3조</span></td>
+            <td class="r num ">1.1배</td>
+            <td class="r num up">+4.2%</td>
+            <td class="r num up">+5.8%</td>
+            <td class="r num up">+4.5%</td>
+            <td class="r num">1085.1조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="23" data-state="" data-covering="0"
+              data-cover="1.7" data-x="0.9" data-value="97820501500" data-d1="-1.89" data-d5="-8.39">
+            <td class="r num sh-rank"></td>
+            <td><b>셀트리온</b>
+              <br><span class="co">068270 · 제약</span></td>
+            <td class="r"><b class="num">0.37%</b><br><span class="note num" title="12/10 대비">▼6.9%</span></td>
+            <td class="r num">1,793억</td>
+            <td class="r num ">1.7일</td>
+            <td class="r num"><b>978억</b><br><span class="note">평소 1,095억</span></td>
+            <td class="r num ">0.9배</td>
+            <td class="r num down">-1.9%</td>
+            <td class="r num down">-8.4%</td>
+            <td class="r num up">+2.7%</td>
+            <td class="r num">48.2조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="24" data-state="" data-covering="0"
+              data-cover="9.7" data-x="0.7" data-value="10827788000" data-d1="-0.1" data-d5="0.94">
+            <td class="r num sh-rank"></td>
+            <td><b>고려아연</b>
+              <br><span class="co">010130 · 금속</span></td>
+            <td class="r"><b class="num">0.82%</b><br><span class="note num" title="12/10 대비">▲8.9%</span></td>
+            <td class="r num">1,677억</td>
+            <td class="r num sh-on">9.7일</td>
+            <td class="r num"><b>108억</b><br><span class="note">평소 162억</span></td>
+            <td class="r num ">0.7배</td>
+            <td class="r num down">-0.1%</td>
+            <td class="r num up">+0.9%</td>
+            <td class="r num up">+34.2%</td>
+            <td class="r num">20.4조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="26" data-state="" data-covering="0"
+              data-cover="1.7" data-x="0.4" data-value="41409197250" data-d1="0.18" data-d5="-6.11">
+            <td class="r num sh-rank"></td>
+            <td><b>에이피알</b>
+              <br><span class="co">278470 · 화학</span></td>
+            <td class="r"><b class="num">1.53%</b><br><span class="note num" title="12/10 대비">▲4.2%</span></td>
+            <td class="r num">1,628억</td>
+            <td class="r num ">1.7일</td>
+            <td class="r num"><b>414억</b><br><span class="note">평소 1,055억</span></td>
+            <td class="r num ">0.4배</td>
+            <td class="r num up">+0.2%</td>
+            <td class="r num down">-6.1%</td>
+            <td class="r num up">+10.7%</td>
+            <td class="r num">10.7조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="27" data-state="" data-covering="0"
+              data-cover="1.3" data-x="0.5" data-value="62923776500" data-d1="4.01" data-d5="11.75">
+            <td class="r num sh-rank"></td>
+            <td><b>HD현대일렉트릭</b>
+              <br><span class="co">267260 · 전기·전자</span></td>
+            <td class="r"><b class="num">0.79%</b><br><span class="note num" title="12/10 대비">▲53.0%</span></td>
+            <td class="r num">1,624억</td>
+            <td class="r num ">1.3일</td>
+            <td class="r num"><b>629억</b><br><span class="note">평소 1,152억</span></td>
+            <td class="r num ">0.5배</td>
+            <td class="r num up">+4.0%</td>
+            <td class="r num up">+11.8%</td>
+            <td class="r num up">+51.2%</td>
+            <td class="r num">20.6조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="31" data-state="watch" data-covering="0"
+              data-cover="3.1" data-x="0.9" data-value="40309864900" data-d1="8.14" data-d5="5.71">
+            <td class="r num sh-rank"></td>
+            <td><b>미래에셋증권</b> <span class="px-grade g2">지켜보기</span>
+              <br><span class="co">006800 · 증권</span></td>
+            <td class="r"><b class="num">1.03%</b><br><span class="note num" title="12/10 대비">▲3.4%</span></td>
+            <td class="r num">1,450억</td>
+            <td class="r num sh-on">3.1일</td>
+            <td class="r num"><b>403억</b><br><span class="note">평소 430억</span></td>
+            <td class="r num ">0.9배</td>
+            <td class="r num up">+8.1%</td>
+            <td class="r num up">+5.7%</td>
+            <td class="r num up">+42.0%</td>
+            <td class="r num">14.1조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="33" data-state="" data-covering="0"
+              data-cover="1.0" data-x="1.9" data-value="222561316300" data-d1="4.27" data-d5="11.21">
+            <td class="r num sh-rank"></td>
+            <td><b>LG전자</b>
+              <br><span class="co">066570 · 전기·전자</span></td>
+            <td class="r"><b class="num">0.48%</b><br><span class="note num" title="12/10 대비">▲8.5%</span></td>
+            <td class="r num">1,327억</td>
+            <td class="r num ">1.0일</td>
+            <td class="r num"><b>2,226억</b><br><span class="note">평소 1,189억</span></td>
+            <td class="r num ">1.9배</td>
+            <td class="r num up">+4.3%</td>
+            <td class="r num up">+11.2%</td>
+            <td class="r num up">+36.4%</td>
+            <td class="r num">27.4조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="34" data-state="" data-covering="1"
+              data-cover="1.2" data-x="1.0" data-value="121093715700" data-d1="3.78" data-d5="-1.87">
+            <td class="r num sh-rank"></td>
+            <td><b>NAVER</b>
+              <br><span class="co">035420 · IT 서비스</span></td>
+            <td class="r"><b class="num">0.53%</b><br><span class="note num" title="12/10 대비">▼13.3%</span></td>
+            <td class="r num">1,321억</td>
+            <td class="r num ">1.2일</td>
+            <td class="r num"><b>1,211억</b><br><span class="note">평소 1,201억</span></td>
+            <td class="r num ">1.0배</td>
+            <td class="r num up">+3.8%</td>
+            <td class="r num down">-1.9%</td>
+            <td class="r num up">+4.4%</td>
+            <td class="r num">24.9조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="39" data-state="" data-covering="0"
+              data-cover="3.5" data-x="0.3" data-value="10128926250" data-d1="0.21" data-d5="-0.85">
+            <td class="r num sh-rank"></td>
+            <td><b>가온전선</b>
+              <br><span class="co">000500 · 전기·전자</span></td>
+            <td class="r"><b class="num">1.65%</b><br><span class="note num" title="12/10 대비">▼3.7%</span></td>
+            <td class="r num">1,170억</td>
+            <td class="r num sh-on">3.5일</td>
+            <td class="r num"><b>101억</b><br><span class="note">평소 356억</span></td>
+            <td class="r num ">0.3배</td>
+            <td class="r num up">+0.2%</td>
+            <td class="r num down">-0.8%</td>
+            <td class="r num up">+10.2%</td>
+            <td class="r num">7.1조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="40" data-state="" data-covering="0"
+              data-cover="7.5" data-x="0.5" data-value="8514044275" data-d1="0.23" data-d5="-3.59">
+            <td class="r num sh-rank"></td>
+            <td><b>카카오뱅크</b>
+              <br><span class="co">323410 · 은행</span></td>
+            <td class="r"><b class="num">1.10%</b><br><span class="note num" title="12/10 대비">▼1.0%</span></td>
+            <td class="r num">1,130억</td>
+            <td class="r num sh-on">7.5일</td>
+            <td class="r num"><b>85억</b><br><span class="note">평소 156억</span></td>
+            <td class="r num ">0.5배</td>
+            <td class="r num up">+0.2%</td>
+            <td class="r num down">-3.6%</td>
+            <td class="r num up">+3.4%</td>
+            <td class="r num">10.2조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="41" data-state="" data-covering="0"
+              data-cover="5.0" data-x="0.8" data-value="18027451750" data-d1="0.15" data-d5="-11.49">
+            <td class="r num sh-rank"></td>
+            <td><b>카카오페이</b>
+              <br><span class="co">377300 · 기타금융</span></td>
+            <td class="r"><b class="num">2.47%</b><br><span class="note num" title="12/10 대비">▲418.9%</span></td>
+            <td class="r num">1,122억</td>
+            <td class="r num sh-on">5.0일</td>
+            <td class="r num"><b>180억</b><br><span class="note">평소 226억</span></td>
+            <td class="r num ">0.8배</td>
+            <td class="r num up">+0.1%</td>
+            <td class="r num down">-11.5%</td>
+            <td class="r num up">+3.6%</td>
+            <td class="r num">4.5조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="42" data-state="" data-covering="0"
+              data-cover="3.0" data-x="0.5" data-value="18562719300" data-d1="0.18" data-d5="-10.99">
+            <td class="r num sh-rank"></td>
+            <td><b>하이브</b>
+              <br><span class="co">352820 · 오락·문화</span></td>
+            <td class="r"><b class="num">1.52%</b><br><span class="note num" title="12/10 대비">▲14.9%</span></td>
+            <td class="r num">1,114억</td>
+            <td class="r num sh-on">3.0일</td>
+            <td class="r num"><b>186억</b><br><span class="note">평소 407억</span></td>
+            <td class="r num ">0.5배</td>
+            <td class="r num up">+0.2%</td>
+            <td class="r num down">-11.0%</td>
+            <td class="r num down">-1.1%</td>
+            <td class="r num">7.3조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="44" data-state="" data-covering="0"
+              data-cover="1.8" data-x="1.1" data-value="60182944250" data-d1="0.36" data-d5="3.18">
+            <td class="r num sh-rank"></td>
+            <td><b>HD현대중공업</b>
+              <br><span class="co">329180 · 운송장비·부품</span></td>
+            <td class="r"><b class="num">0.38%</b><br><span class="note num" title="12/10 대비">▲1.5%</span></td>
+            <td class="r num">1,089억</td>
+            <td class="r num ">1.8일</td>
+            <td class="r num"><b>602억</b><br><span class="note">평소 551억</span></td>
+            <td class="r num ">1.1배</td>
+            <td class="r num up">+0.4%</td>
+            <td class="r num up">+3.2%</td>
+            <td class="r num up">+15.7%</td>
+            <td class="r num">29.0조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="46" data-state="" data-covering="0"
+              data-cover="0.8" data-x="0.5" data-value="55727081500" data-d1="1.6" data-d5="8.28">
+            <td class="r num sh-rank"></td>
+            <td><b>효성중공업</b>
+              <br><span class="co">298040 · 전기·전자</span></td>
+            <td class="r"><b class="num">0.49%</b><br><span class="note num" title="12/10 대비">▼7.0%</span></td>
+            <td class="r num">1,014억</td>
+            <td class="r num ">0.8일</td>
+            <td class="r num"><b>557억</b><br><span class="note">평소 1,136억</span></td>
+            <td class="r num ">0.5배</td>
+            <td class="r num up">+1.6%</td>
+            <td class="r num up">+8.3%</td>
+            <td class="r num up">+35.7%</td>
+            <td class="r num">20.7조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="47" data-state="" data-covering="0"
+              data-cover="3.9" data-x="0.8" data-value="19470473500" data-d1="1.25" data-d5="6.36">
+            <td class="r num sh-rank"></td>
+            <td><b>삼천당제약</b> <span class="mkt">KQ</span>
+              <br><span class="co">000250 · 제약</span></td>
+            <td class="r"><b class="num">2.12%</b><br><span class="note num" title="12/10 대비">▼4.2%</span></td>
+            <td class="r num">1,008억</td>
+            <td class="r num sh-on">3.9일</td>
+            <td class="r num"><b>195억</b><br><span class="note">평소 236억</span></td>
+            <td class="r num ">0.8배</td>
+            <td class="r num up">+1.2%</td>
+            <td class="r num up">+6.4%</td>
+            <td class="r num up">+40.1%</td>
+            <td class="r num">4.8조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="48" data-state="" data-covering="0"
+              data-cover="3.9" data-x="0.6" data-value="15599476525" data-d1="0.98" data-d5="0.86">
+            <td class="r num sh-rank"></td>
+            <td><b>KT</b>
+              <br><span class="co">030200 · 통신</span></td>
+            <td class="r"><b class="num">0.85%</b><br><span class="note num" title="12/10 대비">▼6.1%</span></td>
+            <td class="r num">994억</td>
+            <td class="r num sh-on">3.9일</td>
+            <td class="r num"><b>156억</b><br><span class="note">평소 249억</span></td>
+            <td class="r num ">0.6배</td>
+            <td class="r num up">+1.0%</td>
+            <td class="r num up">+0.9%</td>
+            <td class="r num up">+5.5%</td>
+            <td class="r num">11.7조</td>
+          </tr>
+          <tr class="" data-ratio="" data-amount="50" data-state="" data-covering="0"
+              data-cover="1.4" data-x="3.1" data-value="159938573000" data-d1="13.69" data-d5="9.73">
+            <td class="r num sh-rank"></td>
+            <td><b>현대오토에버</b>
+              <br><span class="co">307950 · IT 서비스</span></td>
+            <td class="r"><b class="num">0.76%</b><br><span class="note num" title="12/10 대비">▲41.1%</span></td>
+            <td class="r num">986억</td>
+            <td class="r num ">1.4일</td>
+            <td class="r num"><b>1,599억</b><br><span class="note">평소 511억</span></td>
+            <td class="r num sh-on">3.1배</td>
+            <td class="r num up">+13.7%</td>
+            <td class="r num up">+9.7%</td>
+            <td class="r num up">+69.7%</td>
+            <td class="r num">13.0조</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="bb-note note">
+      <p><b>숏스퀴즈</b>: 주가가 오르면 공매도한 쪽이 손실을 막으려고 주식을 되사고, 그 매수가 주가를 더 밀어 올리는 현상이에요.</p>
+      <p><b>스퀴즈 조짐</b>은 아래 3가지를 모두 만족한 종목, <b>지켜보기</b>는 ①과 나머지 중 하나를 만족한 종목이에요.<br>
+        ① 갚는 데 3일 이상 &nbsp; ② 주가 1일 +5% 또는 5일 +10% 이상 &nbsp; ③ 거래대금이 평소의 2배 이상</p>
+      <p><b>잔고 비중</b>: 상장 주식 중 공매도로 팔고 아직 안 갚은 주식의 비율. 아래 ▲▼는 5거래일 전(12/10)보다 비중이 늘고 준 정도예요. ▼가 크면 이미 되사는 중일 수 있어요.</p>
+      <p><b>갚는 데 걸리는 날</b>: 공매도 잔고를 최근 20일 평균 거래량으로 모두 되산다면 며칠 걸리는지. 길수록 급하게 갚기 어려워요. <b>평소 대비</b>: 마지막 날 거래대금 ÷ 그 전 20거래일 평균.</p>
+      <p><b>주의</b>: 공매도 잔고는 12/17 숫자라 그 뒤에 이미 갚았을 수 있어요. 잔고 금액은 이 잔고에 12/21 종가를 곱한 값이에요. 조건을 만족해도 실제로 스퀴즈가 난다는 뜻은 아니고, 과거 성과로 검증한 기준도 아니에요. 기준은 <code>config.yaml</code>의 <code>shorts</code>에서 바꿀 수 있어요.</p>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>데이터: 한국거래소(KRX) · 조건에 맞는 433종목 중 상위 50</span>
+    <span>생성: 2026-12-22 17:13 KST</span>
+  </div>
+</footer>
+<script>
+(() => {
+  const body = document.querySelector('.sh-table tbody'), rows = [...body.rows], btns = [...document.querySelectorAll('.px-filter button')];
+  const view = document.getElementById('sh-view'), sort = document.getElementById('sh-sort');
+  let rank = 'ratio';
+  const apply = () => {
+    let n = 0;
+    rows.forEach(r => {
+      const d = r.dataset, v = view.value;
+      const ok = d[rank] !== '' && (!v || (v === 'covering' ? d.covering === '1' : v === 'watch' ? d.state !== '' : d.state === v));
+      r.hidden = !ok; n += ok;
+      r.querySelector('.sh-rank').textContent = d[rank];
+    });
+    const k = sort.value;
+    [...rows].sort((a, b) => k === 'rank' ? a.dataset[rank] - b.dataset[rank] : b.dataset[k] - a.dataset[k]).forEach(r => body.append(r));
+    document.getElementById('sh-empty').hidden = n > 0;
+  };
+  btns.forEach(b => b.addEventListener('click', () => { rank = b.dataset.rank; btns.forEach(x => x.setAttribute('aria-pressed', x === b)); apply(); }));
+  view.addEventListener('change', apply); sort.addEventListener('change', apply);
+  apply();
+})();
+</script>
+</body>
+</html>
