@@ -211,7 +211,8 @@ def collect_buybacks(run_date: date, cfg: dict, log=print) -> dict:
 
 
 def pace_rule(bc: dict) -> dict:
-    return {"rush_x": bc.get("rush_x", 1.5), "light_x": bc.get("light_x", 0.5), "heavy_vol_pct": bc.get("heavy_vol_pct", 25)}
+    return {"rush_x": bc.get("rush_x", 1.5), "light_x": bc.get("light_x", 0.5), "heavy_pct": bc.get("heavy_pct", 25),
+            "big_pct": bc.get("big_pct", 10)}
 
 
 def future_days(after: date, end: date, holidays) -> list[date]:
@@ -222,7 +223,7 @@ def future_days(after: date, end: date, holidays) -> list[date]:
     return [d for d in days if d.weekday() < 5 and d.isoformat() not in off]
 
 
-def calc_pace(p: dict, last: date, days_done: int, price: float | None, avg_vol: float | None, bc: dict) -> dict | None:
+def calc_pace(p: dict, last: date, days_done: int, price: float | None, avg_value: float | None, bc: dict) -> dict | None:
     """남은 기간에 하루 얼마씩 사야 하는지. 예) 100억을 20일 → 하루 5억이 원래 속도,
     5일 남았는데 50억이 남았으면 하루 10억 = 2배 → '몰아서 사야 함'.
 
@@ -243,17 +244,18 @@ def calc_pace(p: dict, last: date, days_done: int, price: float | None, avg_vol:
     relief = bc.get("limit_relief") or {}
     free = any(str(relief.get("start", "9999")) <= d.isoformat() <= str(relief.get("end", "")) for d in left)
     limit = p.get("day_limit")
-    vol_pct = round(need / avg_vol * 100, 1) if avg_vol else None
+    value_pct = round(need * price / avg_value * 100, 1) if avg_value else None   # 하루 살 금액 ÷ 평소 하루 거래대금
     return {
         "as_of": last.isoformat(), "days_left": len(left), "days_total": days_done + len(left),
         "base_amt": round(base * price), "need_amt": round(need * price), "remain_amt": round(remain * price),
-        "ratio": round(ratio, 2), "vol_pct": vol_pct,
+        "ratio": round(ratio, 2), "avg_value": round(avg_value) if avg_value else None, "value_pct": value_pct,
         "group": "rush" if ratio >= r["rush_x"] else "light" if ratio <= r["light_x"] else "normal",
         "full": remain == 0,
         "unseen": p["other_corp_net"] < p["shares"] * 0.01,          # 산 흔적이 거의 없음 → 추정이 틀렸을 수 있음
         "limited": bool(limit and not free and need > limit),        # 매일 한도까지 사도 다 못 채움
         "limit_amt": round(limit * price) if limit else None,
-        "heavy": bool(vol_pct and vol_pct >= r["heavy_vol_pct"]),
+        "big": bool(value_pct and value_pct >= r["big_pct"]),
+        "heavy": bool(value_pct and value_pct >= r["heavy_pct"]),
     }
 
 
@@ -300,7 +302,11 @@ def add_progress(plans: list[dict], run_date: date, log, bc: dict | None = None)
             before = px[px.index < pd.Timestamp(s)]["종가"]
             base = float(before.iloc[-1]) if len(before) else float(px["종가"].iloc[0])
             p["price_chg"] = round((float(px["종가"].iloc[-1]) / base - 1) * 100, 2)
-        avg_vol = float(px["거래량"].tail(20).mean()) if "거래량" in px.columns and not px.empty else None
-        p["pace"] = calc_pace(p, last, len(vol), price, avg_vol, bc or {})
+        has_vol = "거래량" in px.columns and not px.empty
+        avg_value = float((px["종가"] * px["거래량"]).tail(20).mean()) if has_vol else None   # 거래대금 ≈ 종가 × 거래량
+        p["pace"] = calc_pace(p, last, len(vol), price, avg_value, bc or {})
+        traded = float(px[px.index >= pd.Timestamp(s)]["거래량"].sum()) if has_vol else 0
+        if p["pace"] and traded:   # 매입 시작 후 전체 거래 중 회사가 사 간 비중(추정)
+            p["pace"]["done_pct"] = round(max(p["other_corp_net"], 0) / traded * 100, 1)
         n_ok += 1
     log(f"  · 기타법인 수급으로 진행률 추정 {n_ok}건")
