@@ -128,13 +128,14 @@ def collect_shorts(run_date: date, cfg: dict, log=print, now: datetime | None = 
         }
         r["checks"] = _checks(r, c)
         n = sum(r["checks"].values())
-        r["state"] = "squeeze" if n == 3 else "watch" if n == 2 and r["checks"]["cover"] else ""
+        enough = r["ratio"] >= c.get("min_ratio", 2)      # 비중이 너무 작으면 공매도가 주가를 움직였다고 보기 어려움
+        r["state"] = "" if not enough else "squeeze" if n == 3 else "watch" if n == 2 and r["checks"]["cover"] else ""
         r["covering"] = r["bal_chg_pct"] is not None and r["bal_chg_pct"] <= -c.get("covering_pct", 10)
         rows.append(r)
     log(f"  · 시총 {min_cap:,}억 이상 {len(uni)}종목 → 비중·금액 상위 {top} · 스퀴즈 조짐 {sum(r['state'] == 'squeeze' for r in rows)}")
     return {"as_of": last.isoformat(), "balance_date": bal_day.isoformat(), "balance_prev_date": bal_prev_day.isoformat(),
             "generated_at": datetime.now(KST).isoformat(timespec="minutes"), "universe": len(uni), "top": top,
-            "min_mcap_eok": min_cap, "rule": {"cover_days": c.get("cover_days", 3), "up_1d": c.get("up_1d", 5),
+            "min_mcap_eok": min_cap, "rule": {"min_ratio": c.get("min_ratio", 2), "cover_days": c.get("cover_days", 3), "up_1d": c.get("up_1d", 5),
                                               "up_5d": c.get("up_5d", 10), "value_x": c.get("value_x", 2),
                                               "covering_pct": c.get("covering_pct", 10)},
             "rows": rows}
