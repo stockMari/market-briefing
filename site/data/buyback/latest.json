@@ -1,7 +1,7 @@
 {
  "as_of": "2026-12-22",
  "lookback_days": 180,
- "generated_at": "2026-12-22T14:37+09:00",
+ "generated_at": "2026-12-22T15:03+09:00",
  "plans": [
   {
    "corp_code": "00317681",
@@ -15,6 +15,7 @@
    "end": "2027-01-11",
    "shares": 3200000.0,
    "amount": 17600000000.0,
+   "day_limit": null,
    "how": "공개매수",
    "why": "자기주식 취득 및 소각을 통한 \n주주가치 제고",
    "status": "진행 중",
@@ -24,6 +25,7 @@
    "other_corp_net": null,
    "price_chg": null,
    "shares_est": null,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000135"
   },
   {
@@ -38,6 +40,7 @@
    "end": "2027-04-01",
    "shares": null,
    "amount": 2000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (엔에이치투자증권(주)\n(\nNH INVESTMENT & SECURITIES CO.,LTD.))",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -105,6 +108,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 13.34,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261001000479"
   },
   {
@@ -119,6 +123,7 @@
    "end": "2027-04-22",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권\n(Korea Investment & Securities Co., Ltd))",
    "why": "주가안정 및 주주가치제고",
    "status": "진행 중",
@@ -173,6 +178,7 @@
    ],
    "progress_pct": 2.1,
    "price_chg": 21.31,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261022000142"
   },
   {
@@ -187,6 +193,7 @@
    "end": "2027-04-09",
    "shares": null,
    "amount": 2400000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권(주)\n(SAMSUNG SECURITIES CO.,LTD))",
    "why": "주주가치 제고를 위한 \n자기주식 취득, 소각 및 임직원 보상 등",
    "status": "진행 중",
@@ -310,6 +317,7 @@
    ],
    "progress_pct": 4.3,
    "price_chg": 7.61,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260709000002"
   },
   {
@@ -324,6 +332,7 @@
    "end": "2027-07-03",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (DB증권 (DB Securities Co., Ltd.))",
    "why": "주식가격의 안정 및 주주가치의 제고",
    "status": "진행 중",
@@ -451,6 +460,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 13.08,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260702000271"
   },
   {
@@ -465,6 +475,7 @@
    "end": "2027-05-17",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (신한투자증권(SHINHAN SECURITIES))",
    "why": "주가안정을 통한 주주가치 제고",
    "status": "진행 중",
@@ -500,6 +511,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 28.6,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000046"
   },
   {
@@ -514,6 +526,7 @@
    "end": "2027-01-21",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권\n(SAMSUNG SECURITIES CO.,LTD))",
    "why": "주주가치 제고 및 자기주식 소각을 위한 자기주식 취득",
    "status": "진행 중",
@@ -630,6 +643,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 119.45,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260721000053"
   },
   {
@@ -644,6 +658,7 @@
    "end": "2027-11-29",
    "shares": null,
    "amount": 10000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권\n(Korea Investment & Securities Co., Ltd.))",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -671,6 +686,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 43.87,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000108"
   },
   {
@@ -685,6 +701,7 @@
    "end": "2027-10-14",
    "shares": null,
    "amount": 2000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권)",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -745,6 +762,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 13.03,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261014000041"
   },
   {
@@ -759,6 +777,7 @@
    "end": "2027-05-07",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (신영증권(주)\n(SHINYOUNG SECURITIES CO.,LTD))",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -862,6 +881,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 52.86,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260807000220"
   },
   {
@@ -876,6 +896,7 @@
    "end": "2027-07-06",
    "shares": null,
    "amount": 20000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권\n(NH Investment & Securities Co.,Ltd.))",
    "why": "주식 가격 안정 및 기업가치 제고",
    "status": "진행 중",
@@ -1001,6 +1022,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 17.22,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260706000447"
   },
   {
@@ -1015,6 +1037,7 @@
    "end": "2027-01-27",
    "shares": null,
    "amount": 10000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권주식회사)",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -1112,6 +1135,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 5.36,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260727000177"
   },
   {
@@ -1126,6 +1150,7 @@
    "end": "2027-02-26",
    "shares": 1560000.0,
    "amount": 3003000000.0,
+   "day_limit": 140000.0,
    "how": "장내매수",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -1151,6 +1176,22 @@
    ],
    "progress_pct": 10.5,
    "price_chg": 13.8,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 44,
+    "days_total": 59,
+    "base_amt": 70728814,
+    "need_amt": 84908938,
+    "remain_amt": 3735993275,
+    "ratio": 1.2,
+    "vol_pct": 39.7,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 374500000,
+    "heavy": true
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001241"
   },
@@ -1166,6 +1207,7 @@
    "end": "2027-05-25",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권\n(NH INVESTMENT & SECURITIES CO.,LTD.))",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -1196,6 +1238,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 2.8,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000406"
   },
   {
@@ -1210,6 +1253,7 @@
    "end": "2027-05-26",
    "shares": null,
    "amount": 10000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권 주식회사)",
    "why": "주주가치 제고 및 주가안정화",
    "status": "진행 중",
@@ -1239,6 +1283,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 18.2,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000297"
   },
   {
@@ -1253,6 +1298,7 @@
    "end": "2027-03-02",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (하나증권주식회사)",
    "why": "주가안정을 통한 주주가치 제고",
    "status": "진행 중",
@@ -1341,6 +1387,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 1.89,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260831000901"
   },
   {
@@ -1355,6 +1402,7 @@
    "end": "2027-05-23",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (KB증권)",
    "why": "주주가치 제고및 주가안정화",
    "status": "진행 중",
@@ -1386,6 +1434,7 @@
    ],
    "progress_pct": 6.2,
    "price_chg": 16.67,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000181"
   },
   {
@@ -1400,6 +1449,7 @@
    "end": "2027-08-11",
    "shares": null,
    "amount": 10000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권\n(NH INVESTMENT & SECURITIES.,LTD.))",
    "why": "주가 안정화 및 주주가치 제고",
    "status": "진행 중",
@@ -1500,6 +1550,7 @@
    ],
    "progress_pct": 0.3,
    "price_chg": 16.87,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260810000292"
   },
   {
@@ -1514,6 +1565,7 @@
    "end": "2027-01-05",
    "shares": null,
    "amount": 2000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권\n\n(NH INVESTMENT & SECURITIES CO,LTD.))",
    "why": "주가안정 및 주주가치 제고를 위한 소각 임직원 보상재원 활용 등",
    "status": "진행 중",
@@ -1640,6 +1692,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 4.44,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260706000092"
   },
   {
@@ -1654,6 +1707,7 @@
    "end": "2027-06-03",
    "shares": null,
    "amount": 10000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (                 NH 투자증권)",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -1677,6 +1731,7 @@
    ],
    "progress_pct": 0.1,
    "price_chg": 3.2,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000150"
   },
   {
@@ -1691,6 +1746,7 @@
    "end": "2027-05-06",
    "shares": null,
    "amount": 1500000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권)",
    "why": "주식가격안정 및 주주가치 제고",
    "status": "진행 중",
@@ -1734,6 +1790,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 60.2,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261106000091"
   },
   {
@@ -1748,6 +1805,7 @@
    "end": "2027-02-17",
    "shares": 696055.0,
    "amount": 600000000.0,
+   "day_limit": 69605.0,
    "how": "코스닥시장을 통한 장내 직접취득",
    "why": "주식가격 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -1782,6 +1840,22 @@
    ],
    "progress_pct": 32.5,
    "price_chg": 1.38,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 37,
+    "days_total": 61,
+    "base_amt": 10874433,
+    "need_amt": 12097949,
+    "remain_amt": 447624100,
+    "ratio": 1.11,
+    "vol_pct": 21.9,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 66333565,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000061"
   },
@@ -1797,6 +1871,7 @@
    "end": "2027-09-13",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (유안타증권(주)(Yuanta Securities Korea Co., Ltd.))",
    "why": "주주가치 제고 및 주가 안정",
    "status": "진행 중",
@@ -1875,6 +1950,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -0.6,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260914000076"
   },
   {
@@ -1889,6 +1965,7 @@
    "end": "2027-01-22",
    "shares": 16352201.0,
    "amount": 779999987700.0,
+   "day_limit": 1635220.0,
    "how": "유가증권시장을 통한 장내매수",
    "why": "주주가치 제고 및 임직원 주식 보상",
    "status": "진행 중",
@@ -1941,6 +2018,22 @@
    ],
    "progress_pct": 63.6,
    "price_chg": 28.7,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 21,
+    "days_total": 63,
+    "base_amt": 18740141463,
+    "need_amt": 20439912829,
+    "remain_amt": 429238169400,
+    "ratio": 1.09,
+    "vol_pct": 15.4,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 118062884000,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261022000004"
   },
@@ -1956,6 +2049,7 @@
    "end": "2027-03-29",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권(NH INVESTMENT & SECURITIES CO.,LTD.))",
    "why": "주가안정을 통한 주주가치 제고",
    "status": "진행 중",
@@ -2065,6 +2159,7 @@
    ],
    "progress_pct": 2.7,
    "price_chg": -11.07,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260729000320"
   },
   {
@@ -2079,6 +2174,7 @@
    "end": "2027-05-17",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권 주식회사\n(Korea Investment & Securities Co., Ltd.))",
    "why": "주가안정 및 주주가치 제고목적\n자기주식 취득",
    "status": "진행 중",
@@ -2116,6 +2212,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 76.33,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000520"
   },
   {
@@ -2130,6 +2227,7 @@
    "end": "2027-03-10",
    "shares": 850340.0,
    "amount": 999999840.0,
+   "day_limit": 85034.0,
    "how": "코스닥 시장을 통한 장내 직접 취득",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -2147,6 +2245,22 @@
    ],
    "progress_pct": 23.3,
    "price_chg": -4.49,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 51,
+    "days_total": 58,
+    "base_amt": 18692819,
+    "need_amt": 16302625,
+    "remain_amt": 831433875,
+    "ratio": 0.87,
+    "vol_pct": 24.6,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 108418350,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000483"
   },
@@ -2162,6 +2276,7 @@
    "end": "2027-02-23",
    "shares": null,
    "amount": 1500000000.0,
+   "day_limit": null,
    "how": "신탁계약 (미래에셋증권 주식회사\n\n(MIRAE ASSET SECURITIES Co., Ltd.))",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -2255,6 +2370,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 8.4,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260824000155"
   },
   {
@@ -2269,6 +2385,7 @@
    "end": "2027-02-01",
    "shares": 1808318.0,
    "amount": 10000000000.0,
+   "day_limit": 180831.0,
    "how": "장내매수",
    "why": "자기주식 취득 후 소각을 통한 주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -2315,6 +2432,22 @@
    ],
    "progress_pct": 49.2,
    "price_chg": 4.97,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 27,
+    "days_total": 63,
+    "base_amt": 176239246,
+    "need_amt": 208916001,
+    "remain_amt": 5640732040,
+    "ratio": 1.19,
+    "vol_pct": 39.2,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 1110302340,
+    "heavy": true
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030000228"
   },
@@ -2330,6 +2463,7 @@
    "end": "2027-01-12",
    "shares": 631313.0,
    "amount": 1000000000.0,
+   "day_limit": 63131.0,
    "how": "코스닥시장 내에서 직접 취득",
    "why": "주가안정, 주주가치제고 및 임직원 보상",
    "status": "진행 중",
@@ -2390,6 +2524,22 @@
    ],
    "progress_pct": 61.0,
    "price_chg": 1.75,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 13,
+    "days_total": 63,
+    "base_amt": 17125618,
+    "need_amt": 32326918,
+    "remain_amt": 420249936,
+    "ratio": 1.89,
+    "vol_pct": 58.6,
+    "group": "rush",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 107890879,
+    "heavy": true
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261012000167"
   },
@@ -2405,6 +2555,7 @@
    "end": "2027-03-21",
    "shares": null,
    "amount": 2000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (현대차증권\n(HYUNDAI MOTOR SECURITIES CO.,LTD.))",
    "why": "주주가치 제고 및 주식거래활성화를\n위한 자기주식 취득",
    "status": "진행 중",
@@ -2477,6 +2628,7 @@
    ],
    "progress_pct": 4.0,
    "price_chg": 6.69,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260917000158"
   },
   {
@@ -2491,6 +2643,7 @@
    "end": "2027-05-31",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (KB증권)",
    "why": "자기주식 취득 후 소각을 통한 주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -2518,6 +2671,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 21.15,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000883"
   },
   {
@@ -2532,6 +2686,7 @@
    "end": "2027-11-09",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (신영증권)",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -2574,6 +2729,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 18.83,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109000095"
   },
   {
@@ -2588,6 +2744,7 @@
    "end": "2027-02-02",
    "shares": 445434.0,
    "amount": 1000000000.0,
+   "day_limit": 44543.0,
    "how": "코스닥시장을 통한 장내 직접 취득",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -2633,6 +2790,22 @@
    ],
    "progress_pct": 37.2,
    "price_chg": -3.47,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 28,
+    "days_total": 63,
+    "base_amt": 17711304,
+    "need_amt": 25028797,
+    "remain_amt": 700806315,
+    "ratio": 1.41,
+    "vol_pct": 139.6,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 111580215,
+    "heavy": true
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261102000278"
   },
@@ -2648,6 +2821,7 @@
    "end": "2027-05-19",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (대신증권(DAISHIN SECURITIES CO., LTD.))",
    "why": "주주가치 및 기업가치 제고",
    "status": "진행 중",
@@ -2682,6 +2856,7 @@
    ],
    "progress_pct": 4.7,
    "price_chg": 22.29,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119000183"
   },
   {
@@ -2696,6 +2871,7 @@
    "end": "2027-08-04",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권\n(Samsung Securities Co., Ltd.))",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -2801,6 +2977,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 5.58,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260805000410"
   },
   {
@@ -2815,6 +2992,7 @@
    "end": "2027-01-27",
    "shares": 853242.0,
    "amount": 1000000000.0,
+   "day_limit": 85324.0,
    "how": "코스닥시장을 통한 장내 직접취득",
    "why": "주식가격 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -2864,6 +3042,22 @@
    ],
    "progress_pct": 68.8,
    "price_chg": 8.48,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 24,
+    "days_total": 63,
+    "base_amt": 18906759,
+    "need_amt": 15473322,
+    "remain_amt": 371359732,
+    "ratio": 0.82,
+    "vol_pct": 31.1,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 119112304,
+    "heavy": true
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027000118"
   },
@@ -2879,6 +3073,7 @@
    "end": "2027-05-11",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권㈜\n(Korea Investment & Securities Co., Ltd.))",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -2918,6 +3113,7 @@
    ],
    "progress_pct": 3.9,
    "price_chg": -0.48,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000400"
   },
   {
@@ -2932,6 +3128,7 @@
    "end": "2027-02-28",
    "shares": null,
    "amount": 1500000000.0,
+   "day_limit": null,
    "how": "신탁계약 (KB증권\n(KB SECURITIES CO., LTD))",
    "why": "주주가치제고",
    "status": "진행 중",
@@ -3019,6 +3216,7 @@
    ],
    "progress_pct": 29.7,
    "price_chg": 41.05,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260901000067"
   },
   {
@@ -3033,6 +3231,7 @@
    "end": "2026-12-31",
    "shares": 2597402.0,
    "amount": 2000000000.0,
+   "day_limit": 259740.0,
    "how": "유가증권 시장을 통한 장내매수",
    "why": "1. 자기주식 취득을 통한 주가 안정\n2. 주식 소각을 통한 주주가치 제고",
    "status": "진행 중",
@@ -3055,6 +3254,22 @@
    ],
    "progress_pct": 89.2,
    "price_chg": 4.18,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 6,
+    "days_total": 18,
+    "base_amt": 144155811,
+    "need_amt": 46796823,
+    "remain_amt": 280780938,
+    "ratio": 0.32,
+    "vol_pct": 6.8,
+    "group": "light",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 259480260,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000158"
   },
@@ -3070,6 +3285,7 @@
    "end": "2027-03-09",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (미래에셋증권\n(MIRAE ASSET SECURITIES CO., LTD.))",
    "why": "주주가치 제고 및 주가 안정",
    "status": "진행 중",
@@ -3150,6 +3366,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 3.89,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260908000269"
   },
   {
@@ -3164,6 +3381,7 @@
    "end": "2027-02-05",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (엔에이치투자증권(주)\n(NH INVESTMENT & SECURITIES CO.,LTD.))",
    "why": "주가안정 및 주주가치제고",
    "status": "진행 중",
@@ -3268,6 +3486,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -11.2,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260806000431"
   },
   {
@@ -3282,6 +3501,7 @@
    "end": "2027-05-06",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권)",
    "why": "주주환원 강화 및 주주가치 제고",
    "status": "진행 중",
@@ -3365,6 +3585,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 41.86,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260907000065"
   },
   {
@@ -3379,6 +3600,7 @@
    "end": "2027-05-31",
    "shares": null,
    "amount": 20000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (신한투자증권\n(Shinhan Securities Co.,Ltd.))",
    "why": "주주가치 제고",
    "status": "진행 중",
@@ -3405,6 +3627,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 44.94,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000094"
   },
   {
@@ -3419,6 +3642,7 @@
    "end": "2027-02-09",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권 주식회사)",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -3509,6 +3733,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -13.02,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260810000244"
   },
   {
@@ -3523,6 +3748,7 @@
    "end": "2027-11-17",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (대신증권)",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -3558,6 +3784,7 @@
    ],
    "progress_pct": 0.3,
    "price_chg": 31.19,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000116"
   },
   {
@@ -3572,6 +3799,7 @@
    "end": "2027-01-14",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권(주)\n\n(Korea Investment & Securities Co ., Ltd))",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -3692,6 +3920,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 84.48,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260713000268"
   },
   {
@@ -3706,6 +3935,7 @@
    "end": "2027-02-23",
    "shares": 757575.0,
    "amount": 2000000000.0,
+   "day_limit": 75757.0,
    "how": "코스닥 시장을 통한 장내 직접 취득",
    "why": "주가안정 및 주주가치 향상",
    "status": "진행 중",
@@ -3731,6 +3961,22 @@
    ],
    "progress_pct": 25.3,
    "price_chg": 27.58,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 41,
+    "days_total": 56,
+    "base_amt": 53706656,
+    "need_amt": 54795199,
+    "remain_amt": 2246603150,
+    "ratio": 1.02,
+    "vol_pct": 22.9,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 300755290,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001638"
   },
@@ -3746,6 +3992,7 @@
    "end": "2027-06-16",
    "shares": null,
    "amount": 30000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권 주식회사\n(SAMSUNG SECURITIES CO.,LTD.))",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -3760,6 +4007,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 20.11,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000482"
   },
   {
@@ -3774,6 +4022,7 @@
    "end": "2027-01-13",
    "shares": 770712.0,
    "amount": 2000000000.0,
+   "day_limit": 77071.0,
    "how": "코스닥시장 내에서 직접 취득",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -3833,6 +4082,22 @@
    ],
    "progress_pct": 74.5,
    "price_chg": 10.0,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 14,
+    "days_total": 63,
+    "base_amt": 38963773,
+    "need_amt": 44749705,
+    "remain_amt": 626495870,
+    "ratio": 1.15,
+    "vol_pct": 74.1,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 245471135,
+    "heavy": true
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261013000261"
   },
@@ -3848,6 +4113,7 @@
    "end": "2027-09-07",
    "shares": null,
    "amount": 8000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권 주식회사)",
    "why": "자기주식 취득을 통한 \n주주환원과 기업가치 제고",
    "status": "진행 중",
@@ -3930,6 +4196,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 6.67,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260908000248"
   },
   {
@@ -3944,6 +4211,7 @@
    "end": "2027-03-10",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권)",
    "why": "임직원 스톡옵션 지급",
    "status": "진행 중",
@@ -4023,6 +4291,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 12.25,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260903000072"
   },
   {
@@ -4037,6 +4306,7 @@
    "end": "2027-03-31",
    "shares": null,
    "amount": 10000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (유안타증권\n(Yuanta Securities Korea Co., Ltd.))",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -4110,6 +4380,7 @@
    ],
    "progress_pct": 74.3,
    "price_chg": 14.0,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260921000218"
   },
   {
@@ -4124,6 +4395,7 @@
    "end": "2027-06-06",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권(주)\n\n(SAMSUNG SECURITIES CO., LTD.))",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -4146,6 +4418,7 @@
    ],
    "progress_pct": 1.1,
    "price_chg": 6.38,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000015"
   },
   {
@@ -4160,6 +4433,7 @@
    "end": "2027-01-05",
    "shares": null,
    "amount": 15000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권\n(NH INVESTMENT & SECURITIES CO.,LTD))",
    "why": "1. 주가안정 및 주주가치 제고\n2. 임직원 성과보상",
    "status": "진행 중",
@@ -4286,6 +4560,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -23.45,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260706000264"
   },
   {
@@ -4300,6 +4575,7 @@
    "end": "2026-12-30",
    "shares": 3973510.0,
    "amount": 3000000000.0,
+   "day_limit": 397351.0,
    "how": "유가증권 시장을 통한 장내 매수",
    "why": "1. 자기주식 취득을 통한 주가안정\n2. 주식 소각을 통한 주주가치 제고",
    "status": "진행 중",
@@ -4322,6 +4598,22 @@
    ],
    "progress_pct": 71.4,
    "price_chg": 1.28,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 6,
+    "days_total": 18,
+    "base_amt": 208167774,
+    "need_amt": 178318314,
+    "remain_amt": 1069909883,
+    "ratio": 0.86,
+    "vol_pct": 26.9,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 374701993,
+    "heavy": true
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000165"
   },
@@ -4337,6 +4629,7 @@
    "end": "2027-02-09",
    "shares": null,
    "amount": 2000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (대신증권)",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -4439,6 +4732,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 3.79,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260807000613"
   },
   {
@@ -4453,6 +4747,7 @@
    "end": "2027-05-18",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (하나증권 주식회사\n(Hana Financial Investment Co.,LTD))",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -4487,6 +4782,7 @@
    ],
    "progress_pct": 10.3,
    "price_chg": 6.62,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000106"
   },
   {
@@ -4501,6 +4797,7 @@
    "end": "2027-02-03",
    "shares": 1651073.0,
    "amount": 299999964100.0,
+   "day_limit": 165107.0,
    "how": "유가증권시장에서의 직접 취득",
    "why": "자기주식 취득 및 소각을 통한 주주가치 제고",
    "status": "진행 중",
@@ -4545,6 +4842,22 @@
    ],
    "progress_pct": 60.8,
    "price_chg": -0.77,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 29,
+    "days_total": 63,
+    "base_amt": 5013496268,
+    "need_amt": 4265957017,
+    "remain_amt": 123712753500,
+    "ratio": 0.85,
+    "vol_pct": 20.3,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 31584969100,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261103000268"
   },
@@ -4560,6 +4873,7 @@
    "end": "2027-02-11",
    "shares": 1538461.0,
    "amount": 9999996500.0,
+   "day_limit": 153846.0,
    "how": "유가증권 시장을 통한 장내매수",
    "why": "주주가치 제고",
    "status": "진행 중",
@@ -4598,6 +4912,22 @@
    ],
    "progress_pct": 63.7,
    "price_chg": -3.52,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 33,
+    "days_total": 61,
+    "base_amt": 179318979,
+    "need_amt": 120161801,
+    "remain_amt": 3965339430,
+    "ratio": 0.67,
+    "vol_pct": 6.8,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 1093845060,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000136"
   },
@@ -4613,6 +4943,7 @@
    "end": "2027-03-17",
    "shares": null,
    "amount": 1600000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권)",
    "why": "자기주식 취득, 소각을 통한\n주주가치 제고 및 주가 안정",
    "status": "진행 중",
@@ -4688,6 +5019,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 5.61,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260917000063"
   },
   {
@@ -4702,6 +5034,7 @@
    "end": "2027-06-09",
    "shares": null,
    "amount": 25500000000.0,
+   "day_limit": null,
    "how": "신탁계약 (에스케이증권주식회사\n(SK Securities Co., Ltd.))",
    "why": "주주가치 제고 및 임직원 주식보상",
    "status": "진행 중",
@@ -4722,6 +5055,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 6.8,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000325"
   },
   {
@@ -4736,6 +5070,7 @@
    "end": "2026-12-28",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (하나증권\n(Hana Securities co.,Ltd.))",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -4867,6 +5202,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 47.61,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260629000184"
   },
   {
@@ -4881,6 +5217,7 @@
    "end": "2027-03-08",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권\n(Korea Investment & Securities Co., Ltd))",
    "why": "주주가치 제고",
    "status": "진행 중",
@@ -4962,6 +5299,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 23.37,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260909000085"
   },
   {
@@ -4976,6 +5314,7 @@
    "end": "2027-02-20",
    "shares": 3171247.0,
    "amount": 3000000000.0,
+   "day_limit": 317124.0,
    "how": "유가증권시장을 통한 장내 매수",
    "why": "주주가치 제고 및 주가안정화",
    "status": "진행 중",
@@ -5007,6 +5346,22 @@
    ],
    "progress_pct": 42.0,
    "price_chg": 11.33,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 39,
+    "days_total": 60,
+    "base_amt": 58562361,
+    "need_amt": 52279162,
+    "remain_amt": 2038887308,
+    "ratio": 0.89,
+    "vol_pct": 19.6,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 351373392,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000117"
   },
@@ -5022,6 +5377,7 @@
    "end": "2027-08-20",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (대신증권\n(DAISHIN Securities Co., Ltd))",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -5117,6 +5473,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 21.84,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260820000049"
   },
   {
@@ -5131,6 +5488,7 @@
    "end": "2027-06-20",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권\n(Korea Investment & Securities Co., Ltd.))",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -5143,6 +5501,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 1.26,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000512"
   },
   {
@@ -5157,6 +5516,7 @@
    "end": "2027-03-09",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권(주)(SAMSUNG SECURITIES CO.,LTD))",
    "why": "주가안정, 주주가치 제고",
    "status": "진행 중",
@@ -5237,6 +5597,7 @@
    ],
    "progress_pct": 0.4,
    "price_chg": -15.87,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260903000061"
   },
   {
@@ -5251,6 +5612,7 @@
    "end": "2027-01-29",
    "shares": 3291278.0,
    "amount": 60000000000.0,
+   "day_limit": 329127.0,
    "how": "유가증권시장을 통한 장내 매수",
    "why": "자기주식 취득 및 소각을 통한 주주가치 제고",
    "status": "진행 중",
@@ -5280,6 +5642,22 @@
    ],
    "progress_pct": 95.0,
    "price_chg": 1.59,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 26,
+    "days_total": 45,
+    "base_amt": 1397696057,
+    "need_amt": 121838745,
+    "remain_amt": 3167807370,
+    "ratio": 0.09,
+    "vol_pct": 0.9,
+    "group": "light",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 6289616970,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000020"
   },
@@ -5295,6 +5673,7 @@
    "end": "2027-07-22",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권\n(KOREA INVESTMENT & SECURITIES CO., LTD))",
    "why": "주주가치 제고 및 주가안정",
    "status": "진행 중",
@@ -5409,6 +5788,7 @@
    ],
    "progress_pct": 1.3,
    "price_chg": 41.32,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260722000216"
   },
   {
@@ -5423,6 +5803,7 @@
    "end": "2027-03-29",
    "shares": null,
    "amount": 15000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권(주)\n(SAMSUNG SECURITIES CO.,LTD))",
    "why": "자기주식 취득 및 소각을 통한 \n주주환원과 주주가치 제고",
    "status": "진행 중",
@@ -5492,6 +5873,7 @@
    ],
    "progress_pct": 1.2,
    "price_chg": 20.46,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260929000178"
   },
   {
@@ -5506,6 +5888,7 @@
    "end": "2027-01-22",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권)",
    "why": "주주가치 제고 및 주주환원 정책의 지속적인 추진",
    "status": "진행 중",
@@ -5621,6 +6004,7 @@
    ],
    "progress_pct": 1.2,
    "price_chg": -0.81,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260722000564"
   },
   {
@@ -5635,6 +6019,7 @@
    "end": "2027-06-11",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권 (NH INVESTMENT &\nSECURITIES CO.,LTD.))",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -5653,6 +6038,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -2.3,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000085"
   },
   {
@@ -5667,6 +6053,7 @@
    "end": "2027-01-19",
    "shares": 332226.0,
    "amount": 1000000000.0,
+   "day_limit": 33222.0,
    "how": "코스닥시장 내에서 직접 취득",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -5722,6 +6109,22 @@
    ],
    "progress_pct": 95.8,
    "price_chg": 7.52,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 18,
+    "days_total": 63,
+    "base_amt": 17903290,
+    "need_amt": 2660548,
+    "remain_amt": 47889870,
+    "ratio": 0.15,
+    "vol_pct": 3.3,
+    "group": "light",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 112788690,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261019000035"
   },
@@ -5737,6 +6140,7 @@
    "end": "2027-11-30",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (KB증권 주식회사\n(KB Securities Co., Ltd.))",
    "why": "자기주식 취득을 통한 주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -5763,6 +6167,7 @@
    ],
    "progress_pct": 0.1,
    "price_chg": 5.45,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000131"
   },
   {
@@ -5777,6 +6182,7 @@
    "end": "2027-03-29",
    "shares": null,
    "amount": 10000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (신영증권\n(Shinyoung Securities Co.,LTD))",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -5845,6 +6251,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 15.47,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260930000301"
   },
   {
@@ -5859,6 +6266,7 @@
    "end": "2027-06-07",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권)",
    "why": "임직원 보상용 재원 확보\n주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -5881,6 +6289,7 @@
    ],
    "progress_pct": 3.0,
    "price_chg": 29.2,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000124"
   },
   {
@@ -5895,6 +6304,7 @@
    "end": "2027-02-16",
    "shares": 705219.0,
    "amount": 1000000542.0,
+   "day_limit": 70521.0,
    "how": "코스닥시장을 통한 장내 직접취득",
    "why": "주주가치 제고",
    "status": "진행 중",
@@ -5930,6 +6340,22 @@
    ],
    "progress_pct": 47.0,
    "price_chg": 44.18,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 36,
+    "days_total": 61,
+    "base_amt": 26648029,
+    "need_amt": 23916296,
+    "remain_amt": 860986650,
+    "ratio": 0.9,
+    "vol_pct": 22.3,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 162550905,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000437"
   },
@@ -5945,6 +6371,7 @@
    "end": "2026-12-24",
    "shares": null,
    "amount": 55500000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권(주)\n(\nSAMSUNG SECURITIES CO., LTD.))",
    "why": "3개년 주주환원정책 이행을 통한 \n주주가치 제고",
    "status": "진행 중",
@@ -6053,6 +6480,7 @@
    ],
    "progress_pct": 133.5,
    "price_chg": -8.96,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260730000315"
   },
   {
@@ -6067,6 +6495,7 @@
    "end": "2027-04-19",
    "shares": null,
    "amount": 7000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (현대차증권(HYUNDAI MOTOR SECURITIES CO.,LTD),\n신영증권(SHINYOUNG SECURITIES CO.,LTD))",
    "why": "자기주식 취득 후 소각을 통한 주주가치 제고",
    "status": "진행 중",
@@ -6124,6 +6553,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -1.53,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261016000143"
   },
   {
@@ -6138,6 +6568,7 @@
    "end": "2027-02-11",
    "shares": 102933.0,
    "amount": 2000000000.0,
+   "day_limit": 10293.0,
    "how": "코스닥시장을 통한 장내 직접 취득",
    "why": "주가안정을 통한 주주가치 제고",
    "status": "진행 중",
@@ -6176,6 +6607,22 @@
    ],
    "progress_pct": 64.6,
    "price_chg": 1.44,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 33,
+    "days_total": 61,
+    "base_amt": 35773436,
+    "need_amt": 23424715,
+    "remain_amt": 773015600,
+    "ratio": 0.65,
+    "vol_pct": 16.3,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 218211600,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000127"
   },
@@ -6191,6 +6638,7 @@
    "end": "2027-06-09",
    "shares": null,
    "amount": 2000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권)",
    "why": "자기주식 취득을 통한 주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -6210,6 +6658,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -4.98,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000141"
   },
   {
@@ -6224,6 +6673,7 @@
    "end": "2027-08-23",
    "shares": null,
    "amount": 10000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권\n (Korea Investment & Securities Co., Ltd))",
    "why": "주주가치 제고",
    "status": "진행 중",
@@ -6317,6 +6767,7 @@
    ],
    "progress_pct": 12.1,
    "price_chg": 14.51,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260824000072"
   },
   {
@@ -6331,6 +6782,7 @@
    "end": "2027-01-22",
    "shares": 613496.0,
    "amount": 1000000000.0,
+   "day_limit": 61349.0,
    "how": "코스닥 시장을 통한 직접 취득",
    "why": "주주가치 제고",
    "status": "진행 중",
@@ -6382,6 +6834,22 @@
    ],
    "progress_pct": 63.2,
    "price_chg": 40.88,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 21,
+    "days_total": 62,
+    "base_amt": 24045085,
+    "need_amt": 26135923,
+    "remain_amt": 548854380,
+    "ratio": 1.09,
+    "vol_pct": 5.7,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 149078070,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261023000138"
   },
@@ -6397,6 +6865,7 @@
    "end": "2027-02-28",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권(주)\n(SAMSUNG SECURITIES CO.,LTD))",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -6484,6 +6953,7 @@
    ],
    "progress_pct": 0.2,
    "price_chg": 24.84,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260901000092"
   },
   {
@@ -6498,6 +6968,7 @@
    "end": "2027-08-11",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권(NH Investment & SecuritiesCo, Ltd))",
    "why": "주가 안정 및 임직원 성과보상",
    "status": "진행 중",
@@ -6598,6 +7069,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -9.44,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260811000158"
   },
   {
@@ -6612,6 +7084,7 @@
    "end": "2027-03-16",
    "shares": 173010.0,
    "amount": 4999989000.0,
+   "day_limit": 17301.0,
    "how": "코스닥 시장을 통한 장내 직접 취득",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -6625,6 +7098,22 @@
    ],
    "progress_pct": 7.3,
    "price_chg": 2.0,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 55,
+    "days_total": 58,
+    "base_amt": 91874276,
+    "need_amt": 89810000,
+    "remain_amt": 4939550000,
+    "ratio": 0.98,
+    "vol_pct": 16.7,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 532870800,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000372"
   },
@@ -6640,6 +7129,7 @@
    "end": "2027-02-24",
    "shares": 2688172.0,
    "amount": 100000000000.0,
+   "day_limit": 366054.0,
    "how": "코스닥시장을 통한 장내 직접취득",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -6669,6 +7159,22 @@
    ],
    "progress_pct": 74.5,
    "price_chg": 11.4,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 42,
+    "days_total": 61,
+    "base_amt": 1961043508,
+    "need_amt": 727039940,
+    "remain_amt": 30535677500,
+    "ratio": 0.37,
+    "vol_pct": 1.0,
+    "group": "light",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 16289403000,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000377"
   },
@@ -6684,6 +7190,7 @@
    "end": "2027-05-03",
    "shares": null,
    "amount": 2000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권\n\n(NH INVESTMENT&SECURITIES CO.,LTD.))",
    "why": "주주 가치 제고 및 주가 안정",
    "status": "진행 중",
@@ -6729,6 +7236,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 35.43,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261104000193"
   },
   {
@@ -6743,6 +7251,7 @@
    "end": "2027-05-27",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (KB증권)",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -6771,6 +7280,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 22.3,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000131"
   },
   {
@@ -6785,6 +7295,7 @@
    "end": "2027-05-17",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (키움증권(주)\n(KIWOOM SECURITIES Corp.))",
    "why": "주가 안정, 주주가치 제고 및\n임직원 보상 재원 활용",
    "status": "진행 중",
@@ -6821,6 +7332,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 20.71,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000029"
   },
   {
@@ -6835,6 +7347,7 @@
    "end": "2027-02-20",
    "shares": null,
    "amount": 10000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (KB증권\n(KB Securities Co., Ltd.))",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -6929,6 +7442,7 @@
    ],
    "progress_pct": 0.5,
    "price_chg": -19.25,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260820000015"
   },
   {
@@ -6943,6 +7457,7 @@
    "end": "2027-05-31",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권)",
    "why": "자기주식 취득 후 소각을 통한\n주주환원 및 주주가치 제고",
    "status": "진행 중",
@@ -6970,6 +7485,7 @@
    ],
    "progress_pct": 0.3,
    "price_chg": 6.22,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000162"
   },
   {
@@ -6984,6 +7500,7 @@
    "end": "2027-05-31",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (신영증권)",
    "why": "주가안정",
    "status": "진행 중",
@@ -7010,6 +7527,7 @@
    ],
    "progress_pct": 0.8,
    "price_chg": 10.73,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261102000265"
   },
   {
@@ -7024,6 +7542,7 @@
    "end": "2027-02-04",
    "shares": 400000.0,
    "amount": 9760000000.0,
+   "day_limit": 40000.0,
    "how": "코스닥시장을 통한 장내 직접취득",
    "why": "주주가치 제고 목적으로 자기주식 취득 후 소각",
    "status": "진행 중",
@@ -7066,6 +7585,22 @@
    ],
    "progress_pct": 78.0,
    "price_chg": 38.85,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 30,
+    "days_total": 62,
+    "base_amt": 211935484,
+    "need_amt": 96289920,
+    "remain_amt": 2888697600,
+    "ratio": 0.45,
+    "vol_pct": 9.8,
+    "group": "light",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 1314000000,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261105000183"
   },
@@ -7081,6 +7616,7 @@
    "end": "2027-03-09",
    "shares": null,
    "amount": 2000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (유진투자증권)",
    "why": "주주가치 제고와 향후 임직원 장기성과보상 재원 확보",
    "status": "진행 중",
@@ -7161,6 +7697,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 18.66,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260909000074"
   },
   {
@@ -7175,6 +7712,7 @@
    "end": "2026-12-28",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권\n(NH INVESTMENT & SECURITIES CO.,LTD))",
    "why": "주가 안정 및 주주가치 제고를 위한 \n자사주 소각",
    "status": "진행 중",
@@ -7308,6 +7846,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 60.62,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260625000093"
   },
   {
@@ -7322,6 +7861,7 @@
    "end": "2027-01-07",
    "shares": null,
    "amount": 400000000.0,
+   "day_limit": null,
    "how": "신탁계약 (대신증권\n(DAISHIN Securities Co., Ltd))",
    "why": "주주가치 제고 및 임직원 성과보상 목적",
    "status": "진행 중",
@@ -7432,6 +7972,7 @@
    ],
    "progress_pct": 869.2,
    "price_chg": 1.26,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260706000245"
   },
   {
@@ -7446,6 +7987,7 @@
    "end": "2027-02-12",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (KB증권\n(KB Securities Co.,Ltd.))",
    "why": "주가안정 및 주주가치 제고,\n임직원 보상재원 활용",
    "status": "진행 중",
@@ -7545,6 +8087,7 @@
    ],
    "progress_pct": 0.3,
    "price_chg": -30.77,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260812000327"
   },
   {
@@ -7559,6 +8102,7 @@
    "end": "2027-05-06",
    "shares": null,
    "amount": 10000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권)",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -7602,6 +8146,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 24.13,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261106000141"
   },
   {
@@ -7616,6 +8161,7 @@
    "end": "2027-05-31",
    "shares": null,
    "amount": 500000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권)",
    "why": "주주가치 제고를 위한 소각 목적 취득",
    "status": "진행 중",
@@ -7643,6 +8189,7 @@
    ],
    "progress_pct": 4.1,
    "price_chg": 30.97,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000374"
   },
   {
@@ -7657,6 +8204,7 @@
    "end": "2027-01-30",
    "shares": 575539.0,
    "amount": 1999998025.0,
+   "day_limit": 57553.0,
    "how": "코스닥시장을 통한 장내 직접취득",
    "why": "기업가치 제고를 위한 주주환원정책의 일환으로 자기주식 취득 후 소각",
    "status": "진행 중",
@@ -7703,6 +8251,22 @@
    ],
    "progress_pct": 65.5,
    "price_chg": 23.12,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 26,
+    "days_total": 62,
+    "base_amt": 42886938,
+    "need_amt": 35242782,
+    "remain_amt": 916312320,
+    "ratio": 0.82,
+    "vol_pct": 17.3,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 265894860,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030000255"
   },
@@ -7718,6 +8282,7 @@
    "end": "2027-01-15",
    "shares": 921660.0,
    "amount": 2000002200.0,
+   "day_limit": 92166.0,
    "how": "코스닥시장 내에서 직접 취득",
    "why": "기업가치 제고를 위한 주주환원 정책에 따라 자기주식 취득 후 소각",
    "status": "진행 중",
@@ -7775,6 +8340,22 @@
    ],
    "progress_pct": 63.7,
    "price_chg": -8.05,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 16,
+    "days_total": 63,
+    "base_amt": 29259048,
+    "need_amt": 41829625,
+    "remain_amt": 669274000,
+    "ratio": 1.43,
+    "vol_pct": 35.0,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 184332000,
+    "heavy": true
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261015000207"
   },
@@ -7790,6 +8371,7 @@
    "end": "2027-03-02",
    "shares": 709220.0,
    "amount": 4000000800.0,
+   "day_limit": 240105.0,
    "how": "코스닥시장을 통한 직접 취득",
    "why": "임직원 주식보상",
    "status": "진행 중",
@@ -7813,6 +8395,22 @@
    ],
    "progress_pct": 4.5,
    "price_chg": 33.46,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 45,
+    "days_total": 58,
+    "base_amt": 89508455,
+    "need_amt": 110221957,
+    "remain_amt": 4959988080,
+    "ratio": 1.23,
+    "vol_pct": 0.2,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 1757568600,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000448"
   },
@@ -7828,6 +8426,7 @@
    "end": "2027-06-21",
    "shares": null,
    "amount": 10000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권\n(Samsung Securities Co.,Ltd))",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -7840,6 +8439,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 8.44,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000071"
   },
   {
@@ -7854,6 +8454,7 @@
    "end": "2027-01-29",
    "shares": null,
    "amount": 100000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (신한투자증권(주)\n(Shinhan Securities Co.,LTD.))",
    "why": "자기주식 취득을 통한\n주주환원과 기업가치 제고",
    "status": "진행 중",
@@ -7967,6 +8568,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -6.85,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260723000490"
   },
   {
@@ -7981,6 +8583,7 @@
    "end": "2027-05-20",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (교보증권(주)\n\nKYOBO SECURITIES CO.,LTD.)",
    "why": "주가안정 및 주주가치제고",
    "status": "진행 중",
@@ -8014,6 +8617,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 31.0,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119000123"
   },
   {
@@ -8028,6 +8632,7 @@
    "end": "2027-03-08",
    "shares": 243407.0,
    "amount": 2399993020.0,
+   "day_limit": 24340.0,
    "how": "코스닥시장을 통한 장내 직접 취득",
    "why": "임직원 주식보상(RSU, 양도제한조건부주식) 재원 마련",
    "status": "진행 중",
@@ -8046,6 +8651,22 @@
    ],
    "progress_pct": 49.3,
    "price_chg": 16.6,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 49,
+    "days_total": 57,
+    "base_amt": 57691729,
+    "need_amt": 34049336,
+    "remain_amt": 1668417450,
+    "ratio": 0.59,
+    "vol_pct": 8.7,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 328833400,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000341"
   },
@@ -8061,6 +8682,7 @@
    "end": "2027-05-10",
    "shares": null,
    "amount": 500000000.0,
+   "day_limit": null,
    "how": "신탁계약 (대신증권(Daishin Securities))",
    "why": "주가 안정 및 임직원 성과보상",
    "status": "진행 중",
@@ -8103,6 +8725,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 16.9,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109000182"
   },
   {
@@ -8117,6 +8740,7 @@
    "end": "2027-03-21",
    "shares": 592300.0,
    "amount": 599999900.0,
+   "day_limit": 59230.0,
    "how": "장내 직접취득",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -8126,6 +8750,7 @@
    "other_corp_net": null,
    "price_chg": null,
    "shares_est": null,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000149"
   },
   {
@@ -8140,6 +8765,7 @@
    "end": "2027-01-26",
    "shares": 364698.0,
    "amount": 500000958.0,
+   "day_limit": 36469.0,
    "how": "코스닥시장을 통한 장내 직접 취득",
    "why": "임직원 성과 보상 및 주가안정",
    "status": "진행 중",
@@ -8190,6 +8816,22 @@
    ],
    "progress_pct": 43.8,
    "price_chg": 10.18,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 23,
+    "days_total": 63,
+    "base_amt": 8642764,
+    "need_amt": 13293477,
+    "remain_amt": 305749977,
+    "ratio": 1.54,
+    "vol_pct": 60.9,
+    "group": "rush",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 54448217,
+    "heavy": true
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261026000139"
   },
@@ -8205,6 +8847,7 @@
    "end": "2027-05-22",
    "shares": null,
    "amount": 500000000.0,
+   "day_limit": null,
    "how": "신탁계약 (대신증권(주)\n(DAISHIN Securities Co., Ltd.))",
    "why": "주가안정 및 임직원 보상",
    "status": "진행 중",
@@ -8237,6 +8880,7 @@
    ],
    "progress_pct": 0.7,
    "price_chg": 25.61,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000408"
   },
   {
@@ -8251,6 +8895,7 @@
    "end": "2027-02-02",
    "shares": 455373.0,
    "amount": 500000000.0,
+   "day_limit": 45537.0,
    "how": "코스닥시장을 통한 장내 직접취득",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -8296,6 +8941,22 @@
    ],
    "progress_pct": 48.1,
    "price_chg": 21.15,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 28,
+    "days_total": 63,
+    "base_amt": 10249507,
+    "need_amt": 11960830,
+    "remain_amt": 334903240,
+    "ratio": 1.17,
+    "vol_pct": 12.1,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 64571466,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261102000180"
   },
@@ -8311,6 +8972,7 @@
    "end": "2027-06-02",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권)",
    "why": "자사주 매입을 통한\n주주가치 제고",
    "status": "진행 중",
@@ -8336,6 +8998,7 @@
    ],
    "progress_pct": 14.2,
    "price_chg": 31.19,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000031"
   },
   {
@@ -8350,6 +9013,7 @@
    "end": "2027-01-09",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권\n(SAMSUNG SECURITIES CO.,LTD))",
    "why": "자기주식 취득을 통한\n주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -8472,6 +9136,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 47.64,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260710000134"
   },
   {
@@ -8486,6 +9151,7 @@
    "end": "2027-05-14",
    "shares": null,
    "amount": 500000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권)",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -8523,6 +9189,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 4.28,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000518"
   },
   {
@@ -8537,6 +9204,7 @@
    "end": "2027-04-13",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (신영증권\n(SHINYOUNG SECURITIES CO.,\nLTD))",
    "why": "자기주식 취득 후 소각을 통한 \n주주가치 제고",
    "status": "진행 중",
@@ -8599,6 +9267,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 14.81,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261012000173"
   },
   {
@@ -8613,6 +9282,7 @@
    "end": "2026-12-24",
    "shares": null,
    "amount": 2000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권\n(NH INVESTMENT & SECURITIES CO.,LTD.))",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -8746,6 +9416,7 @@
    ],
    "progress_pct": 0.4,
    "price_chg": 21.43,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260625000245"
   },
   {
@@ -8760,6 +9431,7 @@
    "end": "2027-05-25",
    "shares": null,
    "amount": 700000000.0,
+   "day_limit": null,
    "how": "신탁계약 (신영증권\n(SHINYOUNG SECURITIES CO.,LTD))",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -8789,6 +9461,7 @@
    ],
    "progress_pct": 0.9,
    "price_chg": 0.31,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000421"
   },
   {
@@ -8803,6 +9476,7 @@
    "end": "2027-05-17",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (키움증권㈜\n(KIWOOM SECURITIES Corp.))",
    "why": "주주가치 제고 및 임직원 보상",
    "status": "진행 중",
@@ -8839,6 +9513,7 @@
    ],
    "progress_pct": 5.4,
    "price_chg": 40.13,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000074"
   },
   {
@@ -8853,6 +9528,7 @@
    "end": "2027-02-19",
    "shares": 654665.0,
    "amount": 2000001575.0,
+   "day_limit": 90502.0,
    "how": "코스닥시장을 통한 장내 직접 취득",
    "why": "주주가치 제고 및 임직원 성과 보상",
    "status": "진행 중",
@@ -8885,6 +9561,22 @@
    ],
    "progress_pct": 55.2,
    "price_chg": 37.54,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 39,
+    "days_total": 61,
+    "base_amt": 47221738,
+    "need_amt": 33072769,
+    "remain_amt": 1289838000,
+    "ratio": 0.7,
+    "vol_pct": 5.1,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 398208800,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119000157"
   },
@@ -8900,6 +9592,7 @@
    "end": "2027-06-04",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권\n(NH INVESTMENT&SECURITIES CO,.LTD))",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -8923,6 +9616,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 8.11,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000304"
   },
   {
@@ -8937,6 +9631,7 @@
    "end": "2027-02-26",
    "shares": 235849.0,
    "amount": 500000000.0,
+   "day_limit": 23584.0,
    "how": "장내직접취득",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -8964,6 +9659,22 @@
    ],
    "progress_pct": 8.1,
    "price_chg": 3.11,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 44,
+    "days_total": 61,
+    "base_amt": 8583357,
+    "need_amt": 10940463,
+    "remain_amt": 481380360,
+    "ratio": 1.27,
+    "vol_pct": 36.1,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 52356480,
+    "heavy": true
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000191"
   },
@@ -8979,6 +9690,7 @@
    "end": "2027-01-07",
    "shares": 467836.0,
    "amount": 1999998900.0,
+   "day_limit": 46783.0,
    "how": "코스닥 시장에서 취득(장내 매수)",
    "why": "주주환원 정책 및 주주가치 제고",
    "status": "진행 중",
@@ -9040,6 +9752,22 @@
    ],
    "progress_pct": 63.8,
    "price_chg": 18.31,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 10,
+    "days_total": 61,
+    "base_amt": 40801435,
+    "need_amt": 90127716,
+    "remain_amt": 901277160,
+    "ratio": 2.21,
+    "vol_pct": 33.1,
+    "group": "rush",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 248885560,
+    "heavy": true
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261008000416"
   },
@@ -9055,6 +9783,7 @@
    "end": "2027-11-22",
    "shares": null,
    "amount": 2000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권\n(Korea Investment & Securities Co., Ltd.))",
    "why": "주가안정 및 주주가치제고",
    "status": "진행 중",
@@ -9087,6 +9816,7 @@
    ],
    "progress_pct": 0.9,
    "price_chg": 18.91,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000166"
   },
   {
@@ -9101,6 +9831,7 @@
    "end": "2027-04-06",
    "shares": null,
    "amount": 50000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (신한투자증권(Shinhan Securities Co., Ltd.))",
    "why": "「기업가치 제고 계획」 이행 및 주주가치 제고",
    "status": "진행 중",
@@ -9166,6 +9897,7 @@
    ],
    "progress_pct": 0.6,
    "price_chg": -0.74,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261006000337"
   },
   {
@@ -9180,6 +9912,7 @@
    "end": "2027-02-10",
    "shares": 1954888.0,
    "amount": 13000005200.0,
+   "day_limit": 195488.0,
    "how": "유가증권시장을 통한 직접취득",
    "why": "자기주식 취득을 통한 \n주주환원정책 이행 및 주주가치 제고",
    "status": "진행 중",
@@ -9219,6 +9952,22 @@
    ],
    "progress_pct": 27.5,
    "price_chg": -12.88,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 32,
+    "days_total": 61,
+    "base_amt": 200616375,
+    "need_amt": 277174216,
+    "remain_amt": 8869574900,
+    "ratio": 1.38,
+    "vol_pct": 37.1,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 1223754880,
+    "heavy": true
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000158"
   },
@@ -9234,6 +9983,7 @@
    "end": "2027-01-08",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (신한투자증권(주)\n(Shinhan Securities Co., LTD.))",
    "why": "주주가치 제고 및 임직원 보상",
    "status": "진행 중",
@@ -9357,6 +10107,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 3.4,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260708000285"
   },
   {
@@ -9371,6 +10122,7 @@
    "end": "2027-06-01",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권\n(SAMSUNG SECURITIES CO.,LTD))",
    "why": "주주가치 제고 및 임직원 성과보상",
    "status": "진행 중",
@@ -9397,6 +10149,7 @@
    ],
    "progress_pct": 29.7,
    "price_chg": 30.12,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000245"
   },
   {
@@ -9411,6 +10164,7 @@
    "end": "2027-03-03",
    "shares": 82759.0,
    "amount": 300001375.0,
+   "day_limit": 8275.0,
    "how": "코스닥 시장을 통한 장내 직접취득",
    "why": "주가안정",
    "status": "진행 중",
@@ -9432,6 +10186,22 @@
    ],
    "progress_pct": 60.4,
    "price_chg": 2.05,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 46,
+    "days_total": 57,
+    "base_amt": 5749573,
+    "need_amt": 2818659,
+    "remain_amt": 129658320,
+    "ratio": 0.49,
+    "vol_pct": 3.8,
+    "group": "light",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 32769000,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000264"
   },
@@ -9447,6 +10217,7 @@
    "end": "2027-02-22",
    "shares": null,
    "amount": 6800000000.0,
+   "day_limit": null,
    "how": "신탁계약 (키움증권(주)\n(KIWOOM SECURITIES Corp.))",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -9542,6 +10313,7 @@
    ],
    "progress_pct": 10.0,
    "price_chg": 134.77,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260820000244"
   },
   {
@@ -9556,6 +10328,7 @@
    "end": "2027-05-12",
    "shares": null,
    "amount": 10000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권(SAMSUNG SECURITIES Co.,Ltd.))",
    "why": "자기주식 취득 후 소각을 통한\n주주환원 및 주주가치제고",
    "status": "진행 중",
@@ -9594,6 +10367,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 38.39,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000473"
   },
   {
@@ -9608,6 +10382,7 @@
    "end": "2027-05-31",
    "shares": null,
    "amount": 300000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (KB증권)",
    "why": "주주가치 제고",
    "status": "진행 중",
@@ -9634,6 +10409,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 20.13,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028000304"
   },
   {
@@ -9648,6 +10424,7 @@
    "end": "2027-10-13",
    "shares": null,
    "amount": 30000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (에스케이증권주식회사\n(SK Securities Co.,LTD.))",
    "why": "주가 안정을 통한 주주가치 제고",
    "status": "진행 중",
@@ -9709,6 +10486,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -24.82,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261013000297"
   },
   {
@@ -9723,6 +10501,7 @@
    "end": "2027-02-05",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (DB증권\n(\nDB Securities Co., Ltd.))",
    "why": "주가 안정 및 주주가치 제고를 위한 자사주 소각, 임직원 보상",
    "status": "진행 중",
@@ -9828,6 +10607,7 @@
    ],
    "progress_pct": 94.8,
    "price_chg": 81.56,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260805000373"
   },
   {
@@ -9842,6 +10622,7 @@
    "end": "2027-01-15",
    "shares": null,
    "amount": 2000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권(주) \n(SAMSUNG SECURITIES CO.,LTD))",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -9900,6 +10681,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 20.2,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261016000168"
   },
   {
@@ -9914,6 +10696,7 @@
    "end": "2027-04-22",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (신한투자증권)",
    "why": "주가안정 및 주주가치 제고, 소각",
    "status": "진행 중",
@@ -9968,6 +10751,7 @@
    ],
    "progress_pct": 1.3,
    "price_chg": 29.91,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261022000202"
   },
   {
@@ -9982,6 +10766,7 @@
    "end": "2027-06-09",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (유진투자증권)",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -10002,6 +10787,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 12.22,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000206"
   },
   {
@@ -10016,6 +10802,7 @@
    "end": "2027-01-29",
    "shares": null,
    "amount": 60000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (KB증권)",
    "why": "주주가치 제고",
    "status": "진행 중",
@@ -10063,6 +10850,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 2.13,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261026000150"
   },
   {
@@ -10077,6 +10865,7 @@
    "end": "2027-02-13",
    "shares": null,
    "amount": 90000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (KB증권\n(KB Securities Co., Ltd.))",
    "why": "주주가치 제고",
    "status": "진행 중",
@@ -10175,6 +10964,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -0.41,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260729000479"
   },
   {
@@ -10189,6 +10979,7 @@
    "end": "2027-03-02",
    "shares": 230414.0,
    "amount": 500000000.0,
+   "day_limit": 23041.0,
    "how": "코스닥시장 장내 직접 취득",
    "why": "자기주식 취득 및 소각을 통한 주주가치 제고",
    "status": "진행 중",
@@ -10212,6 +11003,22 @@
    ],
    "progress_pct": 24.6,
    "price_chg": 13.33,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 45,
+    "days_total": 58,
+    "base_amt": 10666579,
+    "need_amt": 10366367,
+    "remain_amt": 466486530,
+    "ratio": 0.97,
+    "vol_pct": 7.2,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 61865085,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000148"
   },
@@ -10227,6 +11034,7 @@
    "end": "2027-02-12",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권\n(NH INVESTMENT & SECURITIES CO., LTD.))",
    "why": "주주가치 제고를 위한 소각 목적 취득",
    "status": "진행 중",
@@ -10327,6 +11135,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -17.62,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260812000035"
   },
   {
@@ -10341,6 +11150,7 @@
    "end": "2027-08-18",
    "shares": null,
    "amount": 500000000.0,
+   "day_limit": null,
    "how": "신탁계약 (유안타증권(주)\n(Yuanta Securities Korea Co., Ltd.))",
    "why": "주주가치 제고",
    "status": "진행 중",
@@ -10437,6 +11247,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -4.71,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260819000226"
   },
   {
@@ -10451,6 +11262,7 @@
    "end": "2027-03-15",
    "shares": 927357.0,
    "amount": 3000000000.0,
+   "day_limit": 92735.0,
    "how": "유가증권시장에서의 직접 취득",
    "why": "주주가치 제고",
    "status": "진행 중",
@@ -10465,6 +11277,22 @@
    ],
    "progress_pct": 0.1,
    "price_chg": 2.72,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 54,
+    "days_total": 58,
+    "base_amt": 54202418,
+    "need_amt": 58130464,
+    "remain_amt": 3139045080,
+    "ratio": 1.07,
+    "vol_pct": 9.1,
+    "group": "normal",
+    "full": false,
+    "unseen": true,
+    "limited": false,
+    "limit_amt": 314371650,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000456"
   },
@@ -10480,6 +11308,7 @@
    "end": "2027-02-05",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (신한투자증권\n(SHINHAN SECURITIES CO.,LTD))",
    "why": "주가안정 및 기업가치 제고",
    "status": "진행 중",
@@ -10584,6 +11413,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 2.97,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260805000450"
   },
   {
@@ -10598,6 +11428,7 @@
    "end": "2027-05-27",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (미래에셋증권\n (MIRAE ASSET SECURITIES CO., LTD.))",
    "why": "주가안정 및 주주가치 제고를 위한\n 자기주식 매입 후 소각",
    "status": "진행 중",
@@ -10626,6 +11457,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 8.4,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000432"
   },
   {
@@ -10640,6 +11472,7 @@
    "end": "2027-02-03",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (신한투자증권)",
    "why": "주주가치제고",
    "status": "진행 중",
@@ -10746,6 +11579,7 @@
    ],
    "progress_pct": 11.1,
    "price_chg": 1.69,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260803000487"
   },
   {
@@ -10760,6 +11594,7 @@
    "end": "2027-05-18",
    "shares": null,
    "amount": 42000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (하나증권\n(Hana Securities Co., Ltd))",
    "why": "주주가치 제고 및 임직원 주식 보상",
    "status": "진행 중",
@@ -10794,6 +11629,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 4.09,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000344"
   },
   {
@@ -10808,6 +11644,7 @@
    "end": "2027-01-08",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권 주식회사\n(NH INVESTMENT &SECURITIES CO., LTD.))",
    "why": "주가안정을 통한 주주가치 제고",
    "status": "진행 중",
@@ -10931,6 +11768,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 55.75,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260709000388"
   },
   {
@@ -10945,6 +11783,7 @@
    "end": "2027-11-25",
    "shares": null,
    "amount": 2300000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권(주))",
    "why": "주주가치 제고 및 임직원 주식 보상",
    "status": "진행 중",
@@ -10974,6 +11813,7 @@
    ],
    "progress_pct": 4.6,
    "price_chg": 15.18,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000182"
   },
   {
@@ -10988,6 +11828,7 @@
    "end": "2027-01-26",
    "shares": 5263157.0,
    "amount": 450000000000.0,
+   "day_limit": 526315.0,
    "how": "장내매수",
    "why": "자기주식 취득을 통한 주주환원 및 기업가치 제고",
    "status": "진행 중",
@@ -11037,6 +11878,22 @@
    ],
    "progress_pct": 0.4,
    "price_chg": -2.9,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 23,
+    "days_total": 62,
+    "base_amt": 7096772987,
+    "need_amt": 19052022000,
+    "remain_amt": 438196506000,
+    "ratio": 2.68,
+    "vol_pct": 21.2,
+    "group": "rush",
+    "full": false,
+    "unseen": true,
+    "limited": false,
+    "limit_amt": 43999934000,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027000117"
   },
@@ -11052,6 +11909,7 @@
    "end": "2026-12-23",
    "shares": 204081.0,
    "amount": 999996900.0,
+   "day_limit": 20408.0,
    "how": "장내 직접취득",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -11082,6 +11940,22 @@
    ],
    "progress_pct": 91.8,
    "price_chg": 27.22,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 2,
+    "days_total": 22,
+    "base_amt": 59183490,
+    "need_amt": 53445260,
+    "remain_amt": 106890520,
+    "ratio": 0.9,
+    "vol_pct": 15.6,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 130203040,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000200"
   },
@@ -11097,6 +11971,7 @@
    "end": "2027-03-01",
    "shares": 963391.0,
    "amount": 249999964500.0,
+   "day_limit": 96339.0,
    "how": "유가증권 시장에서 직접 취득",
    "why": "주주가치 제고를 위한 소각",
    "status": "진행 중",
@@ -11121,6 +11996,22 @@
    ],
    "progress_pct": 72.5,
    "price_chg": 4.56,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 44,
+    "days_total": 58,
+    "base_amt": 4542886871,
+    "need_amt": 1646755932,
+    "remain_amt": 72457261000,
+    "ratio": 0.36,
+    "vol_pct": 2.7,
+    "group": "light",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 26348716500,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000223"
   },
@@ -11136,6 +12027,7 @@
    "end": "2027-04-06",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권\n(NH Investment & Securities Co.,Ltd.))",
    "why": "주주가치 제고 및 임직원 스톡옵션 지급",
    "status": "진행 중",
@@ -11201,6 +12093,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -2.55,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261002000123"
   },
   {
@@ -11215,6 +12108,7 @@
    "end": "2027-03-10",
    "shares": 100000.0,
    "amount": 1390000000.0,
+   "day_limit": 10000.0,
    "how": "유가증권시장을 통한 직접 취득",
    "why": "주주가치 제고를 위한 자기주식 취득",
    "status": "진행 중",
@@ -11232,6 +12126,22 @@
    ],
    "progress_pct": 14.1,
    "price_chg": -2.18,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 51,
+    "days_total": 58,
+    "base_amt": 24137931,
+    "need_amt": 23591922,
+    "remain_amt": 1203188000,
+    "ratio": 0.98,
+    "vol_pct": 20.2,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 140000000,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000109"
   },
@@ -11247,6 +12157,7 @@
    "end": "2027-05-10",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (KB증권\n(KB SECURITIES CO.,LTD.))",
    "why": "인재 확보를 위한 임직원 보상 및 주가 안정",
    "status": "진행 중",
@@ -11288,6 +12199,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 28.24,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000195"
   },
   {
@@ -11302,6 +12214,7 @@
    "end": "2027-01-14",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권\n(KOREA INVESTMENT & SECURITIES CO., LTD))",
    "why": "주가 안정 및 주주 가치 증대",
    "status": "진행 중",
@@ -11421,6 +12334,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 44.72,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260715000459"
   },
   {
@@ -11435,6 +12349,7 @@
    "end": "2027-04-19",
    "shares": null,
    "amount": 3500000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권(주)(SAMSUNG SECURITIES CO.,LTD))",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -11491,6 +12406,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 26.53,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261020000276"
   },
   {
@@ -11505,6 +12421,7 @@
    "end": "2027-03-17",
    "shares": 176678.0,
    "amount": 300000000.0,
+   "day_limit": 17667.0,
    "how": "코스닥 시장에서 직접 취득",
    "why": "주주가치 제고를 위한 소각",
    "status": "진행 중",
@@ -11517,6 +12434,22 @@
    ],
    "progress_pct": 0.6,
    "price_chg": 2.16,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 56,
+    "days_total": 58,
+    "base_amt": 5501387,
+    "need_amt": 5661423,
+    "remain_amt": 317039688,
+    "ratio": 1.03,
+    "vol_pct": 14.3,
+    "group": "normal",
+    "full": false,
+    "unseen": true,
+    "limited": false,
+    "limit_amt": 31906602,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000247"
   },
@@ -11532,6 +12465,7 @@
    "end": "2027-01-29",
    "shares": 95785.0,
    "amount": 1000000000.0,
+   "day_limit": 9578.0,
    "how": "장내매수",
    "why": "주주가치 제고를 위한 주식소각",
    "status": "진행 중",
@@ -11548,6 +12482,22 @@
    ],
    "progress_pct": 2.7,
    "price_chg": -5.71,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 26,
+    "days_total": 32,
+    "base_amt": 31070259,
+    "need_amt": 37195133,
+    "remain_amt": 967073460,
+    "ratio": 1.2,
+    "vol_pct": 26.3,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 99419640,
+    "heavy": true
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000311"
   },
@@ -11563,6 +12513,7 @@
    "end": "2027-04-02",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권(KOREA INVESTMENT & SECURITIES CO,LTD))",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -11629,6 +12580,7 @@
    ],
    "progress_pct": 13.5,
    "price_chg": -13.25,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261002000288"
   },
   {
@@ -11643,6 +12595,7 @@
    "end": "2027-02-11",
    "shares": null,
    "amount": 20000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권(SAMSUNG SECURITIES Co.,Ltd.))",
    "why": "주주가치 제고 및 임직원 주식 보상 재원 확보",
    "status": "진행 중",
@@ -11682,6 +12635,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 52.2,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000271"
   },
   {
@@ -11696,6 +12650,7 @@
    "end": "2027-02-03",
    "shares": 272585.0,
    "amount": 5249987100.0,
+   "day_limit": 27258.0,
    "how": "유가증권시장을 통한 장내매수",
    "why": "자기주식 취득 및 소각을 통한 주주가치 제고",
    "status": "진행 중",
@@ -11740,6 +12695,22 @@
    ],
    "progress_pct": 60.2,
    "price_chg": -6.65,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 29,
+    "days_total": 63,
+    "base_amt": 83982140,
+    "need_amt": 72538517,
+    "remain_amt": 2103616980,
+    "ratio": 0.86,
+    "vol_pct": 6.7,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 529077780,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261103000166"
   },
@@ -11755,6 +12726,7 @@
    "end": "2027-01-25",
    "shares": 2085070.0,
    "amount": 250000000000.0,
+   "day_limit": 208507.0,
    "how": "유가증권시장을 통한 장내매수",
    "why": "주주환원 및 기업가치 제고",
    "status": "진행 중",
@@ -11806,6 +12778,22 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -5.64,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 22,
+    "days_total": 63,
+    "base_amt": 3667075492,
+    "need_amt": 10501170727,
+    "remain_amt": 231025756000,
+    "ratio": 2.86,
+    "vol_pct": 9.3,
+    "group": "rush",
+    "full": false,
+    "unseen": true,
+    "limited": false,
+    "limit_amt": 23102575600,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261023000244"
   },
@@ -11821,6 +12809,7 @@
    "end": "2027-02-23",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권 주식회사\n(Samsung Securities Co., Ltd))",
    "why": "주주가치 제고 및\n임직원 주식 보상",
    "status": "진행 중",
@@ -11852,6 +12841,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 25.6,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000204"
   },
   {
@@ -11866,6 +12856,7 @@
    "end": "2027-02-23",
    "shares": 128634.0,
    "amount": 1645228860.0,
+   "day_limit": 12863.0,
    "how": "장내 직접취득",
    "why": "주주가치 제고 및 임직원 보상",
    "status": "진행 중",
@@ -11896,6 +12887,22 @@
    ],
    "progress_pct": 28.7,
    "price_chg": 30.08,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 41,
+    "days_total": 61,
+    "base_amt": 35216193,
+    "need_amt": 37362380,
+    "remain_amt": 1531857600,
+    "ratio": 1.06,
+    "vol_pct": 1.8,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 214812100,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000313"
   },
@@ -11911,6 +12918,7 @@
    "end": "2027-02-05",
    "shares": 385357.0,
    "amount": 2000002830.0,
+   "day_limit": 140192.0,
    "how": "코스닥시장을 통한 장내 직접취득",
    "why": "주주가치 제고 및 임직원 주식 보상",
    "status": "진행 중",
@@ -11947,6 +12955,22 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 107.56,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 31,
+    "days_total": 57,
+    "base_amt": 94784301,
+    "need_amt": 174280811,
+    "remain_amt": 5402705140,
+    "ratio": 1.84,
+    "vol_pct": 0.4,
+    "group": "rush",
+    "full": false,
+    "unseen": true,
+    "limited": false,
+    "limit_amt": 1965491840,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000145"
   },
@@ -11962,6 +12986,7 @@
    "end": "2027-02-23",
    "shares": 139707.0,
    "amount": 2327518620.0,
+   "day_limit": 26875.0,
    "how": "코스닥시장내 직접 매수 (직접 취득)",
    "why": "자기주식 취득을 통한 주주가치 제고 및\n임직원 보상",
    "status": "진행 중",
@@ -11992,6 +13017,22 @@
    ],
    "progress_pct": 47.3,
    "price_chg": 25.22,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 41,
+    "days_total": 61,
+    "base_amt": 50042589,
+    "need_amt": 39229277,
+    "remain_amt": 1608400350,
+    "ratio": 0.78,
+    "vol_pct": 0.4,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 587218750,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000385"
   },
@@ -12007,6 +13048,7 @@
    "end": "2027-02-25",
    "shares": null,
    "amount": 16000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (신한투자증권\n\n(Shinhan Securities Co., Ltd.))",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -12036,6 +13078,7 @@
    ],
    "progress_pct": 0.7,
    "price_chg": 47.16,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000283"
   },
   {
@@ -12050,6 +13093,7 @@
    "end": "2026-12-25",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (대신증권)",
    "why": "주주가치 제고 및 종업원 복리 증진",
    "status": "진행 중",
@@ -12182,6 +13226,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 274.03,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260626000389"
   },
   {
@@ -12196,6 +13241,7 @@
    "end": "2027-05-24",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권 (NH INVESTMENT &\nSECURITIES CO.,LTD.))",
    "why": "주가안정 및 주주가치제고",
    "status": "진행 중",
@@ -12226,6 +13272,7 @@
    ],
    "progress_pct": 9.9,
    "price_chg": 55.86,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000415"
   },
   {
@@ -12240,6 +13287,7 @@
    "end": "2027-06-14",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (KB증권(주)\n(KB Securities co., Ltd.))",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -12256,6 +13304,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 30.79,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000089"
   },
   {
@@ -12270,6 +13319,7 @@
    "end": "2027-01-22",
    "shares": null,
    "amount": 150000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권(Korea Investment & Securities Co.,Ltd.))",
    "why": "자기주식 취득을 통한 주주환원과기업가치 제고",
    "status": "진행 중",
@@ -12383,6 +13433,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -4.85,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260724000359"
   },
   {
@@ -12397,6 +13448,7 @@
    "end": "2027-02-15",
    "shares": null,
    "amount": 10000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권\n\n(Korea Investment & Securities Co., Ltd.))",
    "why": "주주가치 제고",
    "status": "진행 중",
@@ -12434,6 +13486,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 12.76,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000213"
   },
   {
@@ -12448,6 +13501,7 @@
    "end": "2027-06-04",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권\n(NH INVESTMENT&SECURITIES CO,.LTD))",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -12471,6 +13525,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 3.5,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000115"
   },
   {
@@ -12485,6 +13540,7 @@
    "end": "2027-02-01",
    "shares": null,
    "amount": 12000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권(주)\n(NH INVESTMENT & SECURITIES CO.,LTD))",
    "why": "주주가치 제고",
    "status": "진행 중",
@@ -12593,6 +13649,7 @@
    ],
    "progress_pct": 1.2,
    "price_chg": 6.68,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260731000491"
   },
   {
@@ -12607,6 +13664,7 @@
    "end": "2027-02-26",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권\n(Korea Investment & Securities Co., Ltd))",
    "why": "주주가치 제고 및 임직원 보상",
    "status": "진행 중",
@@ -12648,6 +13706,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 5.3,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109000391"
   },
   {
@@ -12662,6 +13721,7 @@
    "end": "2027-03-08",
    "shares": 60000.0,
    "amount": 264900000.0,
+   "day_limit": 6000.0,
    "how": "유가증권시장을 통한 장내 매수",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -12681,6 +13741,22 @@
    ],
    "progress_pct": 38.3,
    "price_chg": 11.53,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 49,
+    "days_total": 58,
+    "base_amt": 5213793,
+    "need_amt": 3806846,
+    "remain_amt": 186535440,
+    "ratio": 0.73,
+    "vol_pct": 3.9,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 30240000,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000228"
   },
@@ -12696,6 +13772,7 @@
    "end": "2027-06-16",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (KB증권)",
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -12710,6 +13787,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 7.94,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000451"
   },
   {
@@ -12724,6 +13802,7 @@
    "end": "2027-06-16",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권)",
    "why": "주가 안정과 주주가치 제고 및 임직원 주식상여 재원 마련",
    "status": "진행 중",
@@ -12738,6 +13817,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 4.05,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000192"
   },
   {
@@ -12752,6 +13832,7 @@
    "end": "2027-02-25",
    "shares": 83822.0,
    "amount": 1000000000.0,
+   "day_limit": 179163.0,
    "how": "코스닥 시장을 통한 장내매수",
    "why": "임직원 성과보상 재원 마련",
    "status": "진행 중",
@@ -12780,6 +13861,22 @@
    ],
    "progress_pct": 46.0,
    "price_chg": 28.52,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 43,
+    "days_total": 61,
+    "base_amt": 19567628,
+    "need_amt": 14995382,
+    "remain_amt": 644801440,
+    "ratio": 0.77,
+    "vol_pct": 0.3,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 2551281120,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000442"
   },
@@ -12795,6 +13892,7 @@
    "end": "2027-03-17",
    "shares": 100000.0,
    "amount": 22400000000.0,
+   "day_limit": 39696.0,
    "how": "장내 매수",
    "why": "임원 이연성과급 지급 및\n임직원 주식 보상 재원 마련",
    "status": "진행 중",
@@ -12807,6 +13905,22 @@
    ],
    "progress_pct": 1.4,
    "price_chg": 6.33,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 56,
+    "days_total": 58,
+    "base_amt": 430172414,
+    "need_amt": 439298214,
+    "remain_amt": 24600700000,
+    "ratio": 1.02,
+    "vol_pct": 1.0,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 9904152000,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000343"
   },
@@ -12822,6 +13936,7 @@
    "end": "2027-01-15",
    "shares": 17000.0,
    "amount": 2176000000.0,
+   "day_limit": 1700.0,
    "how": "유가증권시장을 통한 장내매수",
    "why": "주식가격의 안정 및 주주가치 제고",
    "status": "진행 중",
@@ -12880,6 +13995,22 @@
    ],
    "progress_pct": 73.2,
    "price_chg": 4.37,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 16,
+    "days_total": 64,
+    "base_amt": 35673438,
+    "need_amt": 38258712,
+    "remain_amt": 612139400,
+    "ratio": 1.07,
+    "vol_pct": 22.7,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 228310000,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261015000250"
   },
@@ -12895,6 +14026,7 @@
    "end": "2027-01-28",
    "shares": 15748.0,
    "amount": 1999996000.0,
+   "day_limit": 1574.0,
    "how": "유가증권시장을 통한 장내 매수",
    "why": "주식가격의 안정",
    "status": "진행 중",
@@ -12943,6 +14075,22 @@
    ],
    "progress_pct": 78.7,
    "price_chg": 6.42,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 25,
+    "days_total": 63,
+    "base_amt": 34295644,
+    "need_amt": 18434192,
+    "remain_amt": 460854800,
+    "ratio": 0.54,
+    "vol_pct": 4.1,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 215952800,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028000289"
   },
@@ -12958,6 +14106,7 @@
    "end": "2026-12-29",
    "shares": null,
    "amount": 500000000.0,
+   "day_limit": null,
    "how": "신탁계약 (대신증권(Daishin Securities Co., Ltd.))",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -13088,6 +14237,7 @@
    ],
    "progress_pct": 101.0,
    "price_chg": -22.24,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260629000448"
   },
   {
@@ -13102,6 +14252,7 @@
    "end": "2027-02-05",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권\n(NH INVESTMENT &\nSECURITIES CO.,LTD.))",
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
@@ -13206,6 +14357,7 @@
    ],
    "progress_pct": 27.7,
    "price_chg": 70.23,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260806000214"
   },
   {
@@ -13220,6 +14372,7 @@
    "end": "2027-03-09",
    "shares": 8000.0,
    "amount": 232800000.0,
+   "day_limit": 800.0,
    "how": "유가증권시장을 통한 매수",
    "why": "소각 및 우리사주조합 양도",
    "status": "진행 중",
@@ -13238,6 +14391,22 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -0.16,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 50,
+    "days_total": 58,
+    "base_amt": 4206897,
+    "need_amt": 4880000,
+    "remain_amt": 244000000,
+    "ratio": 1.16,
+    "vol_pct": 25.1,
+    "group": "normal",
+    "full": false,
+    "unseen": true,
+    "limited": false,
+    "limit_amt": 24400000,
+    "heavy": true
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000147"
   },
@@ -13253,6 +14422,7 @@
    "end": "2027-02-26",
    "shares": 195000.0,
    "amount": 37654500000.0,
+   "day_limit": 70734.0,
    "how": "유가증권시장을 통한 장내 매수",
    "why": "임직원 주식보상",
    "status": "진행 중",
@@ -13279,6 +14449,22 @@
    ],
    "progress_pct": 26.3,
    "price_chg": 44.03,
+   "pace": {
+    "as_of": "2026-12-21",
+    "days_left": 44,
+    "days_total": 60,
+    "base_amt": 942500000,
+    "need_amt": 946764318,
+    "remain_amt": 41657630000,
+    "ratio": 1.0,
+    "vol_pct": 0.6,
+    "group": "normal",
+    "full": false,
+    "unseen": false,
+    "limited": false,
+    "limit_amt": 20512860000,
+    "heavy": false
+   },
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001039"
   },
@@ -13294,6 +14480,7 @@
    "end": "2027-06-11",
    "shares": null,
    "amount": 20000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권\n(SAMSUNG SECURITIES CO.,LTD))",
    "why": "주가안정을 통한 주주가치 제고",
    "status": "진행 중",
@@ -13312,6 +14499,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 6.08,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000130"
   },
   {
@@ -13326,6 +14514,7 @@
    "end": "2027-03-14",
    "shares": 5598.0,
    "amount": 256948200.0,
+   "day_limit": 135839.0,
    "how": "장외취득",
    "why": "기지급된 장기성과 주식 \n지급취소에따른 자기주식 취득",
    "status": "진행 중",
@@ -13341,6 +14530,7 @@
    ],
    "progress_pct": 34.5,
    "price_chg": 1.42,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000497"
   },
@@ -13356,6 +14546,7 @@
    "end": "2027-01-08",
    "shares": 500000.0,
    "amount": 0.0,
+   "day_limit": null,
    "how": "무상수증",
    "why": "취득완료 후 전량 소각 목적",
    "status": "시작 전",
@@ -13365,7 +14556,33 @@
    "other_corp_net": null,
    "price_chg": null,
    "shares_est": null,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000168"
+  },
+  {
+   "corp_code": "00120872",
+   "name": "MH머트리얼즈",
+   "code": "001080",
+   "market": "KOSPI",
+   "kind": "direct",
+   "rcept_no": "20261222000335",
+   "decided": "2026-12-22",
+   "start": "2026-12-23",
+   "end": "2027-03-22",
+   "shares": 996015.0,
+   "amount": 5000000000.0,
+   "day_limit": 99601.0,
+   "how": "유가증권시장을 통한 장내 매수",
+   "why": "주주가치 제고를 위한 자기주식 취득",
+   "status": "시작 전",
+   "cap_pct": null,
+   "time_pct": null,
+   "progress_pct": null,
+   "other_corp_net": null,
+   "price_chg": null,
+   "shares_est": null,
+   "pace": null,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000335"
   },
   {
    "corp_code": "00137809",
@@ -13379,6 +14596,7 @@
    "end": "2026-10-23",
    "shares": 285307.0,
    "amount": 2000000000.0,
+   "day_limit": 12148.0,
    "how": "유가증권시장을 통한 장내 매수",
    "why": "자기주식 취득을 통한 주주가치  제고",
    "status": "완료",
@@ -13418,6 +14636,7 @@
    ],
    "progress_pct": 41.3,
    "price_chg": -59.62,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260813001678"
   },
@@ -13433,6 +14652,7 @@
    "end": "2026-09-10",
    "shares": 2408000.0,
    "amount": 12040000000.0,
+   "day_limit": null,
    "how": "공개매수",
    "why": "주가 안정 및 주주가치 제고",
    "status": "완료",
@@ -13461,6 +14681,7 @@
    ],
    "progress_pct": 3.2,
    "price_chg": 1.63,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003415"
   },
@@ -13476,6 +14697,7 @@
    "end": "2026-11-03",
    "shares": 4545454.0,
    "amount": 449999946000.0,
+   "day_limit": null,
    "how": "공개매수",
    "why": "자기주식 취득 및 소각을 통한 \n주주가치 제고",
    "status": "완료",
@@ -13500,6 +14722,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 1.35,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261014000434"
   },
@@ -13515,6 +14738,7 @@
    "end": "2026-11-30",
    "shares": 371747.0,
    "amount": 999999430.0,
+   "day_limit": 37174.0,
    "how": "코스닥시장을 통한 장내 직접취득",
    "why": "주가 안정을 통한 주주가치 제고",
    "status": "완료",
@@ -13546,6 +14770,7 @@
    ],
    "progress_pct": 85.2,
    "price_chg": -62.1,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260831001391"
   },
@@ -13561,6 +14786,7 @@
    "end": "2027-02-12",
    "shares": 218579.0,
    "amount": 1999997850.0,
+   "day_limit": 21857.0,
    "how": "유가증권 시장을 통한 직접 취득",
    "why": "주식가격 안정 및 주주가치 제고",
    "status": "완료",
@@ -13597,6 +14823,7 @@
    ],
    "progress_pct": 90.7,
    "price_chg": -31.97,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000285"
   },
@@ -13612,6 +14839,7 @@
    "end": "2026-10-27",
    "shares": 3896104.0,
    "amount": 15000000400.0,
+   "day_limit": null,
    "how": "공개매수",
    "why": "기업가치 제고 및 주주권익 보호",
    "status": "완료",
@@ -13635,6 +14863,7 @@
    ],
    "progress_pct": 0.2,
    "price_chg": -12.2,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261007000430"
   },
@@ -13650,6 +14879,7 @@
    "end": "2026-10-08",
    "shares": 804829.0,
    "amount": 2000000065.0,
+   "day_limit": 72835.0,
    "how": "코스닥시장을 통한 장내 직접취득",
    "why": "주가 안정 및 주주가치 제고",
    "status": "완료",
@@ -13721,6 +14951,7 @@
    ],
    "progress_pct": 8.5,
    "price_chg": -3.62,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260708000520"
   },
@@ -13736,6 +14967,7 @@
    "end": "2026-12-28",
    "shares": 313479.0,
    "amount": 1000000000.0,
+   "day_limit": 31347.0,
    "how": "코스닥시장을 통한 장내 직접 취득",
    "why": "주가 안정 및 주주가치 제고",
    "status": "완료",
@@ -13804,6 +15036,7 @@
    ],
    "progress_pct": 37.2,
    "price_chg": -49.61,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260928000182"
   },
@@ -13819,6 +15052,7 @@
    "end": "2026-12-22",
    "shares": 1970000.0,
    "amount": 19759100000.0,
+   "day_limit": 197000.0,
    "how": "유가증권시장을 통한 장내매수",
    "why": "주가 안정 및 주주가치 제고",
    "status": "완료",
@@ -13889,6 +15123,7 @@
    ],
    "progress_pct": 92.4,
    "price_chg": -9.45,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260922000457"
   },
@@ -13904,6 +15139,7 @@
    "end": "2026-12-01",
    "shares": 521739.0,
    "amount": 1199999700.0,
+   "day_limit": 52173.0,
    "how": "유가증권시장을 통한 장내 매수",
    "why": "주식가격의 안정 및 주주가치 제고",
    "status": "완료",
@@ -13975,6 +15211,7 @@
    ],
    "progress_pct": 52.6,
    "price_chg": -9.09,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260901000130"
   },
@@ -13990,6 +15227,7 @@
    "end": "2026-10-01",
    "shares": 961538.0,
    "amount": 2000000000.0,
+   "day_limit": 96153.0,
    "how": "코스닥 시장을 통한 장내 직접취득",
    "why": "주가안정 및 주주가치 제고",
    "status": "완료",
@@ -14062,6 +15300,7 @@
    ],
    "progress_pct": 98.0,
    "price_chg": 48.59,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260701000529"
   },
@@ -14077,6 +15316,7 @@
    "end": "2026-10-19",
    "shares": 1404494.0,
    "amount": 10000000000.0,
+   "day_limit": 140449.0,
    "how": "장내 직접취득",
    "why": "기업가치 제고를 위한 주주환원 목적",
    "status": "완료",
@@ -14147,6 +15387,7 @@
    ],
    "progress_pct": 99.7,
    "price_chg": -1.57,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260720000090"
   },
@@ -14162,6 +15403,7 @@
    "end": "2026-09-10",
    "shares": 207612.0,
    "amount": 300000000.0,
+   "day_limit": 20761.0,
    "how": "코스닥시장을 통한 장내 직접 취득",
    "why": "주주가치 제고 및 주가안정",
    "status": "완료",
@@ -14195,6 +15437,7 @@
    ],
    "progress_pct": 86.7,
    "price_chg": -70.62,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260727000184"
   },
@@ -14210,6 +15453,7 @@
    "end": "2026-10-21",
    "shares": 2176278.0,
    "amount": 2000000000.0,
+   "day_limit": 217627.0,
    "how": "코스닥시장을 통한 장내 직접취득",
    "why": "주가안정 및 주주가치 제고",
    "status": "완료",
@@ -14266,6 +15510,7 @@
    ],
    "progress_pct": 366.9,
    "price_chg": -40.43,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260721001086"
   },
@@ -14281,6 +15526,7 @@
    "end": "2026-11-15",
    "shares": 100000.0,
    "amount": 504000000.0,
+   "day_limit": 10000.0,
    "how": "코스닥 증권시장을 통한 장내매수",
    "why": "주주가치 제고 목적으로 자기주식취득 후 소각 예정임.",
    "status": "완료",
@@ -14330,6 +15576,7 @@
    ],
    "progress_pct": 104.1,
    "price_chg": -52.77,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260910000446"
   },
@@ -14345,6 +15592,7 @@
    "end": "2026-11-13",
    "shares": 864304.0,
    "amount": 1000000000.0,
+   "day_limit": 86430.0,
    "how": "코스닥 시장을 통한 장내 직접취득",
    "why": "주식가격의 안정 및 주주가치 제고",
    "status": "완료",
@@ -14416,6 +15664,7 @@
    ],
    "progress_pct": 90.7,
    "price_chg": 4.08,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260813000189"
   },
@@ -14431,6 +15680,7 @@
    "end": "2026-12-10",
    "shares": 350000.0,
    "amount": 654850000.0,
+   "day_limit": 35000.0,
    "how": "코스닥시장에서의 장내 매수",
    "why": "주가 안정 및 주주가치 제고",
    "status": "완료",
@@ -14502,6 +15752,7 @@
    ],
    "progress_pct": 96.3,
    "price_chg": -21.35,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260910000116"
   },
@@ -14517,6 +15768,7 @@
    "end": "2026-11-04",
    "shares": 1265823.0,
    "amount": 10000001700.0,
+   "day_limit": 126582.0,
    "how": "코스닥시장을 통한 장내 직접 취득",
    "why": "주가안정 도모 및 주주가치 제고",
    "status": "완료",
@@ -14588,6 +15840,7 @@
    ],
    "progress_pct": 62.1,
    "price_chg": 41.32,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260804000111"
   },
@@ -14603,6 +15856,7 @@
    "end": "2026-10-08",
    "shares": 778816.0,
    "amount": 1000000000.0,
+   "day_limit": 77881.0,
    "how": "코스닥시장을 통한 장내 직접 취득",
    "why": "주가안정 및 주주가치 제고",
    "status": "완료",
@@ -14674,6 +15928,7 @@
    ],
    "progress_pct": 70.3,
    "price_chg": 2.34,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260708000159"
   },
@@ -14689,6 +15944,7 @@
    "end": "2026-10-23",
    "shares": null,
    "amount": 1500000000.0,
+   "day_limit": null,
    "how": "신탁계약 (KB증권 주식회사)",
    "why": "자기주식 취득 및 소각을 통한 주주가치 제고",
    "status": "기간 종료",
@@ -14761,6 +16017,7 @@
    ],
    "progress_pct": 0.2,
    "price_chg": 14.78,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260723000235"
   },
   {
@@ -14775,6 +16032,7 @@
    "end": "2026-09-30",
    "shares": 445765.0,
    "amount": 3000000000.0,
+   "day_limit": 44576.0,
    "how": "코스닥 시장 장내 직접취득",
    "why": "주주가치 제고",
    "status": "완료",
@@ -14847,6 +16105,7 @@
    ],
    "progress_pct": 91.1,
    "price_chg": 3.63,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260630001092"
   },
@@ -14862,6 +16121,7 @@
    "end": "2026-10-19",
    "shares": 400000.0,
    "amount": 888000000.0,
+   "day_limit": 40000.0,
    "how": "유가증권시장을 통한 장내매수",
    "why": "주가안정 및 주주가치제고",
    "status": "완료",
@@ -14933,6 +16193,7 @@
    ],
    "progress_pct": 85.8,
    "price_chg": -0.26,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260716000169"
   },
@@ -14948,6 +16209,7 @@
    "end": "2026-11-12",
    "shares": 1016949.0,
    "amount": 14999997750.0,
+   "day_limit": 101694.0,
    "how": "코스닥시장을 통한 장내 직접취득",
    "why": "자기주식 취득을 통한 \n주주가치 제고",
    "status": "완료",
@@ -15018,6 +16280,7 @@
    ],
    "progress_pct": 118.3,
    "price_chg": -26.76,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260813001171"
   },
@@ -15033,6 +16296,7 @@
    "end": "2026-12-29",
    "shares": 372439.0,
    "amount": 999998715.0,
+   "day_limit": 37243.0,
    "how": "코스닥시장을 통한 장내 직접취득",
    "why": "주가안정 및 주주가치 제고 (취득 후 소각)",
    "status": "완료",
@@ -15100,6 +16364,7 @@
    ],
    "progress_pct": 93.8,
    "price_chg": 2.08,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260929000135"
   },
@@ -15115,6 +16380,7 @@
    "end": "2026-10-22",
    "shares": 629327.0,
    "amount": 10000006030.0,
+   "day_limit": 62932.0,
    "how": "유가증권시장을 통한 장내 매수",
    "why": "주주가치 제고를 목적으로한\n자기주식 취득 및 소각",
    "status": "완료",
@@ -15145,6 +16411,7 @@
    ],
    "progress_pct": 94.8,
    "price_chg": 5.7,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260918000068"
   },
@@ -15160,6 +16427,7 @@
    "end": "2026-12-05",
    "shares": 179856.0,
    "amount": 500000000.0,
+   "day_limit": 17985.0,
    "how": "코스닥시장을 통한 장내 직접취득",
    "why": "주가 안정화 및 주주가치 제고",
    "status": "완료",
@@ -15191,6 +16459,7 @@
    ],
    "progress_pct": 88.7,
    "price_chg": 0.17,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261105000197"
   },
@@ -15206,6 +16475,7 @@
    "end": "2026-11-19",
    "shares": 322580.0,
    "amount": 3000000000.0,
+   "day_limit": 32258.0,
    "how": "장내 직접취득",
    "why": "주식가격 안정 및 주주가치 제고",
    "status": "완료",
@@ -15239,6 +16509,7 @@
    ],
    "progress_pct": 96.2,
    "price_chg": -12.42,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261019000160"
   },
@@ -15254,6 +16525,7 @@
    "end": "2026-10-30",
    "shares": 4226542.0,
    "amount": 50000000000.0,
+   "day_limit": 422654.0,
    "how": "유가증권시장을 통한 장내 매수",
    "why": "자기주식 취득 및 소각을 통한 주주가치 제고",
    "status": "완료",
@@ -15319,6 +16591,7 @@
    ],
    "progress_pct": 96.3,
    "price_chg": -9.76,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260807000241"
   },
@@ -15334,6 +16607,7 @@
    "end": "2026-09-15",
    "shares": 222000.0,
    "amount": 1998000000.0,
+   "day_limit": 22200.0,
    "how": "증권시장 장내 직접 취득",
    "why": "주가 안정 및 주주가치 제고",
    "status": "완료",
@@ -15388,6 +16662,7 @@
    ],
    "progress_pct": 103.0,
    "price_chg": 0.45,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260713000105"
   },
@@ -15403,6 +16678,7 @@
    "end": "2026-10-23",
    "shares": 1156069.0,
    "amount": 1000000000.0,
+   "day_limit": 115606.0,
    "how": "코스닥시장을 통한 장내매수",
    "why": "자기주식 취득 및 소각을 통한 주주가치 제고",
    "status": "완료",
@@ -15473,6 +16749,7 @@
    ],
    "progress_pct": 63.5,
    "price_chg": 27.0,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260723000657"
   },
@@ -15488,6 +16765,7 @@
    "end": "2026-12-29",
    "shares": 477238.0,
    "amount": 801761310.0,
+   "day_limit": 47723.0,
    "how": "장내취득",
    "why": "주주가치 제고",
    "status": "완료",
@@ -15555,6 +16833,7 @@
    ],
    "progress_pct": 93.5,
    "price_chg": 2.92,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260929000352"
   },
@@ -15570,6 +16849,7 @@
    "end": "2026-09-23",
    "shares": 1742919.0,
    "amount": 4000000000.0,
+   "day_limit": 174291.0,
    "how": "코스닥시장을 통한 장내 직접취득",
    "why": "주주가치 제고 및 임직원 주식보상",
    "status": "완료",
@@ -15642,6 +16922,7 @@
    ],
    "progress_pct": 196.1,
    "price_chg": 24.79,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260625000376"
   },
@@ -15657,6 +16938,7 @@
    "end": "2026-12-30",
    "shares": 714797.0,
    "amount": 1000001003.0,
+   "day_limit": 71479.0,
    "how": "코스닥시장을 통한 장내 직접 취득",
    "why": "주주안정 및 주주가치 제고",
    "status": "완료",
@@ -15723,6 +17005,7 @@
    ],
    "progress_pct": 70.0,
    "price_chg": 77.85,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260930000163"
   },
@@ -15738,6 +17021,7 @@
    "end": "2027-01-28",
    "shares": 14920000.0,
    "amount": 20007720000000.0,
+   "day_limit": 1492000.0,
    "how": "장내매수",
    "why": "주주가치 제고 및 임직원 주식 보상",
    "status": "완료",
@@ -15786,6 +17070,7 @@
    ],
    "progress_pct": 107.4,
    "price_chg": -17.31,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028000014"
   },
@@ -15801,6 +17086,7 @@
    "end": "2026-10-08",
    "shares": 1081081.0,
    "amount": 1000000000.0,
+   "day_limit": 108108.0,
    "how": "유가증권시장을 통한 장내매수",
    "why": "주가 안정 및 주주가치 제고",
    "status": "완료",
@@ -15871,6 +17157,7 @@
    ],
    "progress_pct": 90.3,
    "price_chg": 20.96,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260709000166"
   },
@@ -15886,6 +17173,7 @@
    "end": "2026-12-09",
    "shares": 1212121.0,
    "amount": 1000000000.0,
+   "day_limit": 121212.0,
    "how": "코스닥 시장을 통한 장내직접 취득",
    "why": "주주환원강화 및 주주가치 제고",
    "status": "완료",
@@ -15957,6 +17245,7 @@
    ],
    "progress_pct": 90.3,
    "price_chg": 7.26,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260909000412"
   },
@@ -15972,6 +17261,7 @@
    "end": "2027-01-28",
    "shares": 2585316.0,
    "amount": 2500000572.0,
+   "day_limit": 258531.0,
    "how": "장내매수",
    "why": "주식 소각 또는 종업원에 대한 상여금 지급 등",
    "status": "완료",
@@ -16020,6 +17310,7 @@
    ],
    "progress_pct": 70.3,
    "price_chg": -2.54,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028000248"
   },
@@ -16035,6 +17326,7 @@
    "end": "2026-12-22",
    "shares": 2071346.0,
    "amount": 360000000000.0,
+   "day_limit": 207134.0,
    "how": "장내매수",
    "why": "주주가치제고 및 주식소각",
    "status": "완료",
@@ -16105,6 +17397,7 @@
    ],
    "progress_pct": 96.9,
    "price_chg": -9.13,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260922000256"
   },
@@ -16120,6 +17413,7 @@
    "end": "2026-11-09",
    "shares": 315457.0,
    "amount": 5999992140.0,
+   "day_limit": 31545.0,
    "how": "장내 직접취득",
    "why": "주가 안정 및 주주가치 제고를 위한 취득 및 소각",
    "status": "완료",
@@ -16191,6 +17485,7 @@
    ],
    "progress_pct": 90.7,
    "price_chg": -17.66,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260807000704"
   },
@@ -16206,6 +17501,7 @@
    "end": "2026-10-20",
    "shares": 400000.0,
    "amount": 398400000.0,
+   "day_limit": 40000.0,
    "how": "코스닥시장을 통한 장내매수",
    "why": "자기주식 취득 및 소각을 통한 주주가치 제고",
    "status": "완료",
@@ -16277,6 +17573,7 @@
    ],
    "progress_pct": 103.1,
    "price_chg": 3.15,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260720000152"
   },
@@ -16292,6 +17589,7 @@
    "end": "2026-10-23",
    "shares": 1545595.0,
    "amount": 30000000000.0,
+   "day_limit": 154559.0,
    "how": "유가증권시장을 통한 직접 취득",
    "why": "주주가치 제고를 위한 \n자기주식 취득 및 소각",
    "status": "완료",
@@ -16363,65 +17661,9 @@
    ],
    "progress_pct": 77.0,
    "price_chg": 5.3,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260723000604"
-  },
-  {
-   "corp_code": "00120872",
-   "name": "MH머트리얼즈",
-   "code": "001080",
-   "market": "KOSPI",
-   "kind": "direct",
-   "rcept_no": "20261105000062",
-   "decided": "2026-11-05",
-   "start": "2026-11-06",
-   "end": "2027-02-05",
-   "shares": 776196.0,
-   "amount": 3000000000.0,
-   "how": "유가증권시장을 통한 장내 매수",
-   "why": "주주가치 제고를 위한 자기주식 취득",
-   "status": "완료",
-   "cap_pct": 1.7,
-   "time_pct": 51,
-   "other_corp_net": 259116,
-   "other_corp_curve": [
-    9790,
-    39129,
-    49255,
-    72826,
-    80791,
-    99367,
-    118982,
-    140330,
-    160092,
-    180321,
-    199400,
-    219504,
-    235204,
-    258206,
-    271471,
-    269857,
-    279658,
-    284153,
-    294825,
-    302550,
-    298229,
-    291529,
-    302744,
-    303078,
-    259378,
-    253805,
-    260108,
-    273736,
-    279416,
-    274916,
-    268316,
-    259116
-   ],
-   "progress_pct": 33.4,
-   "price_chg": 17.11,
-   "shares_est": null,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261105000062"
   },
   {
    "corp_code": "00144012",
@@ -16435,6 +17677,7 @@
    "end": "2026-12-30",
    "shares": 196464.0,
    "amount": 1000001760.0,
+   "day_limit": 19646.0,
    "how": "코스닥 시장을 통한 직접 취득",
    "why": "임직원 주식보상",
    "status": "완료",
@@ -16499,6 +17742,7 @@
    ],
    "progress_pct": 95.4,
    "price_chg": 4.84,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261002000326"
   },
@@ -16514,6 +17758,7 @@
    "end": "2026-11-30",
    "shares": 419463.0,
    "amount": 500000000.0,
+   "day_limit": 52021.0,
    "how": "유가증권시장을 통한 장내 매수",
    "why": "주가 안정 및 주주가치 제고",
    "status": "완료",
@@ -16545,6 +17790,7 @@
    ],
    "progress_pct": 95.9,
    "price_chg": 10.78,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030000418"
   },
@@ -16560,6 +17806,7 @@
    "end": "2027-01-22",
    "shares": 150000.0,
    "amount": 329250000.0,
+   "day_limit": 15000.0,
    "how": "유가증권시장을 통한\n장내 직접취득",
    "why": "주가 안정 및 주주가치 제고",
    "status": "완료",
@@ -16611,6 +17858,7 @@
    ],
    "progress_pct": 112.0,
    "price_chg": -23.45,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261022000102"
   },
@@ -16626,6 +17874,7 @@
    "end": "2026-11-21",
    "shares": 53285968.0,
    "amount": 14999999992000.0,
+   "day_limit": 7321653.0,
    "how": "유가증권시장을 통한 장내 매수",
    "why": "임직원 주식보상",
    "status": "완료",
@@ -16697,6 +17946,7 @@
    ],
    "progress_pct": 104.3,
    "price_chg": -35.74,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260821000616"
   },
@@ -16712,6 +17962,7 @@
    "end": "2026-09-29",
    "shares": 1291990.0,
    "amount": 5000000000.0,
+   "day_limit": 129199.0,
    "how": "유가증권시장을 통한 장내 매수",
    "why": "임직원 등의 성과보상 재원 목적 취득",
    "status": "완료",
@@ -16784,6 +18035,7 @@
    ],
    "progress_pct": 81.9,
    "price_chg": 19.77,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260629000456"
   },
@@ -16799,6 +18051,7 @@
    "end": "2027-01-28",
    "shares": 300000.0,
    "amount": 4254000000.0,
+   "day_limit": 30000.0,
    "how": "코스닥 시장을 통한 장내매수",
    "why": "주주환원정책 이행 및 주주가치 제고",
    "status": "완료",
@@ -16847,6 +18100,7 @@
    ],
    "progress_pct": 92.8,
    "price_chg": -3.77,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028000226"
   },
@@ -16862,6 +18116,7 @@
    "end": "2027-02-17",
    "shares": 268000.0,
    "amount": 1003660000.0,
+   "day_limit": 26800.0,
    "how": "코스닥시장을 통한 직접 취득",
    "why": "주가안정 및 주주가치제고",
    "status": "완료",
@@ -16889,6 +18144,7 @@
    ],
    "progress_pct": 76.1,
    "price_chg": 34.11,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000742"
   },
@@ -16904,6 +18160,7 @@
    "end": "2027-02-05",
    "shares": 5154639.0,
    "amount": 150000000000.0,
+   "day_limit": 515463.0,
    "how": "유가증권시장을 통한 장내 매수",
    "why": "자기주식 취득 및 소각을 통한 주주환원과 기업가치 제고",
    "status": "완료",
@@ -16946,6 +18203,7 @@
    ],
    "progress_pct": 89.0,
    "price_chg": -5.86,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261105000008"
   },
@@ -16961,6 +18219,7 @@
    "end": "2027-02-16",
    "shares": 86000.0,
    "amount": 434300000.0,
+   "day_limit": 8600.0,
    "how": "코스닥시장을 통한 장내 직접취득",
    "why": "임직원 성과보상 및 주가안정",
    "status": "완료",
@@ -16996,6 +18255,7 @@
    ],
    "progress_pct": 136.6,
    "price_chg": -6.45,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001646"
   },
@@ -17011,6 +18271,7 @@
    "end": "2026-10-30",
    "shares": 1188455.0,
    "amount": 3500000000.0,
+   "day_limit": 118845.0,
    "how": "유가증권시장을 통한 장내매수",
    "why": "주주가치 제고를 위한\n자기주식 취득",
    "status": "완료",
@@ -17080,6 +18341,7 @@
    ],
    "progress_pct": 91.7,
    "price_chg": -3.14,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260803000128"
   },
@@ -17095,6 +18357,7 @@
    "end": "2026-11-25",
    "shares": 595948.0,
    "amount": 1000000000.0,
+   "day_limit": 59594.0,
    "how": "유가증권 시장을 통한 장내 매수",
    "why": "자기주식 취득 및 소각을 통한 \n주주가치제고",
    "status": "완료",
@@ -17167,6 +18430,7 @@
    ],
    "progress_pct": 74.8,
    "price_chg": 156.78,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260825000437"
   },
@@ -17182,6 +18446,7 @@
    "end": "2026-10-23",
    "shares": 141566.0,
    "amount": 4700000000.0,
+   "day_limit": 14156.0,
    "how": "유가증권시장을 통한 장내매수(장중취득)",
    "why": "주가안정 및 주주가치 제고",
    "status": "완료",
@@ -17253,6 +18518,7 @@
    ],
    "progress_pct": 103.0,
    "price_chg": -3.6,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260723000655"
   },
@@ -17268,6 +18534,7 @@
    "end": "2027-01-02",
    "shares": 534188.0,
    "amount": 1000000000.0,
+   "day_limit": 53418.0,
    "how": "코스닥시장을 통한 장내 직접 취득",
    "why": "주가안정 및 주주가치 제고",
    "status": "완료",
@@ -17332,6 +18599,7 @@
    ],
    "progress_pct": 99.0,
    "price_chg": -3.2,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261002000515"
   },
@@ -17347,6 +18615,7 @@
    "end": "2026-12-15",
    "shares": 119331.0,
    "amount": 200000000.0,
+   "day_limit": 11933.0,
    "how": "코스닥시장을 통한 장내 매수",
    "why": "주가안정 및 주주가치 제고",
    "status": "완료",
@@ -17379,6 +18648,7 @@
    ],
    "progress_pct": 85.3,
    "price_chg": 23.15,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000139"
   },
@@ -17394,6 +18664,7 @@
    "end": "2026-12-24",
    "shares": 578871.0,
    "amount": 2000000000.0,
+   "day_limit": 57887.0,
    "how": "코스닥 증권시장을 통한 장내매수",
    "why": "주주가치 제고 계획에 따른 취득",
    "status": "완료",
@@ -17444,6 +18715,7 @@
    ],
    "progress_pct": 775.1,
    "price_chg": -16.52,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261026000109"
   },
@@ -17459,6 +18731,7 @@
    "end": "2027-02-09",
    "shares": 243704.0,
    "amount": 2999996240.0,
+   "day_limit": 24370.0,
    "how": "코스닥시장을 통한 장내 직접취득",
    "why": "주가 안정을 통한 주주가치 제고",
    "status": "완료",
@@ -17499,6 +18772,7 @@
    ],
    "progress_pct": 100.1,
    "price_chg": 7.7,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109000309"
   },
@@ -17514,6 +18788,7 @@
    "end": "2026-09-26",
    "shares": 127000.0,
    "amount": 5010150000.0,
+   "day_limit": 24527.0,
    "how": "코스닥시장을 통한 장내 직접 취득",
    "why": "주가안정 및 주주가치 제고\n(자사주 매입 후 소각)",
    "status": "완료",
@@ -17585,6 +18860,7 @@
    ],
    "progress_pct": 93.9,
    "price_chg": -6.46,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260626000697"
   },
@@ -17600,6 +18876,7 @@
    "end": "2026-12-30",
    "shares": 225778.0,
    "amount": 5001000000.0,
+   "day_limit": 22577.0,
    "how": "유가증권시장을 통한 장내 매수",
    "why": "주가 안정 및 주주가치 제고",
    "status": "완료",
@@ -17652,6 +18929,7 @@
    ],
    "progress_pct": 181.5,
    "price_chg": 5.65,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261022000289"
   },
@@ -17667,6 +18945,7 @@
    "end": "2026-12-28",
    "shares": 1430615.0,
    "amount": 20000000000.0,
+   "day_limit": 143061.0,
    "how": "장내 직접 매수(직접 취득)",
    "why": "주주가치 제고",
    "status": "완료",
@@ -17699,6 +18978,7 @@
    ],
    "progress_pct": 99.4,
    "price_chg": -6.78,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119000369"
   },
@@ -17714,6 +18994,7 @@
    "end": "2026-12-23",
    "shares": 400000.0,
    "amount": 2744000000.0,
+   "day_limit": 40000.0,
    "how": "장내매수",
    "why": "임직원 주식 보상 및\n주주가치 제고",
    "status": "완료",
@@ -17766,6 +19047,7 @@
    ],
    "progress_pct": 4.6,
    "price_chg": 8.25,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261022000399"
   },
@@ -17781,6 +19063,7 @@
    "end": "2026-11-25",
    "shares": 979432.0,
    "amount": 1000000000.0,
+   "day_limit": 97943.0,
    "how": "유가증권시장을 통한 장내 매수",
    "why": "자기주식 취득 및 소각을 통한 주주가치 제고",
    "status": "완료",
@@ -17853,6 +19136,7 @@
    ],
    "progress_pct": 94.3,
    "price_chg": 368.87,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260825000332"
   },
@@ -17868,6 +19152,7 @@
    "end": "2026-11-26",
    "shares": 100000.0,
    "amount": 1219000000.0,
+   "day_limit": 228693.0,
    "how": "코스닥증권시장에서 장내 직접취득",
    "why": "임직원 성과보상 재원마련",
    "status": "완료",
@@ -17939,6 +19224,7 @@
    ],
    "progress_pct": 176.4,
    "price_chg": -31.6,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260827000843"
   },
@@ -17954,6 +19240,7 @@
    "end": "2027-02-12",
    "shares": 317260.0,
    "amount": 25000088000.0,
+   "day_limit": 31726.0,
    "how": "유가증권시장을 통한 직접 취득",
    "why": "임직원 RSU\n(양도제한조건부주식) 지급 용도",
    "status": "완료",
@@ -17991,6 +19278,7 @@
    ],
    "progress_pct": 113.4,
    "price_chg": 17.82,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000498"
   },
@@ -18006,6 +19294,7 @@
    "end": "2026-10-13",
    "shares": 56369.0,
    "amount": 500000000.0,
+   "day_limit": 21825.0,
    "how": "코스닥시장 장내매수",
    "why": "임직원 성과보상 및 인센티브 지급을 위한 자기주식 확보",
    "status": "완료",
@@ -18054,6 +19343,7 @@
    ],
    "progress_pct": 29.2,
    "price_chg": 1.13,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003959"
   },
@@ -18069,6 +19359,7 @@
    "end": "2027-02-08",
    "shares": 220000.0,
    "amount": 149600000000.0,
+   "day_limit": 48549.0,
    "how": "장내매수",
    "why": "임직원 보상",
    "status": "완료",
@@ -18110,6 +19401,7 @@
    ],
    "progress_pct": 102.6,
    "price_chg": 6.22,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261106000139"
   },
@@ -18125,6 +19417,7 @@
    "end": "2026-08-20",
    "shares": 138696.0,
    "amount": 100000000.0,
+   "day_limit": 25287.0,
    "how": "코스닥시장을 통한 장내매수",
    "why": "주가 안정 및 주주가치 제고",
    "status": "완료",
@@ -18154,6 +19447,7 @@
    ],
    "progress_pct": 86.4,
    "price_chg": 18.96,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260723000311"
   },
@@ -18169,6 +19463,7 @@
    "end": "2026-11-12",
    "shares": 114416.0,
    "amount": 5000000000.0,
+   "day_limit": 30818.0,
    "how": "유가증권시장을 통한 장내 매수",
    "why": "주가 변동성 완화 \n및 자사주 소각을 통한 주주가치 제고",
    "status": "완료",
@@ -18240,6 +19535,7 @@
    ],
    "progress_pct": 112.2,
    "price_chg": -12.35,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260812000699"
   },
@@ -18255,6 +19551,7 @@
    "end": "2026-11-20",
    "shares": 175467.0,
    "amount": 17002800000.0,
+   "day_limit": 101168.0,
    "how": "유가증권시장을 통한 장내 매수",
    "why": "직원 성과보상과 연계한 자기주식 지급",
    "status": "완료",
@@ -18289,6 +19586,7 @@
    ],
    "progress_pct": 111.9,
    "price_chg": -38.76,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261019000305"
   },
@@ -18304,6 +19602,7 @@
    "end": "2027-02-05",
    "shares": 200462.0,
    "amount": 5693131798.0,
+   "day_limit": 187500.0,
    "how": "유가증권시장을 통한 장내 매수",
    "why": "임직원 주식보상",
    "status": "완료",
@@ -18345,6 +19644,7 @@
    ],
    "progress_pct": 85.4,
    "price_chg": 26.98,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261106000185"
   },
@@ -18360,6 +19660,7 @@
    "end": "2027-01-26",
    "shares": 514404.0,
    "amount": 100000137600.0,
+   "day_limit": 124865.0,
    "how": "유가증권시장을 통한 장내 매수",
    "why": "주가 안정 및 주주가치 제고",
    "status": "완료",
@@ -18410,6 +19711,7 @@
    ],
    "progress_pct": 92.9,
    "price_chg": 9.21,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261026000084"
   },
@@ -18425,6 +19727,7 @@
    "end": "2026-08-27",
    "shares": 76300.0,
    "amount": 666099000.0,
+   "day_limit": 276841.0,
    "how": "장내매수",
    "why": "주주가치 제고 및 주식소각",
    "status": "완료",
@@ -18458,6 +19761,7 @@
    ],
    "progress_pct": 18.3,
    "price_chg": -6.24,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260724000218"
   },
@@ -18473,6 +19777,7 @@
    "end": "2026-07-17",
    "shares": 101343.0,
    "amount": 163668945.0,
+   "day_limit": 571962.0,
    "how": "장내 직접 취득",
    "why": "임원 RSU 보상",
    "status": "완료",
@@ -18489,6 +19794,7 @@
    ],
    "progress_pct": 52.0,
    "price_chg": -5.49,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260708000542"
   },
@@ -18504,6 +19810,7 @@
    "end": "2027-02-23",
    "shares": 570071.0,
    "amount": 23999989100.0,
+   "day_limit": 283189.0,
    "how": "유가증권시장을 통한 장내 매수",
    "why": "임직원 주식보상",
    "status": "완료",
@@ -18534,6 +19841,7 @@
    ],
    "progress_pct": 91.9,
    "price_chg": 29.46,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000302"
   },
@@ -18549,6 +19857,7 @@
    "end": "2026-11-13",
    "shares": 3000.0,
    "amount": 97950000.0,
+   "day_limit": 30133.0,
    "how": "장내 직접 취득",
    "why": "주가 안정 및 주주가치 제고",
    "status": "완료",
@@ -18619,6 +19928,7 @@
    ],
    "progress_pct": 204.8,
    "price_chg": -20.39,
+   "pace": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002504"
   },
@@ -18634,6 +19944,7 @@
    "end": "2026-10-12",
    "shares": 357142.0,
    "amount": 100000000.0,
+   "day_limit": 35714.0,
    "how": "장내 직접 취득",
    "why": "주가 안정을 통한 주주가치 제고",
    "status": "완료",
@@ -18702,6 +20013,7 @@
    ],
    "progress_pct": 10.5,
    "price_chg": 63.89,
+   "pace": null,
    "cap_pct": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260709000405"
@@ -18718,6 +20030,7 @@
    "end": "2026-08-10",
    "shares": null,
    "amount": null,
+   "day_limit": null,
    "how": "장외직접매수",
    "why": "상환전환우선주 상환청구에 따른 자기주식 취득",
    "status": "완료",
@@ -18727,6 +20040,7 @@
     2300
    ],
    "price_chg": 1.67,
+   "pace": null,
    "cap_pct": null,
    "progress_pct": null,
    "shares_est": null,
@@ -18744,6 +20058,7 @@
    "end": "2026-12-11",
    "shares": 509160.0,
    "amount": null,
+   "day_limit": null,
    "how": "무상수증",
    "why": "주주가치 제고 및 주주환원 강화를\n위한 최대주주의 보유지분\n일부 취득 및 전량 소각",
    "status": "완료",
@@ -18754,6 +20069,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 4.44,
+   "pace": null,
    "cap_pct": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000363"
@@ -18770,6 +20086,7 @@
    "end": "2027-01-12",
    "shares": null,
    "amount": 10000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권\n(NH INVESTMENT & SECURITIES CO.,LTD.))",
    "why": "주주 가치 제고 및 주가안정, 임직원 보상",
    "status": "해지",
@@ -18891,6 +20208,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -21.03,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260713000007"
   },
   {
@@ -18905,6 +20223,7 @@
    "end": "2027-10-05",
    "shares": null,
    "amount": 6000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (유안타증권\n(Yuanta Securities Korea Co., Ltd.))",
    "why": "자기주식 취득 후 소각을 통한 주주가치 제고",
    "status": "해지",
@@ -18970,6 +20289,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 52.43,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261006000327"
   },
   {
@@ -18984,6 +20304,7 @@
    "end": "2027-01-02",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (대신증권(주))",
    "why": "주가 안정을 통한 주주가치 제고",
    "status": "해지",
@@ -19057,6 +20378,7 @@
    ],
    "progress_pct": 99.5,
    "price_chg": -40.3,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260701000173"
   },
   {
@@ -19071,6 +20393,7 @@
    "end": "2027-04-20",
    "shares": null,
    "amount": 3500000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권)",
    "why": "주가 안정 및 주주가치 제고",
    "status": "해지",
@@ -19128,6 +20451,7 @@
    ],
    "progress_pct": 0.1,
    "price_chg": 6.49,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261019000137"
   },
   {
@@ -19142,6 +20466,7 @@
    "end": "2027-01-14",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권 주식회사\n(SAMSUNG SECURITIES CO.,LTD))",
    "why": "주주 가치 제고 및 주가안정, 임직원 보상",
    "status": "해지",
@@ -19261,6 +20586,7 @@
    ],
    "progress_pct": 2.0,
    "price_chg": -18.85,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260715000100"
   },
   {
@@ -19275,6 +20601,7 @@
    "end": "2027-05-17",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권(주)\n(Korea Investment & Securities) )",
    "why": "자기주식 취득 후 소각을 통한 \n주주가치 제고",
    "status": "해지",
@@ -19311,6 +20638,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 5.57,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000049"
   },
   {
@@ -19325,6 +20653,7 @@
    "end": "2027-01-04",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (하나증권\n(Hana Financial Investment Co.,LTD))",
    "why": "주가안정 및 주주가치 제고",
    "status": "해지",
@@ -19453,6 +20782,7 @@
    ],
    "progress_pct": 17.8,
    "price_chg": 6.36,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260702000181"
   },
   {
@@ -19467,6 +20797,7 @@
    "end": "2027-11-24",
    "shares": null,
    "amount": 1500000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권(주)\n(Korea Investment & Securities Co., Ltd.))",
    "why": "주가안정 및 주주가치 제고",
    "status": "해지",
@@ -19497,6 +20828,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 21.39,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000563"
   },
   {
@@ -19511,6 +20843,7 @@
    "end": "2027-02-03",
    "shares": null,
    "amount": 1500000000.0,
+   "day_limit": null,
    "how": "신탁계약 (미래에셋 증권)",
    "why": "주가안정 및 주주가치 제고, 임직원 보상",
    "status": "해지",
@@ -19617,6 +20950,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -2.32,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260803000103"
   },
   {
@@ -19631,6 +20965,7 @@
    "end": "2027-02-13",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (KB증권(KB SECURITIES CO., LTD.))",
    "why": "주가 안정 및 주주가치 증대",
    "status": "해지",
@@ -19729,6 +21064,7 @@
    ],
    "progress_pct": 7.0,
    "price_chg": -8.93,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814001439"
   },
   {
@@ -19743,6 +21079,7 @@
    "end": "2027-03-02",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권\n(Samsung Securities Co., Ltd.))",
    "why": "주가 안정 및 주주가치 제고",
    "status": "해지",
@@ -19831,6 +21168,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 3.54,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260831000712"
   },
   {
@@ -19845,6 +21183,7 @@
    "end": "2027-07-23",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (신한투자증권)",
    "why": "주주가치제고",
    "status": "해지",
@@ -19958,6 +21297,7 @@
    ],
    "progress_pct": 0.1,
    "price_chg": 22.25,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260723000536"
   },
   {
@@ -19972,6 +21312,7 @@
    "end": "2027-01-27",
    "shares": null,
    "amount": 20000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (신한투자증권)",
    "why": "주주가치제고",
    "status": "해지",
@@ -20083,6 +21424,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -19.18,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260727000157"
   },
   {
@@ -20097,6 +21439,7 @@
    "end": "2026-12-31",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권(NH INVESTMENT & SECURITIES CO,LTD.))",
    "why": "주주가치 제고, 임직원 등 주식보상",
    "status": "해지",
@@ -20227,6 +21570,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -8.09,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260629000123"
   },
   {
@@ -20241,6 +21585,7 @@
    "end": "2027-04-18",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권㈜\n(Korea Investment & Securities Co., Ltd.))",
    "why": "주가안정 및 주주가치 제고",
    "status": "해지",
@@ -20298,6 +21643,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 5.53,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261019000094"
   },
   {
@@ -20312,6 +21658,7 @@
    "end": "2027-03-29",
    "shares": null,
    "amount": 10000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권\n(KOREA INVESTMENT & SECURITIES CO. LTD.))",
    "why": "자기주식 취득을 통한\n주주환원과 기업가치 제고",
    "status": "해지",
@@ -20381,6 +21728,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -0.65,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260928000175"
   },
   {
@@ -20395,6 +21743,7 @@
    "end": "2027-03-01",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권)",
    "why": "기업가치제고계획 이행 및 주주가치 제고를 위한 자사주 취득",
    "status": "해지",
@@ -20481,6 +21830,7 @@
    ],
    "progress_pct": 1.3,
    "price_chg": -1.67,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260902000044"
   },
   {
@@ -20495,6 +21845,7 @@
    "end": "2026-12-25",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권)",
    "why": "주가 안정화를 통한 주주가치 제고",
    "status": "해지",
@@ -20627,6 +21978,7 @@
    ],
    "progress_pct": 2.3,
    "price_chg": 9.79,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260626000322"
   },
   {
@@ -20641,6 +21993,7 @@
    "end": "2027-03-29",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (메리츠증권(주))",
    "why": "주주환원 강화 및 주주가치 제고",
    "status": "해지",
@@ -20710,6 +22063,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -29.53,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260928000280"
   },
   {
@@ -20724,6 +22078,7 @@
    "end": "2027-01-20",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (한국투자증권\n(Korea Investment & Securities Co., Ltd.))",
    "why": "주가안정 및 주주가치 제고, 임직원 보상",
    "status": "해지",
@@ -20841,6 +22196,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -22.5,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260720000104"
   },
   {
@@ -20855,6 +22211,7 @@
    "end": "2027-01-21",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (엔에이치투자증권(주)\n(NH INVESTMENT & SECURITIES CO.,LTD.))",
    "why": "주가 안정 및 주주가치 제고",
    "status": "해지",
@@ -20970,6 +22327,7 @@
    ],
    "progress_pct": 27.8,
    "price_chg": 3.53,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260722000292"
   },
   {
@@ -20984,6 +22342,7 @@
    "end": "2026-10-22",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권(주)\n(Samsung Securities Co.,Ltd))",
    "why": "주주가치 제고",
    "status": "해지",
@@ -21056,6 +22415,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 25.63,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260723000463"
   },
   {
@@ -21070,6 +22430,7 @@
    "end": "2026-12-31",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (대신증권(DAISHIN Securities Co., Ltd))",
    "why": "주가안정 및 주주가치 제고",
    "status": "해지",
@@ -21199,6 +22560,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -8.55,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260630000236"
   },
   {
@@ -21213,6 +22575,7 @@
    "end": "2027-11-15",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (KB증권(KB Securities Co., Ltd.))",
    "why": "주가안정 및 주주가치 제고",
    "status": "해지",
@@ -21250,6 +22613,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 3.5,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000736"
   },
   {
@@ -21264,6 +22628,7 @@
    "end": "2027-03-31",
    "shares": null,
    "amount": 500000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권(NH Investment & Securities Co.,Ltd.))",
    "why": "주주가치제고",
    "status": "해지",
@@ -21353,6 +22718,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 8.49,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260828001650"
   },
   {
@@ -21367,6 +22733,7 @@
    "end": "2027-02-09",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (메리츠증권(주)\n(\nMERITZ SECURITIES CO.,LTD))",
    "why": "- 주가안정 및 주주가치 제고\n- 임직원 성과보상",
    "status": "해지",
@@ -21469,6 +22836,7 @@
    ],
    "progress_pct": 26.5,
    "price_chg": -0.83,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260807000317"
   },
   {
@@ -21483,6 +22851,7 @@
    "end": "2027-01-20",
    "shares": null,
    "amount": 500000000.0,
+   "day_limit": null,
    "how": "신탁계약 (대신증권(Daishin Securities Co., Ltd.))",
    "why": "주주가치 제고 및 주가안정, 임직원 보상",
    "status": "해지",
@@ -21599,6 +22968,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -5.48,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260721000111"
   },
   {
@@ -21613,6 +22983,7 @@
    "end": "2027-05-11",
    "shares": null,
    "amount": 10000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권(NH INVESTMENT & SECURITIES CO., LTD.))",
    "why": "핵심인재 확보 및 장기 성과 창출을 위한 임직원 주식보상",
    "status": "해지",
@@ -21652,6 +23023,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 1.11,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000034"
   },
   {
@@ -21666,6 +23038,7 @@
    "end": "2027-05-01",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권\n(NH INVESTMENT&SECURITIES CO.,LTD.))",
    "why": "주주 가치 제고 및 주가 안정",
    "status": "해지",
@@ -21713,6 +23086,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 25.74,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261102000268"
   },
   {
@@ -21727,6 +23101,7 @@
    "end": "2027-03-02",
    "shares": null,
    "amount": 2000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (KB증권\n(KB Securities Co., Ltd.))",
    "why": "주가안정 및 주주가치 제고,\n임직원 보상",
    "status": "해지",
@@ -21815,6 +23190,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -2.23,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260831000880"
   },
   {
@@ -21829,6 +23205,7 @@
    "end": "2027-05-24",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권 주식회사\n(Samsung Securities Co., Ltd))",
    "why": "주가안정을 통한 주주가치 제고",
    "status": "해지",
@@ -21859,6 +23236,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 29.51,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000222"
   },
   {
@@ -21873,6 +23251,7 @@
    "end": "2027-05-03",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권(주)\n(Samsung Securities Co.,Ltd))",
    "why": "자사주 소각을 통한 주가안정 및 주주가치 제고",
    "status": "해지",
@@ -21918,6 +23297,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -0.41,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261103000109"
   },
   {
@@ -21932,6 +23312,7 @@
    "end": "2027-02-03",
    "shares": null,
    "amount": 4000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권\n(NH INVESTMENT &\nSECURITIES CO.,LTD.))",
    "why": "주가 안정 및 주주가치 제고",
    "status": "해지",
@@ -22038,6 +23419,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 40.12,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260804000280"
   },
   {
@@ -22052,6 +23434,7 @@
    "end": "2027-01-26",
    "shares": null,
    "amount": 4000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (대신증권(DAISHIN SECURITIES CO., LTD.))",
    "why": "주가안정 및 주주가치 제고",
    "status": "해지",
@@ -22164,6 +23547,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 4.38,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260727000163"
   },
   {
@@ -22178,6 +23562,7 @@
    "end": "2027-05-11",
    "shares": null,
    "amount": 10000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권(NH INVESTMENT & SECURITIES CO., LTD.))",
    "why": "핵심인재 확보 및 장기성과 창출을 위한 임직원 주식보상",
    "status": "해지",
@@ -22217,6 +23602,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 11.46,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000083"
   },
   {
@@ -22231,6 +23617,7 @@
    "end": "2027-08-25",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (미래에셋증권 \n(Mirae Asset Securities Co., Ltd.))",
    "why": "주주가치 제고",
    "status": "해지",
@@ -22261,6 +23648,7 @@
    ],
    "progress_pct": 2.1,
    "price_chg": 12.83,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000382"
   },
   {
@@ -22275,6 +23663,7 @@
    "end": "2027-05-03",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권\n(Samsung Securities Co.,Ltd))",
    "why": "주가 안정 및 우수 인재 확보 재원",
    "status": "해지",
@@ -22321,6 +23710,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -10.63,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261102000127"
   },
   {
@@ -22335,6 +23725,7 @@
    "end": "2027-04-19",
    "shares": null,
    "amount": 2500000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권\n(Samsung Securities Co.,Ltd.))",
    "why": "자기주식 취득 및 소각을 통한 \n주주가치 제고 및 임직원 보상 지급",
    "status": "해지",
@@ -22391,6 +23782,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -5.97,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261019000081"
   },
   {
@@ -22405,6 +23797,7 @@
    "end": "2027-05-25",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (대신증권 주식회사)",
    "why": "주식가격의 안정 및 주주가치 제고",
    "status": "해지",
@@ -22434,6 +23827,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 18.33,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000406"
   },
   {
@@ -22448,6 +23842,7 @@
    "end": "2026-12-16",
    "shares": null,
    "amount": 700000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권)",
    "why": "자기주식 취득을 통한 주주환원과 기업가치 제고",
    "status": "해지",
@@ -22558,6 +23953,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -22.86,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260723000345"
   },
   {
@@ -22572,6 +23968,7 @@
    "end": "2027-05-11",
    "shares": null,
    "amount": 10000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권(NH INVESTMENT & SECURITIES CO., LTD.))",
    "why": "핵심인재 확보 및 장기 성과 창출을 위한 임직원 주식보상",
    "status": "해지",
@@ -22611,6 +24008,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 14.53,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000041"
   },
   {
@@ -22625,6 +24023,7 @@
    "end": "2027-03-15",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권)",
    "why": "주주환원 강화 및 주주가치제고",
    "status": "해지",
@@ -22703,6 +24102,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -0.99,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260914000105"
   },
   {
@@ -22717,6 +24117,7 @@
    "end": "2026-10-28",
    "shares": null,
    "amount": 30000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권\n(Samsung Securities Co., Ltd.))",
    "why": "주주가치 제고",
    "status": "해지",
@@ -22790,6 +24191,7 @@
    ],
    "progress_pct": 2.3,
    "price_chg": -16.86,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260727000211"
   },
   {
@@ -22804,6 +24206,7 @@
    "end": "2027-02-26",
    "shares": null,
    "amount": 1000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (신한투자증권\n(Shinhan Securities Co.,Ltd.))",
    "why": "임직원 주식보상",
    "status": "해지",
@@ -22891,6 +24294,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -13.84,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260901000016"
   },
   {
@@ -22905,6 +24309,7 @@
    "end": "2027-07-02",
    "shares": null,
    "amount": 9000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (미래에셋증권\n(MIRAE ASSET SECURITIES))",
    "why": "주가안정 및 주주가치 제고",
    "status": "해지",
@@ -23012,6 +24417,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 25.44,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260715000473"
   },
   {
@@ -23026,6 +24432,7 @@
    "end": "2027-03-31",
    "shares": null,
    "amount": 3000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권\n(NH INVESTMENT & SECURITIES CO.,LTD.))",
    "why": "주주가치 제고 및 임직원 보상",
    "status": "해지",
@@ -23093,6 +24500,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -10.84,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261001000418"
   },
   {
@@ -23107,6 +24515,7 @@
    "end": "2026-12-31",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권(Samsung Securities Co.,Ltd.))",
    "why": "주주가치 제고",
    "status": "해지",
@@ -23173,6 +24582,7 @@
    ],
    "progress_pct": 3.3,
    "price_chg": -24.6,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261001000062"
   },
   {
@@ -23187,6 +24597,7 @@
    "end": "2027-01-08",
    "shares": null,
    "amount": 2000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (NH투자증권\n(NH INVESTMENT & SECURITIES CO., LTD.))",
    "why": "주가안정 및 주주가치 제고",
    "status": "해지",
@@ -23310,6 +24721,7 @@
    ],
    "progress_pct": 6.3,
    "price_chg": 268.76,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260708000105"
   },
   {
@@ -23324,6 +24736,7 @@
    "end": "2027-01-28",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (대신증권(DAISHIN SECURITIES CO., LTD.))",
    "why": "주주가치 제고(소각) 및 임직원 보상 활용을 위한 자기주식 취득",
    "status": "해지",
@@ -23435,6 +24848,7 @@
    ],
    "progress_pct": 10.9,
    "price_chg": 6.48,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260728000369"
   },
   {
@@ -23449,6 +24863,7 @@
    "end": "2027-04-28",
    "shares": null,
    "amount": 10000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (엔에이치투자증권(주)\n(NH INVESTMENT & SECURITIES CO.,LTD))",
    "why": "자기주식 취득 후 소각을 통한 주가안정 및 주주가치 제고",
    "status": "해지",
@@ -23498,6 +24913,7 @@
    ],
    "progress_pct": 14.3,
    "price_chg": -5.28,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028000114"
   },
   {
@@ -23512,6 +24928,7 @@
    "end": "2027-02-02",
    "shares": null,
    "amount": 10000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (대신증권\n(DAISHIN Securities Co., Ltd.))",
    "why": "임직원 성과보상",
    "status": "해지",
@@ -23619,6 +25036,7 @@
    ],
    "progress_pct": 9.3,
    "price_chg": -8.56,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260731000235"
   },
   {
@@ -23633,6 +25051,7 @@
    "end": "2027-06-30",
    "shares": null,
    "amount": 2000000000.0,
+   "day_limit": null,
    "how": "신탁계약 ( KB증권(KB SECURITIES CO., LTD.))",
    "why": "자기주식 가격 안정",
    "status": "해지",
@@ -23762,6 +25181,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": 45.09,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260701000298"
   },
   {
@@ -23776,6 +25196,7 @@
    "end": "2027-03-07",
    "shares": null,
    "amount": 1300000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권\n(Samsung Securities Co., Ltd.))",
    "why": "주주가치 제고 및 임직원 보상",
    "status": "해지",
@@ -23859,6 +25280,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -12.59,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260903000301"
   },
   {
@@ -23873,6 +25295,7 @@
    "end": "2027-04-18",
    "shares": null,
    "amount": 5000000000.0,
+   "day_limit": null,
    "how": "신탁계약 (삼성증권\n(Samsung Securities Co.,LTD.))",
    "why": "임직원 보상 및 주주가치 제고",
    "status": "해지",
@@ -23930,6 +25353,7 @@
    ],
    "progress_pct": 0.0,
    "price_chg": -16.26,
+   "pace": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261019000068"
   },
   {
@@ -23944,6 +25368,7 @@
    "end": "2027-06-04",
    "shares": null,
    "amount": 1500000000.0,
+   "day_limit": null,
    "how": "신탁계약 (대신증권 주식회사\n(DAISHIN SECURITIES CO.,LTD.))",
    "why": "경영상 목적 달성을 위한 재원 확보 및 주주가치 제고",
    "status": "해지",
@@ -23964,12 +25389,22 @@
     0
    ],
    "price_chg": 22.65,
+   "pace": null,
    "cap_pct": null,
    "progress_pct": null,
    "shares_est": null,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000247"
   }
  ],
+ "pace_rule": {
+  "rush_x": 1.5,
+  "light_x": 0.5,
+  "heavy_vol_pct": 25,
+  "relief": {
+   "start": "2026-11-24",
+   "end": "2027-02-23"
+  }
+ },
  "cancels": [
   {
    "name": "상상인",
@@ -24537,7 +25972,7 @@
  "stats": {
   "active": 190,
   "active_amount": 3840360782645.0,
-  "new_2w": 25,
+  "new_2w": 26,
   "cancels_2w": 40
  }
 }
