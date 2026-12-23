@@ -26,6 +26,7 @@ import yaml
 import yfinance as yf
 
 from .config import ROOT
+from .yahoo import fill_days
 
 KST = timezone(timedelta(hours=9))
 NY = ZoneInfo("America/New_York")
@@ -254,9 +255,10 @@ def collect_proxy(run_date: date, log=print) -> dict:
     kr_t = [t for th in themes for t in th["kr"]]
     start = run_date - timedelta(days=int(look * 1.6) + 30)
     us_end, kr_end = last_closed(run_date)
-    us, _, bad = _full_prices(us_t + [US_IDX], US_IDX, start, us_end, log)
-    if bad:   # 옛 신호를 오늘 신호처럼 보여주지 않도록 중단 (기존 시트 유지)
-        raise RuntimeError(f"미국 {bad} 가격을 받지 못했습니다")
+    us, _ = _prices(us_t + [US_IDX], start, us_end, log)
+    us = us[[d <= us_end for d in us.index]]
+    # 빈 날이 끝내 안 채워지면 여기서 중단 (옛 신호를 오늘 신호처럼 보여주지 않도록 기존 시트 유지)
+    us = fill_days({"Close": us}, us_end, log, US_IDX)["Close"]
     kr, kr_open, _ = _full_prices(kr_t + [KR_IDX], KR_IDX, start, kr_end, log)
     kr, kr_open = fill_from_krx(kr, kr_open, kr_end, log)
     us = us[[d <= us_end for d in us.index]]
@@ -350,7 +352,7 @@ def collect_proxy(run_date: date, log=print) -> dict:
                         "kr": round(float(r["kr"]), 2)} for r in sig_rows[-5:]][::-1],
         })
     out.sort(key=lambda r: (-(r["score"] if r["score"] is not None else -1), -abs(r["us_1d"])))
-    log(f"  · 프록시 테마 {len(out)}개 (미국 {us.index[-1]}, 한국 {kr_days[-1]} 까지)")
+    log(f"  · 프록시 테마 {len(out)}개 (미국 {max(t["us_date"] for t in out)}, 한국 {kr_days[-1]} 까지)")
     return {"as_of": run_date.isoformat(), "signal_pct": sig, "lookback_days": look, "us_top": top,
             "score_strong": st.get("score_strong", 60), "score_mid": st.get("score_mid", 40), "recent_days": recent_n,
             "generated_at": datetime.now(KST).isoformat(timespec="minutes"), "themes": out}

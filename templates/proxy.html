@@ -15,7 +15,10 @@
   {%- set good = sigs | selectattr('grade', 'in', ['잘 따라감', '보통']) | list %}
   {%- set strong_n = p.themes | selectattr('grade', 'equalto', '잘 따라감') | list | length %}
   {%- set us_last = p.themes | map(attribute='us_date') | max %}{%- set kr_last = p.themes | map(attribute='kr_date') | max %}
-  <p class="headline-bar">{% if kr_last > us_last %}미국 {{ us_last | md }} 신호는 {{ kr_last | md }} 한국장에서 이미 지나갔어요 · 새 신호는 다음 미국장이 끝난 뒤에 나와요{% elif good %}오늘 볼 만한 신호 {{ good | length }}개{% if sigs | length > good | length %} · 한국이 잘 안 따라가는 테마의 신호 {{ sigs | length - good | length }}개는 뺐어요{% endif %}{% elif sigs %}신호 {{ sigs | length }}개 · 다만 모두 한국이 잘 안 따라가던 테마예요{% else %}±{{ p.signal_pct }}% 넘게 움직인 미국 테마가 없습니다{% endif %}</p>
+  {%- if p.stale %}{% set good = [] %}
+  <p class="px-stale" role="alert"><b>⚠ 지난 자료예요. 오늘 신호로 쓰지 마세요.</b><br>미국 {{ p.stale.want | md }} 시세를 받지 못해 {{ us_last | md }} 기준 시트를 그대로 보여주고 있어요. ({{ p.stale.at[5:16] | replace('T', ' ') }} 확인)</p>
+  {%- endif %}
+  <p class="headline-bar">{% if p.stale %}새 자료가 들어올 때까지 신호 카드는 숨겨요{% elif kr_last > us_last %}미국 {{ us_last | md }} 신호는 {{ kr_last | md }} 한국장에서 이미 지나갔어요 · 새 신호는 다음 미국장이 끝난 뒤에 나와요{% elif good %}오늘 볼 만한 신호 {{ good | length }}개{% if sigs | length > good | length %} · 한국이 잘 안 따라가는 테마의 신호 {{ sigs | length - good | length }}개는 뺐어요{% endif %}{% elif sigs %}신호 {{ sigs | length }}개 · 다만 모두 한국이 잘 안 따라가던 테마예요{% else %}±{{ p.signal_pct }}% 넘게 움직인 미국 테마가 없습니다{% endif %}</p>
 
   {%- if good %}
   <section class="px-cards" aria-label="오늘 볼 만한 신호">

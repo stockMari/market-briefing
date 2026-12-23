@@ -92,7 +92,18 @@ def update_earnings(run_date, cfg: dict, site_dir):
     try:
         from briefing.earnings import build_week
         from briefing.site import save_earnings
-        week = build_week(run_date, cfg)
+        from briefing.yahoo import reset_login
+        for left in (2, 1, 0):
+            try:
+                week = build_week(run_date, cfg)
+                break
+            except Exception as e:  # noqa: BLE001
+                # 야후가 접속 열쇠를 거부하는 일이 있음 → 새로 받아 다시 시도
+                if not left or not any(w in str(e) for w in ("Crumb", "Unauthorized")):
+                    raise
+                print("  · 야후 접속이 거부됨 → 잠시 뒤 다시 시도")
+                reset_login()
+                time.sleep(20)
         week["filters"]["logo_url"] = cfg["earnings_calendar"].get("logo_url", "")
         save_earnings(week, site_dir)
     except Exception as e:  # noqa: BLE001
@@ -137,12 +148,29 @@ def update_proxy(run_date, site_dir, wait_new=False):
             time.sleep(180)
         old = site_dir / PROXY_FILE
         if old.exists() and last(data) < last(json.loads(old.read_text(encoding="utf-8"))):
-            print("  ! 새로 받은 가격이 기존 시트보다 오래돼서 기존 시트를 유지합니다")
-            return
+            raise RuntimeError("새로 받은 가격이 기존 시트보다 오래됨")
         save_latest(data, site_dir, PROXY_FILE)
         (site_dir / PROXY_FILE).with_suffix(".csv").write_text(to_csv(data), encoding="utf-8")
     except Exception as e:  # noqa: BLE001
-        print(f"  ! 프록시 시트 실패: {e}")
+        print(f"  ! 프록시 시트 실패, 기존 시트를 유지합니다: {e}")
+        mark_proxy_stale(run_date, site_dir)
+
+
+def mark_proxy_stale(run_date, site_dir):
+    """새로 만들지 못했는데 기존 시트가 지난 미국장 것이면, 화면에 '지난 자료' 경고를 띄움. (다음에 성공하면 저절로 사라짐)"""
+    try:
+        from briefing.proxy import last_closed
+        from briefing.site import PROXY_FILE, save_latest
+        from briefing.yahoo import us_trading_days
+        path = site_dir / PROXY_FILE
+        old = json.loads(path.read_text(encoding="utf-8"))
+        end = last_closed(run_date)[0]
+        want = us_trading_days(end - timedelta(days=10), end)[-1]
+        if max(t["us_date"] for t in old["themes"]) < want.isoformat():
+            old["stale"] = {"want": want.isoformat(), "at": datetime.now(KST).isoformat(timespec="minutes")}
+            save_latest(old, site_dir, PROXY_FILE)
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! 지난 자료 표시 실패: {e}")
 
 
 def update_shorts(run_date, cfg: dict, site_dir) -> bool:
