@@ -1,62 +1,31 @@
-HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
-HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
-HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
-HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
-HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
-HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
-HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
-HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+[11] 프록시 시트
 KRX 로그인 시도...
 KRX 로그인 완료.
-  로그인 시간: 2026-12-24 06:43:44
-  만료 시간: 2026-12-24 07:43:44
-[1/6] 거래일 달력 확인
-      2026-12-23 (12월 23일(수)) : 2026-12-22 종가 → 2026-12-23 종가
-[2/6] 주요 지수
-  · 장중 차트 8/8개 지수 (30m)
-[+] 유동성 지표
-[3/6] 투자자별 수급
-[4/6] 업종
-  · 업종지수가 없는 업종 7개는 소속 종목으로 계산: KOSPI 기타금융, KOSPI 기타제조, KOSPI 농업 임업 및 어업, KOSPI 은행, KOSDAQ 농업 임업 및 어업, KOSDAQ 부동산, KOSDAQ 전기·가스·수도
-[5/6] 52주 신고가·신저가
-  · 전 종목 시세 1일치 새로 받는 중 (처음 한 번은 몇 분 걸립니다)
-    50/250
-    100/250
-    150/250
-    200/250
-    250/250
-  · 비교 대상 1775종목 → 신고가 17, 신저가 9
-[6/6] 외국인·기관 순매수 상위
-[+] 나스닥 신고가·급등주
-  · 나스닥 대상 1272종목 1년치 시세 받는 중
-    200/1272
-    400/1272
-    600/1272
-    800/1272
-    1000/1272
-    1200/1272
-    1272/1272
-  · 시총 1B 미만 신고가 0종목 제외
-  ! 나스닥 수집 실패: bad operand type for unary -: 'NoneType'
-[7] 시장 요약 3줄
-[8] 실적 캘린더
-  ! 실적 캘린더 실패: {'code': 'Unauthorized', 'description': 'Invalid Crumb'}
-[11] 프록시 시트
+  로그인 시간: 2026-12-24 06:59:09
+  만료 시간: 2026-12-24 07:59:09
+  · 종목 이름 확인 180개, 다른 이름: 018260 삼성SDS→삼성에스디에스, 079550 LIG D&A(옛 LIG넥스원)→LIG디펜스앤에어로스페이스
+  · 야후에 없는 한국 2026-12-22 시세를 거래소 자료로 채움 (0종목)
+  · 야후에 없는 한국 2026-12-23 시세를 거래소 자료로 채움 (0종목)
+  · 프록시 테마 54개 (미국 2026-12-23, 한국 2026-12-23 까지)
+  · 미국 2026-12-23 종가가 아직 없음 → 3분 뒤 다시 확인
+  · 종목 이름 확인 180개, 다른 이름: 018260 삼성SDS→삼성에스디에스, 079550 LIG D&A(옛 LIG넥스원)→LIG디펜스앤에어로스페이스
+  · 야후에 없는 한국 2026-12-22 시세를 거래소 자료로 채움 (0종목)
+  · 야후에 없는 한국 2026-12-23 시세를 거래소 자료로 채움 (0종목)
+  · 프록시 테마 54개 (미국 2026-12-23, 한국 2026-12-23 까지)
+  · 미국 2026-12-23 종가가 아직 없음 → 3분 뒤 다시 확인
+  · 종목 이름 확인 180개, 다른 이름: 018260 삼성SDS→삼성에스디에스, 079550 LIG D&A(옛 LIG넥스원)→LIG디펜스앤에어로스페이스
+  · 야후에 없는 한국 2026-12-22 시세를 거래소 자료로 채움 (0종목)
+  · 야후에 없는 한국 2026-12-23 시세를 거래소 자료로 채움 (0종목)
+  · 프록시 테마 54개 (미국 2026-12-23, 한국 2026-12-23 까지)
+  · 미국 2026-12-23 종가가 아직 없음 → 3분 뒤 다시 확인
+  · 종목 이름 확인 180개, 다른 이름: 018260 삼성SDS→삼성에스디에스, 079550 LIG D&A(옛 LIG넥스원)→LIG디펜스앤에어로스페이스
+  · 야후에 없는 한국 2026-12-22 시세를 거래소 자료로 채움 (0종목)
+  · 야후에 없는 한국 2026-12-23 시세를 거래소 자료로 채움 (0종목)
+  · 프록시 테마 54개 (미국 2026-12-23, 한국 2026-12-23 까지)
+  · 미국 2026-12-23 종가가 아직 없음 → 3분 뒤 다시 확인
   · 종목 이름 확인 180개, 다른 이름: 018260 삼성SDS→삼성에스디에스, 079550 LIG D&A(옛 LIG넥스원)→LIG디펜스앤에어로스페이스
   · 야후에 없는 한국 2026-12-22 시세를 거래소 자료로 채움 (0종목)
   · 야후에 없는 한국 2026-12-23 시세를 거래소 자료로 채움 (0종목)
   · 프록시 테마 54개 (미국 2026-12-23, 한국 2026-12-23 까지)
   ! 새로 받은 가격이 기존 시트보다 오래돼서 기존 시트를 유지합니다
-[10] 국내 실적
-  · 잠정실적 5건 (2026-12-10~2026-12-24)
-  · IR 일정 3건
-[9] 자사주 스크리닝
-  · 자사주 관련 공시 1352건 (2026-06-27~2026-12-24)
-  · 기타법인 수급으로 진행률 추정 317건
-[12] 공매도 시트
-  · 시세 2026-11-25 ~ 2026-12-23
-Error occurred in get_shorting_balance_by_ticker: "None of [Index(['ISU_CD', 'BAL_QTY', 'LIST_SHRS', 'BAL_AMT', 'MKTCAP', 'BAL_RTO'], dtype='object')] are in the [columns]"
-Error occurred in get_shorting_balance_by_ticker: "None of [Index(['ISU_CD', 'BAL_QTY', 'LIST_SHRS', 'BAL_AMT', 'MKTCAP', 'BAL_RTO'], dtype='object')] are in the [columns]"
-  · 공매도 잔고 기준일 2026-12-21 (비교 2026-12-14)
-  · 시총 5,000억 이상 431종목 → 비중·금액 상위 50 · 스퀴즈 조짐 0
-[완료] daily 2026-12-23 (12월 23일(수)) · 페이지 70개 생성
+[완료] 프록시 시트 · 페이지 70개 생성
