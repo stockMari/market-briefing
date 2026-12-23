@@ -27,24 +27,11 @@ jobs:
           key: squeeze-bt-${{ github.run_id }}
           restore-keys: squeeze-bt-
       - run: pip install -r requirements.txt
-      - name: fetch A
-        run: python research/squeeze_backtest.py fetch 2025-03-31 2026-12-22 2>&1 | sed -u '/로그인 ID/d' | tee research/fetch.log
-      - name: save cache
-        if: always()
-        uses: actions/cache/save@v4
-        with: { path: cache/bt, key: "squeeze-bt-${{ github.run_id }}-a" }
-      - name: result A
+      - name: tight
         run: |
-          python research/squeeze_backtest.py run 2>&1 | sed '/로그인 ID/d' | tee research/run.log
+          ls cache/bt | wc -l
+          python research/tight.py 2>&1 | tee research/tight.log
           git config user.name "market-briefing-bot"; git config user.email "market-briefing-bot@users.noreply.github.com"
-          git add research && git commit -q -m "backtest result A" && git push -q origin HEAD:${{ github.ref_name }}
-      - name: fetch B
-        run: python research/squeeze_backtest.py fetch 2021-05-03 2023-11-03 2>&1 | sed -u '/로그인 ID/d' | tee -a research/fetch.log
-      - name: save cache B
-        if: always()
-        uses: actions/cache/save@v4
-        with: { path: cache/bt, key: "squeeze-bt-${{ github.run_id }}-b" }
-      - name: result B
-        run: |
-          python research/squeeze_backtest.py run 2>&1 | sed '/로그인 ID/d' | tee research/run.log
-          git add research && git commit -q -m "backtest result A+B" && git push -q origin HEAD:${{ github.ref_name }}
+          git fetch -q origin ${{ github.ref_name }}
+          cp research/tight.* /tmp/ && git reset -q --hard origin/${{ github.ref_name }} && cp /tmp/tight.json /tmp/tight.log research/
+          git add research && git commit -q -m "backtest: tighter criteria" && git push -q origin HEAD:${{ github.ref_name }}
