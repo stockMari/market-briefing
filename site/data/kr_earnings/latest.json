@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "lookback_days": 14,
- "generated_at": "2026-12-23T06:21+09:00",
+ "generated_at": "2026-12-24T06:48+09:00",
  "results": [
   {
    "period": "26년 4Q",
@@ -39,7 +39,7 @@
    "date": "2026-12-16",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801175",
-   "mcap_eok": 293891,
+   "mcap_eok": 296515,
    "op_margin": null
   },
   {
@@ -78,7 +78,7 @@
    "date": "2026-12-16",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801247",
-   "mcap_eok": 188610,
+   "mcap_eok": 193564,
    "op_margin": null
   },
   {
@@ -126,7 +126,7 @@
    "date": "2026-12-10",
    "consolidated": true,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800165",
-   "mcap_eok": 45774,
+   "mcap_eok": 46446,
    "op_margin": null
   },
   {
@@ -165,46 +165,7 @@
    "date": "2026-12-10",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800127",
-   "mcap_eok": 34063,
-   "op_margin": null
-  },
-  {
-   "period": "26년 4Q",
-   "unit_src": "백만원",
-   "sales": {
-    "cur": 1751.7,
-    "prev_q": 1766.3,
-    "qoq": -0.83,
-    "yago": 1859.7,
-    "yoy": -5.81,
-    "yflag": "",
-    "qflag": ""
-   },
-   "op": {
-    "cur": null,
-    "prev_q": null,
-    "qoq": null,
-    "yago": null,
-    "yoy": null,
-    "yflag": "",
-    "qflag": ""
-   },
-   "net": {
-    "cur": null,
-    "prev_q": null,
-    "qoq": null,
-    "yago": null,
-    "yoy": null,
-    "yflag": "",
-    "qflag": ""
-   },
-   "name": "신세계",
-   "code": "004170",
-   "market": "KOSPI",
-   "date": "2026-12-09",
-   "consolidated": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800511",
-   "mcap_eok": 26163,
+   "mcap_eok": 34617,
    "op_margin": null
   },
   {
@@ -243,94 +204,11 @@
    "date": "2026-12-16",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800597",
-   "mcap_eok": 19048,
-   "op_margin": null
-  },
-  {
-   "period": "26년 4Q",
-   "unit_src": "백만원",
-   "sales": {
-    "cur": 170.2,
-    "prev_q": 175.3,
-    "qoq": -2.9,
-    "yago": 179.1,
-    "yoy": -5.0,
-    "yflag": "",
-    "qflag": ""
-   },
-   "op": {
-    "cur": null,
-    "prev_q": null,
-    "qoq": null,
-    "yago": null,
-    "yoy": null,
-    "yflag": "",
-    "qflag": ""
-   },
-   "net": {
-    "cur": null,
-    "prev_q": null,
-    "qoq": null,
-    "yago": null,
-    "yoy": null,
-    "yflag": "",
-    "qflag": ""
-   },
-   "name": "광주신세계",
-   "code": "037710",
-   "market": "KOSPI",
-   "date": "2026-12-09",
-   "consolidated": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800624",
-   "mcap_eok": 2677,
+   "mcap_eok": 19426,
    "op_margin": null
   }
  ],
  "events": [
-  {
-   "date": "2026-12-22",
-   "time": "10:00",
-   "name": "롯데렌탈",
-   "code": "089860",
-   "market": "KOSPI",
-   "about": "주식의 포괄적 교환 관련 내용 설명 및 Q&A",
-   "how": "대면 간담회",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801760"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "13:00",
-   "name": "CJ대한통운",
-   "code": "000120",
-   "market": "KOSPI",
-   "about": "1. 기술 경쟁력 및 미래 로드맵 소개",
-   "how": "오프라인 설명회",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800463"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "",
-   "name": "인텔리빅스",
-   "code": "420610",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900207"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "",
-   "name": "누리플랜",
-   "code": "069140",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901382"
-  },
   {
    "date": "2026-12-23",
    "time": "11:30",
@@ -352,13 +230,24 @@
    "how": "",
    "earnings": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900664"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "10:00",
+   "name": "포스코인터내셔널",
+   "code": "047050",
+   "market": "KOSPI",
+   "about": "인도네시아 Andaman 가스전 지분인수 관련 사업전략 및 향후 추진 계획 설명, 질의응답",
+   "how": "웹캐스팅 (Webcasting)",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800121"
   }
  ],
  "stats": {
-  "week": 3,
+  "week": 0,
   "op_up": 0,
   "op_down": 0,
   "turnaround": 0,
-  "ir_upcoming": 2
+  "ir_upcoming": 1
  }
 }
