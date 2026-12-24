@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-24",
+ "as_of": "2026-12-25",
  "lookback_days": 14,
- "generated_at": "2026-12-24T07:27+09:00",
+ "generated_at": "2026-12-25T06:20+09:00",
  "results": [
   {
    "period": "26년 4Q",
@@ -39,7 +39,7 @@
    "date": "2026-12-16",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801175",
-   "mcap_eok": 296515,
+   "mcap_eok": 292317,
    "op_margin": null
   },
   {
@@ -78,94 +78,7 @@
    "date": "2026-12-16",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801247",
-   "mcap_eok": 193564,
-   "op_margin": null
-  },
-  {
-   "period": "26년 4Q",
-   "unit_src": "억원",
-   "sales": {
-    "cur": null,
-    "prev_q": null,
-    "qoq": null,
-    "yago": null,
-    "yoy": null,
-    "yflag": "",
-    "qflag": ""
-   },
-   "op": {
-    "cur": null,
-    "prev_q": null,
-    "qoq": null,
-    "yago": null,
-    "yoy": null,
-    "yflag": "",
-    "qflag": ""
-   },
-   "net": {
-    "cur": null,
-    "prev_q": null,
-    "qoq": null,
-    "yago": null,
-    "yoy": null,
-    "yflag": "",
-    "qflag": ""
-   },
-   "ctrl": {
-    "cur": null,
-    "prev_q": null,
-    "qoq": null,
-    "yago": null,
-    "yoy": null,
-    "yflag": "",
-    "qflag": ""
-   },
-   "name": "오리온",
-   "code": "271560",
-   "market": "KOSPI",
-   "date": "2026-12-10",
-   "consolidated": true,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800165",
-   "mcap_eok": 46446,
-   "op_margin": null
-  },
-  {
-   "period": "26년 4Q",
-   "unit_src": "백만원",
-   "sales": {
-    "cur": null,
-    "prev_q": null,
-    "qoq": null,
-    "yago": null,
-    "yoy": null,
-    "yflag": "",
-    "qflag": ""
-   },
-   "op": {
-    "cur": null,
-    "prev_q": null,
-    "qoq": null,
-    "yago": null,
-    "yoy": null,
-    "yflag": "",
-    "qflag": ""
-   },
-   "net": {
-    "cur": null,
-    "prev_q": null,
-    "qoq": null,
-    "yago": null,
-    "yoy": null,
-    "yflag": "",
-    "qflag": ""
-   },
-   "name": "한국가스공사",
-   "code": "036460",
-   "market": "KOSPI",
-   "date": "2026-12-10",
-   "consolidated": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800127",
-   "mcap_eok": 34617,
+   "mcap_eok": 192149,
    "op_margin": null
   },
   {
@@ -204,33 +117,50 @@
    "date": "2026-12-16",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800597",
-   "mcap_eok": 19426,
+   "mcap_eok": 19453,
+   "op_margin": null
+  },
+  {
+   "period": "26년 4Q",
+   "unit_src": "억원",
+   "sales": {
+    "cur": null,
+    "prev_q": null,
+    "qoq": null,
+    "yago": null,
+    "yoy": null,
+    "yflag": "",
+    "qflag": ""
+   },
+   "op": {
+    "cur": null,
+    "prev_q": null,
+    "qoq": null,
+    "yago": null,
+    "yoy": null,
+    "yflag": "",
+    "qflag": ""
+   },
+   "net": {
+    "cur": null,
+    "prev_q": null,
+    "qoq": null,
+    "yago": null,
+    "yoy": null,
+    "yflag": "",
+    "qflag": ""
+   },
+   "name": "지역난방공사",
+   "code": "071320",
+   "market": "KOSPI",
+   "date": "2026-12-24",
+   "consolidated": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800189",
+   "mcap_eok": 7989,
    "op_margin": null
   }
  ],
  "events": [
-  {
-   "date": "2026-12-23",
-   "time": "11:30",
-   "name": "강원랜드",
-   "code": "035250",
-   "market": "KOSPI",
-   "about": "영업실적리뷰, 영업현황, 주요현안, 질의응답",
-   "how": "간담회",
-   "earnings": true,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800817"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "",
-   "name": "삼진",
-   "code": "032750",
-   "market": "KOSDAQ",
-   "about": "",
-   "how": "",
-   "earnings": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900664"
-  },
   {
    "date": "2026-12-28",
    "time": "10:00",
@@ -241,13 +171,35 @@
    "how": "웹캐스팅 (Webcasting)",
    "earnings": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800121"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "",
+   "name": "KB금융",
+   "code": "105560",
+   "market": "KOSPI",
+   "about": "2026년 3분기 실적 및 시장 주요 관심사항",
+   "how": "One-on-One 및 Group Meeting",
+   "earnings": true,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800215"
+  },
+  {
+   "date": "2027-01-07",
+   "time": "",
+   "name": "신한지주",
+   "code": "055550",
+   "market": "KOSPI",
+   "about": "투자자 관심사항 및 영업현황 등",
+   "how": "1:1 또는 그룹 미팅",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800222"
   }
  ],
  "stats": {
-  "week": 0,
+  "week": 1,
   "op_up": 0,
   "op_down": 0,
   "turnaround": 0,
-  "ir_upcoming": 1
+  "ir_upcoming": 3
  }
 }

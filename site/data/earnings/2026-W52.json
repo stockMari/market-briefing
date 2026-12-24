@@ -2,8 +2,8 @@
  "label": "2026-W52",
  "start": "2026-12-21",
  "end": "2026-12-25",
- "total": 19,
- "headline": "실적 발표 19건 · 수요일 12건으로 최다 · GDP 확정치, PCE 물가",
+ "total": 18,
+ "headline": "실적 발표 18건 · 목요일 7건으로 최다 · PCE 물가, GDP 확정치",
  "days": [
   {
    "date": "2026-12-21",
@@ -54,7 +54,7 @@
       "company": "Paychex, Inc.",
       "date": "2026-12-22",
       "slot": "tns",
-      "mcap_b": 39.4,
+      "mcap_b": 40.2,
       "eps_est": 1.28,
       "eps_act": 1.3,
       "surprise": 1.86,
@@ -80,41 +80,41 @@
   {
    "date": "2026-12-23",
    "dow": "수",
-   "total": 12,
+   "total": 6,
    "bmo": {
-    "total": 1,
+    "total": 0,
     "shown": [],
     "more": [],
-    "small": 1
+    "small": 0
    },
    "amc": {
-    "total": 9,
+    "total": 0,
     "shown": [],
     "more": [],
-    "small": 9
+    "small": 0
    },
    "tns": {
-    "total": 2,
+    "total": 6,
     "shown": [],
     "more": [],
-    "small": 2
+    "small": 6
    },
    "events": [
-    {
-     "date": "2026-12-23",
-     "time": "08:30",
-     "title": "GDP 확정치 (Q3)",
-     "importance": 3,
-     "key": "GDP",
-     "country": "US",
-     "tz": "ET"
-    },
     {
      "date": "2026-12-23",
      "time": "08:30",
      "title": "PCE 물가 (Nov)",
      "importance": 3,
      "key": "PCE",
+     "country": "US",
+     "tz": "ET"
+    },
+    {
+     "date": "2026-12-23",
+     "time": "08:30",
+     "title": "GDP 확정치 (Q3)",
+     "importance": 3,
+     "key": "GDP",
      "country": "US",
      "tz": "ET"
     },
@@ -133,7 +133,7 @@
   {
    "date": "2026-12-24",
    "dow": "목",
-   "total": 2,
+   "total": 7,
    "bmo": {
     "total": 0,
     "shown": [],
@@ -141,16 +141,16 @@
     "small": 0
    },
    "amc": {
-    "total": 2,
+    "total": 6,
     "shown": [],
     "more": [],
-    "small": 2
+    "small": 6
    },
    "tns": {
-    "total": 0,
+    "total": 1,
     "shown": [],
     "more": [],
-    "small": 0
+    "small": 1
    },
    "events": [],
    "checks": []
@@ -238,5 +238,5 @@
   "watchlist": 33,
   "logo_url": "https://financialmodelingprep.com/image-stock/{ticker}.png"
  },
- "generated_at": "2026-12-24T07:24+09:00"
+ "generated_at": "2026-12-25T06:17+09:00"
 }
