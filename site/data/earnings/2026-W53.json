@@ -1,0 +1,238 @@
+{
+ "label": "2026-W53",
+ "start": "2026-12-28",
+ "end": "2027-01-01",
+ "total": 19,
+ "headline": "실적 발표 19건 · 월요일 14건으로 최다",
+ "days": [
+  {
+   "date": "2026-12-28",
+   "dow": "월",
+   "total": 14,
+   "bmo": {
+    "total": 4,
+    "shown": [],
+    "more": [],
+    "small": 4
+   },
+   "amc": {
+    "total": 10,
+    "shown": [],
+    "more": [],
+    "small": 10
+   },
+   "tns": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "events": [],
+   "checks": []
+  },
+  {
+   "date": "2026-12-29",
+   "dow": "화",
+   "total": 2,
+   "bmo": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "amc": {
+    "total": 1,
+    "shown": [],
+    "more": [],
+    "small": 1
+   },
+   "tns": {
+    "total": 1,
+    "shown": [],
+    "more": [],
+    "small": 1
+   },
+   "events": [],
+   "checks": []
+  },
+  {
+   "date": "2026-12-30",
+   "dow": "수",
+   "total": 0,
+   "bmo": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "amc": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "tns": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "events": [],
+   "checks": []
+  },
+  {
+   "date": "2026-12-31",
+   "dow": "목",
+   "total": 2,
+   "bmo": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "amc": {
+    "total": 2,
+    "shown": [],
+    "more": [],
+    "small": 2
+   },
+   "tns": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "events": [
+    {
+     "date": "2026-12-31",
+     "time": "",
+     "title": "한국 증시 휴장 (연말)",
+     "importance": 1,
+     "country": "KR",
+     "tz": "KST",
+     "category": "휴장",
+     "key": ""
+    }
+   ],
+   "checks": []
+  },
+  {
+   "date": "2027-01-01",
+   "dow": "금",
+   "total": 1,
+   "bmo": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "amc": {
+    "total": 1,
+    "shown": [],
+    "more": [],
+    "small": 1
+   },
+   "tns": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "events": [
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "title": "한국·미국 증시 휴장 (신정)",
+     "importance": 1,
+     "country": "KR",
+     "tz": "KST",
+     "category": "휴장",
+     "key": ""
+    }
+   ],
+   "checks": []
+  }
+ ],
+ "later": {
+  "start": "2027-01-04",
+  "end": "2027-01-15",
+  "days": [
+   {
+    "date": "2027-01-05",
+    "dow": "화",
+    "events": [
+     "10:00 ISM 제조업 (Dec)"
+    ],
+    "earnings": []
+   },
+   {
+    "date": "2027-01-06",
+    "dow": "수",
+    "events": [
+     "08:15 ADP 민간고용 (Dec)"
+    ],
+    "earnings": []
+   },
+   {
+    "date": "2027-01-07",
+    "dow": "목",
+    "events": [
+     "10:00 ISM 서비스업 (Dec)"
+    ],
+    "earnings": []
+   },
+   {
+    "date": "2027-01-08",
+    "dow": "금",
+    "events": [
+     "08:30 비농업 고용 (Dec)",
+     "08:30 실업률 (Dec)"
+    ],
+    "earnings": []
+   },
+   {
+    "date": "2027-01-13",
+    "dow": "수",
+    "events": [
+     "08:30 소비자물가(CPI) (Dec)"
+    ],
+    "earnings": []
+   },
+   {
+    "date": "2027-01-14",
+    "dow": "목",
+    "events": [
+     "08:30 생산자물가(PPI) (Dec)"
+    ],
+    "earnings": [
+     "TSM(장전)",
+     "JPM(장전)",
+     "MS(장전)",
+     "WFC(장전)",
+     "C(장전)",
+     "BLK(장전)",
+     "IBN"
+    ]
+   },
+   {
+    "date": "2027-01-15",
+    "dow": "금",
+    "events": [
+     "08:30 소매판매 (Dec)"
+    ],
+    "earnings": [
+     "BAC(장전)",
+     "UNH(장전)"
+    ]
+   }
+  ],
+  "min_mcap_b": 100
+ },
+ "filters": {
+  "min_mcap_b": 8,
+  "per_slot": 6,
+  "watchlist": 33,
+  "logo_url": "https://financialmodelingprep.com/image-stock/{ticker}.png"
+ },
+ "generated_at": "2026-12-26T06:31+09:00"
+}
