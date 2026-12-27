@@ -298,7 +298,9 @@ def build_site(site_dir: Path, preview_path: Path | None = None) -> list[Path]:
     if HAS_BUYBACK:
         out = site_dir / "buyback" / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
-        bb = json.loads(bb_path.read_text(encoding="utf-8"))
+        from .buyback import mark_picks
+        from .config import load_config
+        bb = mark_picks(json.loads(bb_path.read_text(encoding="utf-8")), load_config().get("buyback", {}))
         out.write_text(_env().get_template("buyback.html").render(b=bb, manifest=man, root="../", standalone=True),
                        encoding="utf-8")
         written.append(out)

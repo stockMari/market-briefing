@@ -259,6 +259,36 @@ def calc_pace(p: dict, last: date, days_done: int, price: float | None, avg_valu
     }
 
 
+def mark_picks(b: dict, bc: dict) -> dict:
+    """'지금 매수 후보' 고르기: 조건을 모두 만족하는 곳에 점수와 이유를 붙이고, 목록 맨 위로 올림.
+
+    점수(100) = 매입 비중 40 (평소 거래대금의 30%에서 만점) + 소각 목적 25 + 시총 대비 규모 20 (5%에서 만점)
+              + 남은 기간 15 (20거래일에서 만점). 순서를 정하는 용도일 뿐, 수익률이 검증된 점수는 아님."""
+    r = {"min_value_pct": 10, "min_done_pct": 5, "min_ratio": 0.8, "min_days_left": 5, "min_avg_value_eok": 5,
+         "max_price_chg": 20, **(bc.get("pick") or {})}
+    selling = {d["code"] for d in b.get("disposals", [])}
+    for p in b["plans"]:
+        p["pick"] = None
+        c = p.get("pace")
+        if not c or c.get("value_pct") is None or c.get("done_pct") is None or p.get("price_chg") is None:
+            continue
+        why = p.get("why") or ""
+        burn = "소각" in why and "소각하지" not in why
+        if not (burn or re.search("주주|주가|주식가격", why)):      # 임직원 보상만을 위한 매입은 제외
+            continue
+        if (c["value_pct"] < r["min_value_pct"] or c["done_pct"] < r["min_done_pct"] or c["ratio"] < r["min_ratio"]
+                or c["days_left"] < r["min_days_left"] or c["avg_value"] < r["min_avg_value_eok"] * 1e8
+                or p["price_chg"] > r["max_price_chg"] or c["unseen"] or p["code"] in selling):
+            continue
+        part = lambda v, full: min(max(v / full, 0), 1)  # noqa: E731
+        p["pick"] = {"burn": burn, "falling": p["price_chg"] <= -5,
+                     "score": round(40 * part(c["value_pct"], 30) + 25 * burn + 20 * part(p.get("cap_pct") or 0, 5)
+                                    + 15 * part(c["days_left"], 20))}
+    b["plans"].sort(key=lambda p: -(p["pick"]["score"] if p["pick"] else -1))   # 나머지는 원래 순서 유지
+    b["pick_rule"] = r
+    return b
+
+
 def add_progress(plans: list[dict], run_date: date, log, bc: dict | None = None):
     """KRX 기타법인 순매수로 매입 진행 정도 추정 + 시총 대비 규모, 결정 후 주가 변화."""
     try:

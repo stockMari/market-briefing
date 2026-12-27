@@ -12,6 +12,31 @@
 
 <main>
 <div class="wrap">
+  {%- if b.pick_rule %}{% set picks = b.plans | selectattr('pick') | list %}{% set k = b.pick_rule %}
+  <section class="panel bb-picks" id="picks" aria-labelledby="h-picks">
+    <div class="panel-head">
+      <div><span class="kicker">Buy candidates</span><h2 id="h-picks">지금 매수 후보</h2></div>
+      <span class="note">자사주 매입 조건을 모두 통과한 {{ picks | length }}곳</span>
+    </div>
+    {%- if picks %}
+    <div class="bb-pick-grid">
+      {%- for p in picks %}{% set c = p.pace %}
+      <article class="bb-pick">
+        <div class="bb-pick-top"><span><a href="{{ p.url }}" target="_blank" rel="noopener"><b>{{ p.name }}</b></a> <span class="code">{{ p.code }}</span>{% if p.market == 'KOSDAQ' %} <span class="mkt">KQ</span>{% endif %}</span><b class="num">{{ p.pick.score }}점</b></div>
+        <p>회사가 앞으로 <b class="num">{{ c.days_left }}</b>거래일 동안 하루 <b class="num">{{ '{:,.1f}'.format(c.need_amt / 1e8) }}억</b>씩 살 차례
+          <br><span class="note">평소 하루 거래대금 {{ '{:,.1f}'.format(c.avg_value / 1e8) }}억의 <b class="num">{{ '%.0f' | format(c.value_pct) }}%</b> · 시총 대비 <span class="num">{{ '%.1f' | format(p.cap_pct or 0) }}%</span></span></p>
+        <p class="note">매입 시작 후 주가 <b class="num {{ p.price_chg | sign }}">{{ p.price_chg | pct(1) }}</b> · ~{{ p.end | md }}</p>
+        <p>{% if p.pick.burn %}<span class="bst st-진행중">산 뒤 소각</span> {% endif %}{% if c.group == 'rush' %}<span class="bst st-진행중">몰아서 사야 함</span> {% endif %}{% if p.pick.falling %}<span class="bst">⚠ 매입 중에도 하락</span> {% endif %}{% if c.heavy %}<span class="bst">⚠ 거래가 적음</span>{% endif %}</p>
+      </article>
+      {%- endfor %}
+    </div>
+    {%- else %}<p class="note">지금은 조건을 모두 통과한 곳이 없습니다.</p>{% endif %}
+    <p class="note bb-note"><b>고르는 조건</b>: ① 앞으로 하루 살 금액이 평소 거래대금의 {{ k.min_value_pct }}% 이상 ② 실제로 사고 있음(전체 거래의 {{ k.min_done_pct }}% 이상, 추정) ③ 매입이 끝물이 아님(속도 {{ k.min_ratio }}배 이상, {{ k.min_days_left }}거래일 이상 남음) ④ 평소 거래대금 {{ k.min_avg_value_eok }}억 이상 ⑤ 시작 후 {{ k.max_price_chg }}% 넘게 오르지 않음 ⑥ 최근 자사주 처분 결정이 없고 임직원 보상만을 위한 매입이 아님.
+      점수는 매입 비중 40 + 소각 목적 25 + 시총 대비 규모 20 + 남은 기간 15점이에요.
+      <br><b>꼭 알아두세요</b>: 자사주 수급만 본 자동 선별이고 실적·업황·가치평가는 보지 않았어요. 이 조건으로 사면 오른다는 검증도 아직 없습니다. 매입이 끝나면 받쳐 주던 힘도 사라져요. 투자 판단은 본인 책임입니다.</p>
+  </section>
+  {%- endif %}
+
   <div class="bb-stats">
     <div><span class="note">매입 진행 중</span><b class="num">{{ st.active }}건</b></div>
     <div><span class="note">진행 중 매입 규모</span><b class="num">{% if st.active_amount >= 1e12 %}{{ '%.1f' | format(st.active_amount / 1e12) }}조원{% else %}{{ (st.active_amount / 1e8) | num }}억원{% endif %}</b></div>
@@ -34,7 +59,7 @@
         </tr></thead>
         <tbody>
         {%- for p in items %}{% set c = p.pace %}
-          <tr>
+          <tr{% if p.pick %} class="bb-hit"{% endif %}>
             <td><a href="{{ p.url }}" target="_blank" rel="noopener"><b>{{ p.name }}</b></a> <span class="code">{{ p.code }}</span>{% if p.market == 'KOSDAQ' %} <span class="mkt">KQ</span>{% endif %}
               <br><span class="co">총 {{ eok(p.amount or 0) }} · {{ p.start | md }}~{{ p.end | md }} · 추정 {{ p.progress_pct }}% 매입</span></td>
             <td class="r num"><b>{{ '%.1f' | format(c.ratio) }}배</b></td>
@@ -77,7 +102,7 @@
         </tr></thead>
         <tbody>
         {%- for p in big %}{% set c = p.pace %}
-          <tr>
+          <tr{% if p.pick %} class="bb-hit"{% endif %}>
             <td><a href="{{ p.url }}" target="_blank" rel="noopener"><b>{{ p.name }}</b></a> <span class="code">{{ p.code }}</span>{% if p.market == 'KOSDAQ' %} <span class="mkt">KQ</span>{% endif %}
               <br><span class="co">남은 금액 {{ eok(c.remain_amt) }} · ~{{ p.end | md }} · 추정 {{ p.progress_pct }}% 매입</span></td>
             <td class="r num"><b>{{ '%.0f%%' | format(c.value_pct) }}</b></td>
@@ -119,7 +144,7 @@
         </tr></thead>
         <tbody>
         {%- for p in b.plans %}
-          <tr data-status="{{ p.status }}" {% if p.status != '진행 중' %}hidden{% endif %}>
+          <tr {% if p.pick %}class="bb-hit" {% endif %}data-status="{{ p.status }}" {% if p.status != '진행 중' %}hidden{% endif %}>
             <td><a href="{{ p.url }}" target="_blank" rel="noopener"><b>{{ p.name }}</b></a> <span class="code">{{ p.code }}</span>{% if p.market == 'KOSDAQ' %} <span class="mkt">KQ</span>{% endif %}
               <br><span class="co">{{ p.decided | md }} 결정 · {{ p.why | truncate(28, True, '…') }}</span></td>
             <td>{{ '직접' if p.kind == 'direct' else '신탁' }}</td>
@@ -140,6 +165,7 @@
     <p class="note bb-note">
       <b>추정 진행률</b> = 매입 기간 동안 그 종목의 <b>기타법인 누적 순매수</b> ÷ 매입 예정 주식 수. 회사가 장내에서 직접 사면 거래소 통계상 '기타법인'으로 잡히는 점을 이용한 <b>추정치</b>예요.
       다른 법인의 매매도 섞이고, <b>신탁</b> 매입은 증권사(금융투자) 쪽으로 잡힐 수 있어 신탁은 특히 참고용입니다. 신탁의 예정 주식 수는 계약금액 ÷ 현재가로 계산했어요.
+      색칠된 줄은 위의 <b>지금 매수 후보</b>예요.
       회사 이름을 누르면 DART 공시 원문으로 이동합니다.
     </p>
   </section>
