@@ -322,6 +322,15 @@ table.us-fixed col.c-name { width: 40%; }
 @media (max-width: 700px) { .bb-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .bb-stats > div { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; display: grid; gap: 2px; }
 .bb-stats b { font-size: 22px; }
+.bb-picks { border: 2px solid var(--accent-line); }
+.bb-pick-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 12px; }
+.bb-pick { background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: var(--radius); padding: 12px 14px; font-size: 14px; }
+.bb-pick a { text-decoration: none; } .bb-pick a:hover { text-decoration: underline; }
+.bb-pick p { margin: 8px 0 0; line-height: 1.6; }
+.bb-pick-top { display: flex; justify-content: space-between; gap: 8px; }
+.bb-pick-top .num { color: var(--accent); white-space: nowrap; }
+.bb-pick .bst { background: var(--surface); display: inline-block; }
+.bb-table tr.bb-hit td { background: var(--accent-soft); }
 .bb-table td { vertical-align: middle; }
 .bb-table td:first-child { white-space: normal; min-width: 180px; }
 .bb-table a { text-decoration: none; }
@@ -426,6 +435,46 @@ table.us-fixed col.c-name { width: 40%; }
 
 <main>
 <div class="wrap">
+  <section class="panel bb-picks" id="picks" aria-labelledby="h-picks">
+    <div class="panel-head">
+      <div><span class="kicker">Buy candidates</span><h2 id="h-picks">지금 매수 후보</h2></div>
+      <span class="note">자사주 매입 조건을 모두 통과한 4곳</span>
+    </div>
+    <div class="bb-pick-grid">
+      <article class="bb-pick">
+        <div class="bb-pick-top"><span><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030000228" target="_blank" rel="noopener"><b>방림</b></a> <span class="code">003610</span></span><b class="num">100점</b></div>
+        <p>회사가 앞으로 <b class="num">24</b>거래일 동안 하루 <b class="num">2.1억</b>씩 살 차례
+          <br><span class="note">평소 하루 거래대금 5.6억의 <b class="num">38%</b> · 시총 대비 <span class="num">4.9%</span></span></p>
+        <p class="note">매입 시작 후 주가 <b class="num up">+8.1%</b> · ~2/1</p>
+        <p><span class="bst st-진행중">산 뒤 소각</span> <span class="bst">⚠ 거래가 적음</span></p>
+      </article>
+      <article class="bb-pick">
+        <div class="bb-pick-top"><span><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261103000268" target="_blank" rel="noopener"><b>크래프톤</b></a> <span class="code">259960</span></span><b class="num">79점</b></div>
+        <p>회사가 앞으로 <b class="num">26</b>거래일 동안 하루 <b class="num">42.1억</b>씩 살 차례
+          <br><span class="note">평소 하루 거래대금 217.4억의 <b class="num">19%</b> · 시총 대비 <span class="num">3.4%</span></span></p>
+        <p class="note">매입 시작 후 주가 <b class="num up">+1.8%</b> · ~2/3</p>
+        <p><span class="bst st-진행중">산 뒤 소각</span> </p>
+      </article>
+      <article class="bb-pick">
+        <div class="bb-pick-top"><span><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000158" target="_blank" rel="noopener"><b>에스디바이오센서</b></a> <span class="code">137310</span></span><b class="num">62점</b></div>
+        <p>회사가 앞으로 <b class="num">29</b>거래일 동안 하루 <b class="num">3.1억</b>씩 살 차례
+          <br><span class="note">평소 하루 거래대금 6.8억의 <b class="num">45%</b> · 시총 대비 <span class="num">1.7%</span></span></p>
+        <p class="note">매입 시작 후 주가 <b class="num down">-12.2%</b> · ~2/10</p>
+        <p><span class="bst st-진행중">몰아서 사야 함</span> <span class="bst">⚠ 매입 중에도 하락</span> <span class="bst">⚠ 거래가 적음</span></p>
+      </article>
+      <article class="bb-pick">
+        <div class="bb-pick-top"><span><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000372" target="_blank" rel="noopener"><b>멀티캠퍼스</b></a> <span class="code">067280</span> <span class="mkt">KQ</span></span><b class="num">48점</b></div>
+        <p>회사가 앞으로 <b class="num">52</b>거래일 동안 하루 <b class="num">0.9억</b>씩 살 차례
+          <br><span class="note">평소 하루 거래대금 5.5억의 <b class="num">16%</b> · 시총 대비 <span class="num">2.8%</span></span></p>
+        <p class="note">매입 시작 후 주가 <b class="num up">+1.5%</b> · ~3/16</p>
+        <p></p>
+      </article>
+    </div>
+    <p class="note bb-note"><b>고르는 조건</b>: ① 앞으로 하루 살 금액이 평소 거래대금의 10% 이상 ② 실제로 사고 있음(전체 거래의 5% 이상, 추정) ③ 매입이 끝물이 아님(속도 0.8배 이상, 5거래일 이상 남음) ④ 평소 거래대금 5억 이상 ⑤ 시작 후 20% 넘게 오르지 않음 ⑥ 최근 자사주 처분 결정이 없고 임직원 보상만을 위한 매입이 아님.
+      점수는 매입 비중 40 + 소각 목적 25 + 시총 대비 규모 20 + 남은 기간 15점이에요.
+      <br><b>꼭 알아두세요</b>: 자사주 수급만 본 자동 선별이고 실적·업황·가치평가는 보지 않았어요. 이 조건으로 사면 오른다는 검증도 아직 없습니다. 매입이 끝나면 받쳐 주던 힘도 사라져요. 투자 판단은 본인 책임입니다.</p>
+  </section>
+
   <div class="bb-stats">
     <div><span class="note">매입 진행 중</span><b class="num">189건</b></div>
     <div><span class="note">진행 중 매입 규모</span><b class="num">3.7조원</b></div>
@@ -511,7 +560,7 @@ table.us-fixed col.c-name { width: 40%; }
             <td class="r num">86.4%<br><span class="co">평소 0.18억</span></td>
             <td><span class="bst">사기 어려울 수 있음</span> </td>
           </tr>
-          <tr>
+          <tr class="bb-hit">
             <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000158" target="_blank" rel="noopener"><b>에스디바이오센서</b></a> <span class="code">137310</span>
               <br><span class="co">총 130억 · 11/11~2/10 · 추정 27.2% 매입</span></td>
             <td class="r num"><b>1.5배</b></td>
@@ -720,7 +769,7 @@ table.us-fixed col.c-name { width: 40%; }
             <td class="r num">41일</td>
             <td><span class="bst">사기 어려울 수 있음</span> </td>
           </tr>
-          <tr>
+          <tr class="bb-hit">
             <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000158" target="_blank" rel="noopener"><b>에스디바이오센서</b></a> <span class="code">137310</span>
               <br><span class="co">남은 금액 89.6억 · ~2/10 · 추정 27.2% 매입</span></td>
             <td class="r num"><b>45%</b></td>
@@ -742,7 +791,7 @@ table.us-fixed col.c-name { width: 40%; }
             <td class="r num">3일</td>
             <td><span class="bst">사기 어려울 수 있음</span> </td>
           </tr>
-          <tr>
+          <tr class="bb-hit">
             <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030000228" target="_blank" rel="noopener"><b>방림</b></a> <span class="code">003610</span>
               <br><span class="co">남은 금액 50.6억 · ~2/1 · 추정 55.6% 매입</span></td>
             <td class="r num"><b>38%</b></td>
@@ -863,7 +912,7 @@ table.us-fixed col.c-name { width: 40%; }
             <td class="r num">48일</td>
             <td></td>
           </tr>
-          <tr>
+          <tr class="bb-hit">
             <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261103000268" target="_blank" rel="noopener"><b>크래프톤</b></a> <span class="code">259960</span>
               <br><span class="co">남은 금액 1,094억 · ~2/3 · 추정 66.4% 매입</span></td>
             <td class="r num"><b>19%</b></td>
@@ -929,7 +978,7 @@ table.us-fixed col.c-name { width: 40%; }
             <td class="r num">13일</td>
             <td></td>
           </tr>
-          <tr>
+          <tr class="bb-hit">
             <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000372" target="_blank" rel="noopener"><b>멀티캠퍼스</b></a> <span class="code">067280</span> <span class="mkt">KQ</span>
               <br><span class="co">남은 금액 46.3억 · ~3/16 · 추정 12.4% 매입</span></td>
             <td class="r num"><b>16%</b></td>
@@ -1055,6 +1104,59 @@ table.us-fixed col.c-name { width: 40%; }
           <th>기간 경과</th><th>추정 진행률 <span class="note">(기타법인)</span></th><th class="r">주가<br><span class="note">시작 후</span></th><th>상태</th>
         </tr></thead>
         <tbody>
+          <tr class="bb-hit" data-status="진행 중" >
+            <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030000228" target="_blank" rel="noopener"><b>방림</b></a> <span class="code">003610</span>
+              <br><span class="co">10/30 결정 · 자기주식 취득 후 소각을 통한 주가안정 및 주주가치 제고</span></td>
+            <td>직접</td>
+            <td class="r num">100억<br><span class="co">1,808,318주</span></td>
+            <td class="r num">4.94%</td>
+            <td><div class="pbar"><i style="width: 59%"></i></div><span class="co">11/2~2/1 · 59%</span></td>
+            <td>
+              <div class="pbar acc"><i style="width: 55.6%"></i></div>
+              <span class="co num">55.6% · 누적 +1,005,732주</span></td>
+            <td class="r num up">+8.05%</td>
+            <td><span class="bst st-진행중">진행 중</span></td>
+          </tr>
+          <tr class="bb-hit" data-status="진행 중" >
+            <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261103000268" target="_blank" rel="noopener"><b>크래프톤</b></a> <span class="code">259960</span>
+              <br><span class="co">11/3 결정 · 자기주식 취득 및 소각을 통한 주주가치 제고</span></td>
+            <td>직접</td>
+            <td class="r num">3,000억<br><span class="co">1,651,073주</span></td>
+            <td class="r num">3.35%</td>
+            <td><div class="pbar"><i style="width: 57%"></i></div><span class="co">11/4~2/3 · 57%</span></td>
+            <td>
+              <div class="pbar acc"><i style="width: 66.4%"></i></div>
+              <span class="co num">66.4% · 누적 +1,095,676주</span></td>
+            <td class="r num up">+1.81%</td>
+            <td><span class="bst st-진행중">진행 중</span></td>
+          </tr>
+          <tr class="bb-hit" data-status="진행 중" >
+            <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000158" target="_blank" rel="noopener"><b>에스디바이오센서</b></a> <span class="code">137310</span>
+              <br><span class="co">11/10 결정 · 자기주식 취득을 통한 
+주주환원정책 이행 및 주주가치 제고</span></td>
+            <td>직접</td>
+            <td class="r num">130억<br><span class="co">1,954,888주</span></td>
+            <td class="r num">1.71%</td>
+            <td><div class="pbar"><i style="width: 49%"></i></div><span class="co">11/11~2/10 · 49%</span></td>
+            <td>
+              <div class="pbar acc"><i style="width: 27.2%"></i></div>
+              <span class="co num">27.2% · 누적 +530,927주</span></td>
+            <td class="r num down">-12.19%</td>
+            <td><span class="bst st-진행중">진행 중</span></td>
+          </tr>
+          <tr class="bb-hit" data-status="진행 중" >
+            <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000372" target="_blank" rel="noopener"><b>멀티캠퍼스</b></a> <span class="code">067280</span> <span class="mkt">KQ</span>
+              <br><span class="co">12/16 결정 · 주가 안정 및 주주가치 제고</span></td>
+            <td>직접</td>
+            <td class="r num">50억<br><span class="co">173,010주</span></td>
+            <td class="r num">2.76%</td>
+            <td><div class="pbar"><i style="width: 10%"></i></div><span class="co">12/17~3/16 · 10%</span></td>
+            <td>
+              <div class="pbar acc"><i style="width: 12.4%"></i></div>
+              <span class="co num">12.4% · 누적 +21,501주</span></td>
+            <td class="r num up">+1.50%</td>
+            <td><span class="bst st-진행중">진행 중</span></td>
+          </tr>
           <tr data-status="진행 중" >
             <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000135" target="_blank" rel="noopener"><b>메타바이오메드</b></a> <span class="code">059210</span> <span class="mkt">KQ</span>
               <br><span class="co">12/21 결정 · 자기주식 취득 및 소각을 통한 
@@ -1475,19 +1577,6 @@ table.us-fixed col.c-name { width: 40%; }
             <td><span class="bst st-진행중">진행 중</span></td>
           </tr>
           <tr data-status="진행 중" >
-            <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030000228" target="_blank" rel="noopener"><b>방림</b></a> <span class="code">003610</span>
-              <br><span class="co">10/30 결정 · 자기주식 취득 후 소각을 통한 주가안정 및 주주가치 제고</span></td>
-            <td>직접</td>
-            <td class="r num">100억<br><span class="co">1,808,318주</span></td>
-            <td class="r num">4.94%</td>
-            <td><div class="pbar"><i style="width: 59%"></i></div><span class="co">11/2~2/1 · 59%</span></td>
-            <td>
-              <div class="pbar acc"><i style="width: 55.6%"></i></div>
-              <span class="co num">55.6% · 누적 +1,005,732주</span></td>
-            <td class="r num up">+8.05%</td>
-            <td><span class="bst st-진행중">진행 중</span></td>
-          </tr>
-          <tr data-status="진행 중" >
             <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109000095" target="_blank" rel="noopener"><b>아즈텍WB</b></a> <span class="code">032080</span> <span class="mkt">KQ</span>
               <br><span class="co">11/9 결정 · 주가 안정 및 주주가치 제고</span></td>
             <td>신탁</td>
@@ -1857,19 +1946,6 @@ table.us-fixed col.c-name { width: 40%; }
             <td><span class="bst st-진행중">진행 중</span></td>
           </tr>
           <tr data-status="진행 중" >
-            <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261103000268" target="_blank" rel="noopener"><b>크래프톤</b></a> <span class="code">259960</span>
-              <br><span class="co">11/3 결정 · 자기주식 취득 및 소각을 통한 주주가치 제고</span></td>
-            <td>직접</td>
-            <td class="r num">3,000억<br><span class="co">1,651,073주</span></td>
-            <td class="r num">3.35%</td>
-            <td><div class="pbar"><i style="width: 57%"></i></div><span class="co">11/4~2/3 · 57%</span></td>
-            <td>
-              <div class="pbar acc"><i style="width: 66.4%"></i></div>
-              <span class="co num">66.4% · 누적 +1,095,676주</span></td>
-            <td class="r num up">+1.81%</td>
-            <td><span class="bst st-진행중">진행 중</span></td>
-          </tr>
-          <tr data-status="진행 중" >
             <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000136" target="_blank" rel="noopener"><b>TYM</b></a> <span class="code">002900</span>
               <br><span class="co">11/11 결정 · 주주가치 제고</span></td>
             <td>직접</td>
@@ -2130,19 +2206,6 @@ table.us-fixed col.c-name { width: 40%; }
               <div class="pbar acc"><i style="width: 67.5%"></i></div>
               <span class="co num">67.5% · 누적 +69,470주</span></td>
             <td class="r num up">+4.07%</td>
-            <td><span class="bst st-진행중">진행 중</span></td>
-          </tr>
-          <tr data-status="진행 중" >
-            <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000372" target="_blank" rel="noopener"><b>멀티캠퍼스</b></a> <span class="code">067280</span> <span class="mkt">KQ</span>
-              <br><span class="co">12/16 결정 · 주가 안정 및 주주가치 제고</span></td>
-            <td>직접</td>
-            <td class="r num">50억<br><span class="co">173,010주</span></td>
-            <td class="r num">2.76%</td>
-            <td><div class="pbar"><i style="width: 10%"></i></div><span class="co">12/17~3/16 · 10%</span></td>
-            <td>
-              <div class="pbar acc"><i style="width: 12.4%"></i></div>
-              <span class="co num">12.4% · 누적 +21,501주</span></td>
-            <td class="r num up">+1.50%</td>
             <td><span class="bst st-진행중">진행 중</span></td>
           </tr>
           <tr data-status="진행 중" >
@@ -2722,20 +2785,6 @@ table.us-fixed col.c-name { width: 40%; }
               <div class="pbar acc"><i style="width: 1.0%"></i></div>
               <span class="co num">1.0% · 누적 +9,442주</span></td>
             <td class="r num up">+19.48%</td>
-            <td><span class="bst st-진행중">진행 중</span></td>
-          </tr>
-          <tr data-status="진행 중" >
-            <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000158" target="_blank" rel="noopener"><b>에스디바이오센서</b></a> <span class="code">137310</span>
-              <br><span class="co">11/10 결정 · 자기주식 취득을 통한 
-주주환원정책 이행 및 주주가치 제고</span></td>
-            <td>직접</td>
-            <td class="r num">130억<br><span class="co">1,954,888주</span></td>
-            <td class="r num">1.71%</td>
-            <td><div class="pbar"><i style="width: 49%"></i></div><span class="co">11/11~2/10 · 49%</span></td>
-            <td>
-              <div class="pbar acc"><i style="width: 27.2%"></i></div>
-              <span class="co num">27.2% · 누적 +530,927주</span></td>
-            <td class="r num down">-12.19%</td>
             <td><span class="bst st-진행중">진행 중</span></td>
           </tr>
           <tr data-status="진행 중" >
@@ -5278,6 +5327,7 @@ table.us-fixed col.c-name { width: 40%; }
     <p class="note bb-note">
       <b>추정 진행률</b> = 매입 기간 동안 그 종목의 <b>기타법인 누적 순매수</b> ÷ 매입 예정 주식 수. 회사가 장내에서 직접 사면 거래소 통계상 '기타법인'으로 잡히는 점을 이용한 <b>추정치</b>예요.
       다른 법인의 매매도 섞이고, <b>신탁</b> 매입은 증권사(금융투자) 쪽으로 잡힐 수 있어 신탁은 특히 참고용입니다. 신탁의 예정 주식 수는 계약금액 ÷ 현재가로 계산했어요.
+      색칠된 줄은 위의 <b>지금 매수 후보</b>예요.
       회사 이름을 누르면 DART 공시 원문으로 이동합니다.
     </p>
   </section>
