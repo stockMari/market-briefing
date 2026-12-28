@@ -223,6 +223,7 @@ tr.both td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
 .asset-top b { font-size: 14px; }
 .asset-val { font-size: 18px; font-weight: 600; }
 .asset .spark { margin-top: 4px; max-width: 100%; }
+#funds .grid-2 { margin-top: 18px; }
 
 /* intraday */
 .intraday { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
@@ -437,7 +438,7 @@ table.us-fixed col.c-name { width: 40%; }
     </div>
     <nav class="toc" aria-label="목차">
       <a href="#indices">주요 지수</a><a href="#flows">투자자 수급</a><a href="#sectors">업종</a>
-      <a href="#highs">52주 신고가·신저가</a><a href="#buyers">순매수 상위</a><a href="#credit">신용잔고</a>
+      <a href="#highs">52주 신고가·신저가</a><a href="#buyers">순매수 상위</a>
     </nav>
   </div>
 </section>
@@ -1401,15 +1402,6 @@ table.us-fixed col.c-name { width: 40%; }
     </div>
   </section>
 
-  <!-- 9. 신용잔고 -->
-  <section class="panel" id="credit" aria-labelledby="h-credit">
-    <div class="panel-head">
-      <div><span class="kicker">Margin balance</span><h2 id="h-credit">주요 종목 신용잔고</h2></div>
-      <span class="note">KOSPI 시가총액 상위 20 · 10/21 기준</span>
-    </div>
-    <p class="placeholder">데이터 출처를 확정하는 중입니다. 종목별 신용잔고를 받을 곳이 정해지면 이 자리에 표와 추이 그래프가 들어갑니다.</p>
-  </section>
-
   <section class="panel summary" aria-labelledby="h-news">
     <div class="panel-head"><h2 id="h-news">오늘의 중요 뉴스</h2><span class="note">텔레그램 · 블로그</span></div>
     <p class="placeholder">보류 중입니다. 텔레그램 채널과 블로그 주소를 정하면 4~5단계에서 이 자리에 5~10개를 넣습니다.</p>
@@ -1560,7 +1552,7 @@ table.us-fixed col.c-name { width: 40%; }
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.5.1/echarts.min.js"></script>
 <script>window.echarts || document.write('<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"><\/script>');</script>
-<script id="chart-data" type="application/json">{"mode": "daily", "unit": "일", "indices": [{"name": "KOSPI", "region": "한국", "close": 5735.66, "change": 182.92, "change_pct": 3.29, "base_date": "2026-10-20", "end_date": "2026-10-21"}, {"name": "KOSDAQ", "region": "한국", "close": 792.76, "change": 10.79, "change_pct": 1.38, "base_date": "2026-10-20", "end_date": "2026-10-21"}, {"name": "다우", "region": "미국", "close": 52856.09, "change": 360.21, "change_pct": 0.69, "base_date": "2026-10-20", "end_date": "2026-10-21"}, {"name": "나스닥", "region": "미국", "close": 26702.86, "change": 278.04, "change_pct": 1.05, "base_date": "2026-10-20", "end_date": "2026-10-21"}, {"name": "S&P500", "region": "미국", "close": 7757.17, "change": 44.6, "change_pct": 0.58, "base_date": "2026-10-20", "end_date": "2026-10-21"}, {"name": "닛케이225", "region": "아시아", "close": 64676.93, "change": 601.51, "change_pct": 0.94, "base_date": "2026-10-20", "end_date": "2026-10-21"}, {"name": "상해종합", "region": "아시아", "close": 3715.51, "change": -19.86, "change_pct": -0.53, "base_date": "2026-10-20", "end_date": "2026-10-21"}, {"name": "대만가권", "region": "아시아", "close": 46709.2, "change": 416.27, "change_pct": 0.9, "base_date": "2026-10-20", "end_date": "2026-10-21"}], "intraday": {}, "flows": {"unit": "억원", "current": {"KOSPI": {"외국인": 6498, "기관": -817, "개인": -11159}, "KOSDAQ": {"외국인": -1756, "기관": 1055, "개인": 553}}, "trend": {"KOSPI": {"외국인": [4486, 71, 479, -4987, -32682, -29937, -20646, 1194, -1080, -17577, -26188, -20767, -20110, -45789, -11791, -37582, 3204, 947, -5221, 6498], "기관": [15322, 15190, -1295, 3233, -10169, 1037, -7993, 3252, 4155, -37, -7101, -16750, -1338, 16685, 8119, 17121, -6403, 10378, -9565, -817]}, "KOSDAQ": {"외국인": [-478, -995, -566, -476, 538, -1305, -713, 2290, -1767, 1151, -2499, 780, -130, 1339, -2128, 2223, -931, -1618, -1772, -1756], "기관": [226, -285, -952, 106, -730, 66, 482, 5675, 936, 1082, -2098, -1075, -2196, 459, -1787, -1609, 1709, 686, -1012, 1055]}, "labels": ["9/18", "9/21", "9/22", "9/23", "9/28", "9/29", "9/30", "10/1", "10/2", "10/6", "10/7", "10/8", "10/12", "10/13", "10/14", "10/15", "10/16", "10/19", "10/20", "10/21"]}}, "sectors": {"KOSPI": [{"name": "의료·정밀기기", "change_pct": 5.44}, {"name": "전기·전자", "change_pct": 4.98}, {"name": "유통", "change_pct": 2.17}, {"name": "건설", "change_pct": 2.12}, {"name": "일반서비스", "change_pct": 1.81}, {"name": "증권", "change_pct": 1.66}, {"name": "전기·가스", "change_pct": 1.59}, {"name": "기계·장비", "change_pct": 1.09}, {"name": "보험", "change_pct": 0.9}, {"name": "제약", "change_pct": 0.87}, {"name": "화학", "change_pct": 0.85}, {"name": "운송·창고", "change_pct": 0.61}, {"name": "IT 서비스", "change_pct": 0.4}, {"name": "운송장비·부품", "change_pct": 0.21}, {"name": "부동산", "change_pct": 0.19}, {"name": "음식료·담배", "change_pct": -0.13}, {"name": "비금속", "change_pct": -0.54}, {"name": "오락·문화", "change_pct": -0.79}, {"name": "종이·목재", "change_pct": -0.85}, {"name": "섬유·의류", "change_pct": -1.04}, {"name": "통신", "change_pct": -1.66}, {"name": "금속", "change_pct": -1.91}], "KOSDAQ": [{"name": "일반서비스", "change_pct": 3.01}, {"name": "비금속", "change_pct": 2.74}, {"name": "기계·장비", "change_pct": 1.9}, {"name": "섬유·의류", "change_pct": 1.73}, {"name": "전기·전자", "change_pct": 1.7}, {"name": "기타제조", "change_pct": 1.25}, {"name": "화학", "change_pct": 1.14}, {"name": "금속", "change_pct": 1.06}, {"name": "의료·정밀기기", "change_pct": 0.93}, {"name": "제약", "change_pct": 0.58}, {"name": "운송장비·부품", "change_pct": 0.52}, {"name": "IT 서비스", "change_pct": 0.48}, {"name": "유통", "change_pct": 0.43}, {"name": "운송·창고", "change_pct": 0.31}, {"name": "건설", "change_pct": 0.19}, {"name": "금융", "change_pct": 0.19}, {"name": "음식료·담배", "change_pct": 0.17}, {"name": "출판·매체복제", "change_pct": -0.43}, {"name": "오락·문화", "change_pct": -0.76}, {"name": "통신", "change_pct": -0.98}, {"name": "종이·목재", "change_pct": -1.18}]}, "highGroups": [{"sector": "기계·장비", "counts": {"together": 1, "leader": 1, "solo": 0, "mixed": 0}}, {"sector": "금속", "counts": {"together": 0, "leader": 1, "solo": 0, "mixed": 0}}], "lowGroups": [{"sector": "IT 서비스", "counts": {"together": 0, "leader": 0, "solo": 0, "mixed": 6}}, {"sector": "전기·전자", "counts": {"together": 0, "leader": 0, "solo": 1, "mixed": 4}}, {"sector": "화학", "counts": {"together": 0, "leader": 0, "solo": 1, "mixed": 4}}, {"sector": "금속", "counts": {"together": 3, "leader": 0, "solo": 0, "mixed": 1}}, {"sector": "제약", "counts": {"together": 0, "leader": 0, "solo": 1, "mixed": 3}}, {"sector": "기타금융", "counts": {"together": 0, "leader": 0, "solo": 1, "mixed": 2}}, {"sector": "음식료·담배", "counts": {"together": 3, "leader": 0, "solo": 0, "mixed": 0}}, {"sector": "운송·창고", "counts": {"together": 0, "leader": 0, "solo": 0, "mixed": 2}}, {"sector": "운송장비·부품", "counts": {"together": 0, "leader": 0, "solo": 0, "mixed": 2}}, {"sector": "유통", "counts": {"together": 0, "leader": 0, "solo": 0, "mixed": 2}}, {"sector": "일반서비스", "counts": {"together": 0, "leader": 0, "solo": 0, "mixed": 2}}, {"sector": "종이·목재", "counts": {"together": 2, "leader": 0, "solo": 0, "mixed": 0}}, {"sector": "금융", "counts": {"together": 0, "leader": 0, "solo": 0, "mixed": 1}}, {"sector": "기계·장비", "counts": {"together": 0, "leader": 0, "solo": 0, "mixed": 1}}, {"sector": "부동산", "counts": {"together": 0, "leader": 0, "solo": 0, "mixed": 1}}, {"sector": "오락·문화", "counts": {"together": 1, "leader": 0, "solo": 0, "mixed": 0}}, {"sector": "의료·정밀기기", "counts": {"together": 0, "leader": 0, "solo": 0, "mixed": 1}}, {"sector": "증권", "counts": {"together": 0, "leader": 0, "solo": 0, "mixed": 1}}], "highVerdicts": {"together": "섹터 동반", "leader": "섹터 동반 + 주도주", "solo": "개별 강세(개인기)", "mixed": "혼조"}, "lowVerdicts": {"together": "섹터 동반 약세", "leader": "섹터 약세 + 낙폭 과대", "solo": "개별 약세", "mixed": "혼조"}, "creditTrend": null, "usGainers": [], "usSmallCapB": 20, "usHighSectors": []}</script>
+<script id="chart-data" type="application/json">{"mode": "daily", "unit": "일", "indices": [{"name": "KOSPI", "region": "한국", "close": 5735.66, "change": 182.92, "change_pct": 3.29, "base_date": "2026-10-20", "end_date": "2026-10-21"}, {"name": "KOSDAQ", "region": "한국", "close": 792.76, "change": 10.79, "change_pct": 1.38, "base_date": "2026-10-20", "end_date": "2026-10-21"}, {"name": "다우", "region": "미국", "close": 52856.09, "change": 360.21, "change_pct": 0.69, "base_date": "2026-10-20", "end_date": "2026-10-21"}, {"name": "나스닥", "region": "미국", "close": 26702.86, "change": 278.04, "change_pct": 1.05, "base_date": "2026-10-20", "end_date": "2026-10-21"}, {"name": "S&P500", "region": "미국", "close": 7757.17, "change": 44.6, "change_pct": 0.58, "base_date": "2026-10-20", "end_date": "2026-10-21"}, {"name": "닛케이225", "region": "아시아", "close": 64676.93, "change": 601.51, "change_pct": 0.94, "base_date": "2026-10-20", "end_date": "2026-10-21"}, {"name": "상해종합", "region": "아시아", "close": 3715.51, "change": -19.86, "change_pct": -0.53, "base_date": "2026-10-20", "end_date": "2026-10-21"}, {"name": "대만가권", "region": "아시아", "close": 46709.2, "change": 416.27, "change_pct": 0.9, "base_date": "2026-10-20", "end_date": "2026-10-21"}], "intraday": {}, "flows": {"unit": "억원", "current": {"KOSPI": {"외국인": 6498, "기관": -817, "개인": -11159}, "KOSDAQ": {"외국인": -1756, "기관": 1055, "개인": 553}}, "trend": {"KOSPI": {"외국인": [4486, 71, 479, -4987, -32682, -29937, -20646, 1194, -1080, -17577, -26188, -20767, -20110, -45789, -11791, -37582, 3204, 947, -5221, 6498], "기관": [15322, 15190, -1295, 3233, -10169, 1037, -7993, 3252, 4155, -37, -7101, -16750, -1338, 16685, 8119, 17121, -6403, 10378, -9565, -817]}, "KOSDAQ": {"외국인": [-478, -995, -566, -476, 538, -1305, -713, 2290, -1767, 1151, -2499, 780, -130, 1339, -2128, 2223, -931, -1618, -1772, -1756], "기관": [226, -285, -952, 106, -730, 66, 482, 5675, 936, 1082, -2098, -1075, -2196, 459, -1787, -1609, 1709, 686, -1012, 1055]}, "labels": ["9/18", "9/21", "9/22", "9/23", "9/28", "9/29", "9/30", "10/1", "10/2", "10/6", "10/7", "10/8", "10/12", "10/13", "10/14", "10/15", "10/16", "10/19", "10/20", "10/21"]}}, "sectors": {"KOSPI": [{"name": "의료·정밀기기", "change_pct": 5.44}, {"name": "전기·전자", "change_pct": 4.98}, {"name": "유통", "change_pct": 2.17}, {"name": "건설", "change_pct": 2.12}, {"name": "일반서비스", "change_pct": 1.81}, {"name": "증권", "change_pct": 1.66}, {"name": "전기·가스", "change_pct": 1.59}, {"name": "기계·장비", "change_pct": 1.09}, {"name": "보험", "change_pct": 0.9}, {"name": "제약", "change_pct": 0.87}, {"name": "화학", "change_pct": 0.85}, {"name": "운송·창고", "change_pct": 0.61}, {"name": "IT 서비스", "change_pct": 0.4}, {"name": "운송장비·부품", "change_pct": 0.21}, {"name": "부동산", "change_pct": 0.19}, {"name": "음식료·담배", "change_pct": -0.13}, {"name": "비금속", "change_pct": -0.54}, {"name": "오락·문화", "change_pct": -0.79}, {"name": "종이·목재", "change_pct": -0.85}, {"name": "섬유·의류", "change_pct": -1.04}, {"name": "통신", "change_pct": -1.66}, {"name": "금속", "change_pct": -1.91}], "KOSDAQ": [{"name": "일반서비스", "change_pct": 3.01}, {"name": "비금속", "change_pct": 2.74}, {"name": "기계·장비", "change_pct": 1.9}, {"name": "섬유·의류", "change_pct": 1.73}, {"name": "전기·전자", "change_pct": 1.7}, {"name": "기타제조", "change_pct": 1.25}, {"name": "화학", "change_pct": 1.14}, {"name": "금속", "change_pct": 1.06}, {"name": "의료·정밀기기", "change_pct": 0.93}, {"name": "제약", "change_pct": 0.58}, {"name": "운송장비·부품", "change_pct": 0.52}, {"name": "IT 서비스", "change_pct": 0.48}, {"name": "유통", "change_pct": 0.43}, {"name": "운송·창고", "change_pct": 0.31}, {"name": "건설", "change_pct": 0.19}, {"name": "금융", "change_pct": 0.19}, {"name": "음식료·담배", "change_pct": 0.17}, {"name": "출판·매체복제", "change_pct": -0.43}, {"name": "오락·문화", "change_pct": -0.76}, {"name": "통신", "change_pct": -0.98}, {"name": "종이·목재", "change_pct": -1.18}]}, "highGroups": [{"sector": "기계·장비", "counts": {"together": 1, "leader": 1, "solo": 0, "mixed": 0}}, {"sector": "금속", "counts": {"together": 0, "leader": 1, "solo": 0, "mixed": 0}}], "lowGroups": [{"sector": "IT 서비스", "counts": {"together": 0, "leader": 0, "solo": 0, "mixed": 6}}, {"sector": "전기·전자", "counts": {"together": 0, "leader": 0, "solo": 1, "mixed": 4}}, {"sector": "화학", "counts": {"together": 0, "leader": 0, "solo": 1, "mixed": 4}}, {"sector": "금속", "counts": {"together": 3, "leader": 0, "solo": 0, "mixed": 1}}, {"sector": "제약", "counts": {"together": 0, "leader": 0, "solo": 1, "mixed": 3}}, {"sector": "기타금융", "counts": {"together": 0, "leader": 0, "solo": 1, "mixed": 2}}, {"sector": "음식료·담배", "counts": {"together": 3, "leader": 0, "solo": 0, "mixed": 0}}, {"sector": "운송·창고", "counts": {"together": 0, "leader": 0, "solo": 0, "mixed": 2}}, {"sector": "운송장비·부품", "counts": {"together": 0, "leader": 0, "solo": 0, "mixed": 2}}, {"sector": "유통", "counts": {"together": 0, "leader": 0, "solo": 0, "mixed": 2}}, {"sector": "일반서비스", "counts": {"together": 0, "leader": 0, "solo": 0, "mixed": 2}}, {"sector": "종이·목재", "counts": {"together": 2, "leader": 0, "solo": 0, "mixed": 0}}, {"sector": "금융", "counts": {"together": 0, "leader": 0, "solo": 0, "mixed": 1}}, {"sector": "기계·장비", "counts": {"together": 0, "leader": 0, "solo": 0, "mixed": 1}}, {"sector": "부동산", "counts": {"together": 0, "leader": 0, "solo": 0, "mixed": 1}}, {"sector": "오락·문화", "counts": {"together": 1, "leader": 0, "solo": 0, "mixed": 0}}, {"sector": "의료·정밀기기", "counts": {"together": 0, "leader": 0, "solo": 0, "mixed": 1}}, {"sector": "증권", "counts": {"together": 0, "leader": 0, "solo": 0, "mixed": 1}}], "highVerdicts": {"together": "섹터 동반", "leader": "섹터 동반 + 주도주", "solo": "개별 강세(개인기)", "mixed": "혼조"}, "lowVerdicts": {"together": "섹터 동반 약세", "leader": "섹터 약세 + 낙폭 과대", "solo": "개별 약세", "mixed": "혼조"}, "fundsTrend": null, "usGainers": [], "usSmallCapB": 20, "usHighSectors": []}</script>
 <script>
 (function () {
   "use strict";
@@ -1825,31 +1817,30 @@ table.us-fixed col.c-name { width: 40%; }
     }));
   }
 
-  // 9. 시장 전체 신용융자 잔고
-  function drawCredit(T) {
-    var c = mount("c-credit"); if (!c) return;
-    var ct = D.creditTrend;
-    if (!ct) { c.dispose(); delete charts["c-credit"]; return; }
-    var mk = [["KOSPI", T.kospi], ["KOSDAQ", T.kosdaq]];
-    c.setOption(Object.assign(base(T), {
-      legend: { top: 0, left: 0, icon: "roundRect", itemWidth: 10, itemHeight: 3, textStyle: { color: T.ink2 } },
-      grid: { left: 8, right: 44, top: 30, bottom: 4, containLabel: true },
-      xAxis: catAxis(T, ct.labels, { boundaryGap: false, axisLabel: { color: T.muted, fontSize: 11, fontFamily: T.mono, hideOverlap: true } }),
-      yAxis: Object.assign(valueAxis(T, function (v) { return v + "조"; }), { scale: true }),
-      tooltip: Object.assign(base(T).tooltip, {
-        trigger: "axis", axisPointer: { type: "line", lineStyle: { color: T.muted, type: "dashed" } },
-        formatter: function (ps) {
-          return "<b>" + ps[0].name + "</b> 신용융자 잔고<br>" + ps.map(function (p) { return row(p.color, p.seriesName, p.value.toFixed(2) + "조"); }).join("");
-        },
-      }),
-      series: mk.map(function (m) {
-        var data = ct[m[0]];
-        return {
-          name: m[0], type: "line", color: m[1], data: data, showSymbol: false, symbolSize: 5, lineStyle: { width: 2 },
-          endLabel: { show: true, fontFamily: T.mono, fontSize: 11, color: T.ink2, formatter: function (p) { return p.value.toFixed(1); } },
-        };
-      }),
-    }));
+  // 증시 자금: 신용잔고 · 예탁금 추이
+  function drawFunds(T) {
+    var ft = D.fundsTrend; if (!ft) return;
+    [["c-credit", [["코스피", ft.KOSPI, T.kospi], ["코스닥", ft.KOSDAQ, T.kosdaq]]], ["c-deposit", [["투자자예탁금", ft.deposit, T.foreign]]]].forEach(function (g) {
+      var c = mount(g[0]); if (!c) return;
+      c.setOption(Object.assign(base(T), {
+        legend: { show: g[1].length > 1, top: 0, left: 0, icon: "roundRect", itemWidth: 10, itemHeight: 3, textStyle: { color: T.ink2 } },
+        grid: { left: 8, right: 44, top: 30, bottom: 4, containLabel: true },
+        xAxis: catAxis(T, ft.labels, { boundaryGap: false, axisLabel: { color: T.muted, fontSize: 11, fontFamily: T.mono, hideOverlap: true } }),
+        yAxis: Object.assign(valueAxis(T, function (v) { return v + "조"; }), { scale: true }),
+        tooltip: Object.assign(base(T).tooltip, {
+          trigger: "axis", axisPointer: { type: "line", lineStyle: { color: T.muted, type: "dashed" } },
+          formatter: function (ps) {
+            return "<b>" + ps[0].name + "</b><br>" + ps.map(function (p) { return row(p.color, p.seriesName, p.value.toFixed(2) + "조"); }).join("");
+          },
+        }),
+        series: g[1].map(function (m) {
+          return {
+            name: m[0], type: "line", color: m[2], data: m[1], showSymbol: false, symbolSize: 5, lineStyle: { width: 2 },
+            endLabel: { show: true, fontFamily: T.mono, fontSize: 11, color: T.ink2, formatter: function (p) { return p.value.toFixed(1); } },
+          };
+        }),
+      }));
+    });
   }
 
   // 나스닥 급등 상위 — 가로 막대
@@ -1978,7 +1969,7 @@ table.us-fixed col.c-name { width: 40%; }
     drawSectors(T);
     drawHL(T, "c-highs", D.highGroups, D.highVerdicts);
     drawHL(T, "c-lows", D.lowGroups, D.lowVerdicts);
-    drawCredit(T);
+    drawFunds(T);
     drawUsGainers(T);
     drawUsHighs(T);
   }
