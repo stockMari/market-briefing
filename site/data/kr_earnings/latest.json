@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "lookback_days": 14,
- "generated_at": "2026-12-28T10:47+09:00",
+ "generated_at": "2026-12-29T06:19+09:00",
  "results": [
   {
    "period": "26년 4Q",
@@ -39,7 +39,7 @@
    "date": "2026-12-16",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801175",
-   "mcap_eok": 292317,
+   "mcap_eok": 284970,
    "op_margin": null
   },
   {
@@ -78,7 +78,7 @@
    "date": "2026-12-16",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801247",
-   "mcap_eok": 192149,
+   "mcap_eok": 188964,
    "op_margin": null
   },
   {
@@ -117,7 +117,7 @@
    "date": "2026-12-16",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800597",
-   "mcap_eok": 19453,
+   "mcap_eok": 19508,
    "op_margin": null
   },
   {
@@ -156,7 +156,7 @@
    "date": "2026-12-24",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800189",
-   "mcap_eok": 7989,
+   "mcap_eok": 7943,
    "op_margin": null
   }
  ],
@@ -171,6 +171,39 @@
    "how": "웹캐스팅 (Webcasting)",
    "earnings": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800121"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "",
+   "name": "마크로젠",
+   "code": "038290",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900250"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "",
+   "name": "아이지넷",
+   "code": "462980",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900151"
+  },
+  {
+   "date": "2027-01-04",
+   "time": "",
+   "name": "우리금융지주",
+   "code": "316140",
+   "market": "KOSPI",
+   "about": "투자자 관심사항 등",
+   "how": "비대면 One-on-One 또는 그룹 미팅",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800621"
   },
   {
    "date": "2027-01-04",
@@ -204,6 +237,17 @@
    "how": "1:1 또는 그룹 미팅",
    "earnings": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800222"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "",
+   "name": "파인테크닉스",
+   "code": "106240",
+   "market": "KOSDAQ",
+   "about": "",
+   "how": "",
+   "earnings": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900142"
   }
  ],
  "stats": {
@@ -211,6 +255,6 @@
   "op_up": 0,
   "op_down": 0,
   "turnaround": 0,
-  "ir_upcoming": 4
+  "ir_upcoming": 5
  }
 }

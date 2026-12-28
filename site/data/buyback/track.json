@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-24",
- "since": "2025-12-28",
- "generated_at": "2026-12-28T11:22+09:00",
+ "as_of": "2026-12-28",
+ "since": "2025-12-29",
+ "generated_at": "2026-12-29T06:27+09:00",
  "tested": 301,
  "failed": 0,
  "rule": {
@@ -11,6 +11,25 @@
   "cost_pct": 0.25
  },
  "closed": [
+  {
+   "name": "대창",
+   "code": "012800",
+   "market": "KOSPI",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000165",
+   "signal": "2026-12-04",
+   "plan_end": "2026-12-30",
+   "sell_plan": "2026-12-28",
+   "buy_date": "2026-12-07",
+   "buy": 940.0,
+   "state": "매도",
+   "sell_date": "2026-12-28",
+   "sell": 928.0,
+   "at": "close",
+   "reason": "종료 2일 전",
+   "ret": -1.53,
+   "ret_alt": null,
+   "bench": -3.79
+  },
   {
    "name": "제일기획",
    "code": "030000",
@@ -603,23 +622,6 @@
  ],
  "open": [
   {
-   "name": "대창",
-   "code": "012800",
-   "market": "KOSPI",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000165",
-   "signal": "2026-12-04",
-   "plan_end": "2026-12-30",
-   "sell_plan": "2026-12-28",
-   "buy_date": "2026-12-07",
-   "buy": 940.0,
-   "state": "보유 중",
-   "sell_date": "2026-12-24",
-   "sell": 975.0,
-   "at": "close",
-   "ret": 3.47,
-   "bench": -1.78
-  },
-  {
    "name": "삼성E&A",
    "code": "028050",
    "market": "KOSPI",
@@ -630,11 +632,11 @@
    "buy_date": "2026-12-01",
    "buy": 61300.0,
    "state": "보유 중",
-   "sell_date": "2026-12-24",
-   "sell": 70900.0,
+   "sell_date": "2026-12-28",
+   "sell": 68300.0,
    "at": "close",
-   "ret": 15.41,
-   "bench": -0.55
+   "ret": 11.17,
+   "bench": -2.58
   },
   {
    "name": "방림",
@@ -647,11 +649,11 @@
    "buy_date": "2026-11-04",
    "buy": 5870.0,
    "state": "보유 중",
-   "sell_date": "2026-12-24",
-   "sell": 6310.0,
+   "sell_date": "2026-12-28",
+   "sell": 6210.0,
    "at": "close",
-   "ret": 7.25,
-   "bench": -9.33
+   "ret": 5.54,
+   "bench": -11.18
   },
   {
    "name": "현대그린푸드",
@@ -664,11 +666,11 @@
    "buy_date": "2026-11-25",
    "buy": 20200.0,
    "state": "보유 중",
-   "sell_date": "2026-12-24",
+   "sell_date": "2026-12-28",
    "sell": 20050.0,
    "at": "close",
    "ret": -0.99,
-   "bench": 9.1
+   "bench": 6.86
   },
   {
    "name": "크래프톤",
@@ -681,11 +683,11 @@
    "buy_date": "2026-11-05",
    "buy": 209000.0,
    "state": "보유 중",
-   "sell_date": "2026-12-24",
-   "sell": 197200.0,
+   "sell_date": "2026-12-28",
+   "sell": 200000.0,
    "at": "close",
-   "ret": -5.9,
-   "bench": -5.98
+   "ret": -4.56,
+   "bench": -7.9
   },
   {
    "name": "매커스",
@@ -698,11 +700,11 @@
    "buy_date": "2026-11-09",
    "buy": 22900.0,
    "state": "보유 중",
-   "sell_date": "2026-12-24",
-   "sell": 35600.0,
+   "sell_date": "2026-12-28",
+   "sell": 34700.0,
    "at": "close",
-   "ret": 55.21,
-   "bench": 15.4
+   "ret": 51.28,
+   "bench": 15.48
   },
   {
    "name": "에스디바이오센서",
@@ -715,11 +717,11 @@
    "buy_date": "2026-11-18",
    "buy": 7340.0,
    "state": "보유 중",
-   "sell_date": "2026-12-24",
-   "sell": 6340.0,
+   "sell_date": "2026-12-28",
+   "sell": 6320.0,
    "at": "close",
-   "ret": -13.87,
-   "bench": 2.89
+   "ret": -14.15,
+   "bench": 0.79
   },
   {
    "name": "멀티캠퍼스",
@@ -732,38 +734,38 @@
    "buy_date": "2026-12-22",
    "buy": 30800.0,
    "state": "보유 중",
-   "sell_date": "2026-12-24",
+   "sell_date": "2026-12-28",
    "sell": 30500.0,
    "at": "close",
    "ret": -1.22,
-   "bench": -2.94
+   "bench": -2.88
   }
  ],
  "wait": [],
  "stats": {
-  "n": 31,
-  "win": 48,
-  "avg": -1.11,
-  "median": -0.87,
+  "n": 32,
+  "win": 47,
+  "avg": -1.13,
+  "median": -1.02,
   "best": 15.29,
   "worst": -18.34,
   "avg_wo_best": -1.66,
-  "bench": -2.62,
-  "excess": 1.51,
-  "beat": 52,
+  "bench": -2.66,
+  "excess": 1.53,
+  "beat": 53,
   "t": 0.4
  },
  "stats_open": {
-  "n": 8,
-  "win": 50,
-  "avg": 7.42,
-  "median": 1.24,
-  "best": 55.21,
-  "worst": -13.87,
-  "avg_wo_best": 0.59,
-  "bench": 0.85,
-  "excess": 6.57,
-  "beat": 75,
+  "n": 7,
+  "win": 43,
+  "avg": 6.72,
+  "median": -0.99,
+  "best": 51.28,
+  "worst": -14.15,
+  "avg_wo_best": -0.7,
+  "bench": -0.2,
+  "excess": 6.93,
+  "beat": 71,
   "t": 1.1
  },
  "stats_alt": {
