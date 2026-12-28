@@ -1,0 +1,23 @@
+## robots ERR ConnectTimeout HTTPSConnectionPool(host='freesis.kofia.or.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='freesis.kofia.or.kr', port=443) at 0x7f403c55cc20>, 'Connection to freesis.kofia.or.kr timed out. (connect timeout=20)'))
+
+## home 200 text/html 990
+## STATSCU0100000060BO ERR ConnectTimeout HTTPSConnectionPool(host='freesis.kofia.or.kr', port=443): Max retries exceeded with url: /meta/getMetaDataList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='freesis.kofia.or.kr', port=443) at 0x7f403b0b5c40>, 'Connection to freesis.kofia.or.kr timed out. (connect timeout=30)'))
+## STATSCU0100000070BO ERR ConnectTimeout HTTPSConnectionPool(host='freesis.kofia.or.kr', port=443): Max retries exceeded with url: /meta/getMetaDataList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='freesis.kofia.or.kr', port=443) at 0x7f403b6ba480>, 'Connection to freesis.kofia.or.kr timed out. (connect timeout=30)'))
+## /stat/FreeSIS.do?parentDivId=MSIS10000000000000&serviceId=STATSCU0100000060 ERR ConnectTimeout HTTPSConnectionPool(host='freesis.kofia.or.kr', port=443): Max retries exceeded with url: /stat/FreeSIS.do?parentDivId=MSIS10000000000000&serviceId=STATSCU0100000060 (Caused by ConnectTimeoutError(<HTTPSConnection(host='freesis.kofia.or.kr', port=443) at 0x7f403b0b5940>, 'Connection to freesis.kofia
+## /stat/FreeSIS.do?parentDivId=MSIS10000000000000&serviceId=STATSCU0100000070 200 application/json;charset=UTF-8 0
+
+## /stat/STATSCU0100000060.xml ERR ConnectTimeout HTTPSConnectionPool(host='freesis.kofia.or.kr', port=443): Max retries exceeded with url: /common/error.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='freesis.kofia.or.kr', port=443) at 0x7f403b0b6900>, 'Connection to freesis.kofia.or.kr timed out. (connect timeout=20)'))
+## /ui/STATSCU0100000060.xml 200 text/html 898
+## /meta/STATSCU0100000060BO.xml ERR ConnectTimeout HTTPSConnectionPool(host='freesis.kofia.or.kr', port=443): Max retries exceeded with url: /meta/STATSCU0100000060BO.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='freesis.kofia.or.kr', port=443) at 0x7f403b0b7bf0>, 'Connection to freesis.kofia.or.kr timed out. (connect timeout=20)'))
+KRX 로그인 시도...
+KRX 로그인 완료.
+  로그인 시간: 2026-12-28 15:02:47
+  만료 시간: 2026-12-28 16:02:47
+코스피              시가       고가       저가       종가        거래량            거래대금            상장시가총액
+2026-12-22  5261.63  5289.79  5152.49  5173.41  169452172  12016257894906  4244316722365961
+2026-12-23  5200.64  5312.77  5177.49  5223.44  207095180  12823496872230  4283993751589579
+2026-12-24  5293.32  5297.60  5230.48  5246.43  166543790  10979437601812  4304231531844126
+2026-12-28  5173.20  5234.55  5125.49  5144.21  144556737   9331243051175  4219260572478855
+코스닥             시가      고가      저가      종가        거래량           거래대금           상장시가총액
+2026-12-24  746.56  748.84  733.91  737.23  537538250  7542546055799  423207738914318
+2026-12-28  730.41  745.32  725.46  736.02  395391252  5735622721893  422590447261580
