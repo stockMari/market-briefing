@@ -250,25 +250,6 @@ def build_sample(mode: str, run_date: date, cfg: dict) -> dict:
     shared = [s for s in big if s[0] in {r["code"] for r in top_f}][:4]
     top_i = top_list(shared + rng.sample([s for s in STOCKS if s not in shared], 12), 3800)
 
-    # 9. 신용잔고 (KOSPI 시총 상위)
-    n_credit = cfg["credit"]["top_n_by_market_cap"]
-    credit_rows = []
-    for i, (code, name, market, sector) in enumerate([s for s in STOCKS if s[2] == "KOSPI"][:n_credit]):
-        ratio = _round(abs(rng.gauss(0.6, 0.45)) + 0.05)
-        credit_rows.append({
-            "rank": i + 1, "code": code, "name": name,
-            "credit_eok": int(rng.uniform(300, 9000) if i > 1 else rng.uniform(9000, 21000)),
-            "ratio": ratio, "ratio_change_pp": _round(rng.gauss(0.02, 0.06) * scale, 2),
-            "change_pct": _round(sector_pct[(market, sector)] + rng.gauss(0.5, 2.0) * scale),
-        })
-    k, q = 11.8, 8.9
-    credit_trend = {"labels": labels, "KOSPI": [], "KOSDAQ": []}
-    for _ in labels:
-        k += rng.gauss(0.12, 0.18) * (1 if mode == "weekly" else 0.3)
-        q += rng.gauss(0.03, 0.12) * (1 if mode == "weekly" else 0.3)
-        credit_trend["KOSPI"].append(_round(k, 2))
-        credit_trend["KOSDAQ"].append(_round(q, 2))
-
     return {
         "mode": mode,
         "label": per.label,
@@ -285,7 +266,6 @@ def build_sample(mode: str, run_date: date, cfg: dict) -> dict:
         "highs": highs,
         "lows": lows,
         "top_buyers": {"외국인": top_f, "기관": top_i},
-        "credit": {"unit": "억원", "as_of": per.end.isoformat(), "stocks": credit_rows,
-                   "market_trend": credit_trend, "source_pending": True},
+        "funds": None,
         "news": None,
     }

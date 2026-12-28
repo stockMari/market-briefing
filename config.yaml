@@ -52,10 +52,6 @@ judgment:
 top_buyers:
   count: 10                   # 상위 몇 종목까지 보여줄지
 
-# 9. 주요 종목 신용잔고
-credit:
-  top_n_by_market_cap: 20     # KOSPI 시가총액 상위 몇 종목
-
 # 나스닥 52주 신고가 · 급등주
 us:
   enabled: true

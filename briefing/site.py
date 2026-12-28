@@ -159,8 +159,11 @@ def _by_region(indices):
 def save_report(report: dict, site_dir: Path) -> Path:
     path = site_dir / "data" / report["mode"] / f"{report['label']}.json"
     path.parent.mkdir(parents=True, exist_ok=True)
-    if report.get("us") is None and path.exists():   # 이번에 나스닥을 못 받았으면 같은 리포트의 이전 내용 유지
-        report["us"] = json.loads(path.read_text(encoding="utf-8")).get("us")
+    if path.exists():   # 이번에 나스닥·증시 자금을 못 받았으면 같은 리포트의 이전 내용 유지
+        old = json.loads(path.read_text(encoding="utf-8"))
+        for k in ("us", "funds"):
+            if report.get(k) is None:
+                report[k] = old.get(k)
     path.write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
     return path
 
@@ -250,7 +253,7 @@ def _chart_payload(report: dict) -> dict:
                       for g in group_by_sector(report["lows"], LOW_VERDICTS)],
         "highVerdicts": HIGH_VERDICTS,
         "lowVerdicts": LOW_VERDICTS,
-        "creditTrend": report["credit"]["market_trend"],
+        "fundsTrend": (report.get("funds") or {}).get("trend"),
         "usGainers": [{"ticker": g["ticker"], "name": g["name"], "pct": g["change_pct"], "high": g["is_high"],
                        "mcap": g["mcap_b"], "small": is_small_cap(g, report["us"])}
                       for g in (report.get("us") or {}).get("gainers", [])],

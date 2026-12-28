@@ -257,6 +257,13 @@ def build_report(mode: str, run_date: date, cfg: dict, log=print) -> dict:
     intraday = collect_intraday(cfg, per, indices, log, daily_closes)
     log("[+] 유동성 지표")
     assets = collect_assets(cfg, per, run_date, log)
+    log("[+] 증시 자금 (예탁금·신용)")
+    funds = None
+    try:
+        from .funds import collect_funds
+        funds = collect_funds(per.end, mode == "weekly", log)
+    except Exception as e:  # noqa: BLE001  실패해도 리포트는 만듦
+        log(f"  ! 증시 자금 실패: {e}")
     log("[3/6] 투자자별 수급")
     flows = collect_flows(cfg, per, cal, log)
     log("[4/6] 업종")
@@ -296,9 +303,7 @@ def build_report(mode: str, run_date: date, cfg: dict, log=print) -> dict:
         "highs": highs,
         "lows": lows,
         "top_buyers": top,
-        # 9번 신용잔고: 종목별 출처를 확정하면 채웁니다
-        "credit": {"unit": "억원", "as_of": per.end.isoformat(), "stocks": [],
-                   "market_trend": None, "source_pending": True},
+        "funds": funds,
         "us": us,
         "events": events,
         "news": None,

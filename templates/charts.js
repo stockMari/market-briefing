@@ -261,31 +261,30 @@
     }));
   }
 
-  // 9. 시장 전체 신용융자 잔고
-  function drawCredit(T) {
-    var c = mount("c-credit"); if (!c) return;
-    var ct = D.creditTrend;
-    if (!ct) { c.dispose(); delete charts["c-credit"]; return; }
-    var mk = [["KOSPI", T.kospi], ["KOSDAQ", T.kosdaq]];
-    c.setOption(Object.assign(base(T), {
-      legend: { top: 0, left: 0, icon: "roundRect", itemWidth: 10, itemHeight: 3, textStyle: { color: T.ink2 } },
-      grid: { left: 8, right: 44, top: 30, bottom: 4, containLabel: true },
-      xAxis: catAxis(T, ct.labels, { boundaryGap: false, axisLabel: { color: T.muted, fontSize: 11, fontFamily: T.mono, hideOverlap: true } }),
-      yAxis: Object.assign(valueAxis(T, function (v) { return v + "조"; }), { scale: true }),
-      tooltip: Object.assign(base(T).tooltip, {
-        trigger: "axis", axisPointer: { type: "line", lineStyle: { color: T.muted, type: "dashed" } },
-        formatter: function (ps) {
-          return "<b>" + ps[0].name + "</b> 신용융자 잔고<br>" + ps.map(function (p) { return row(p.color, p.seriesName, p.value.toFixed(2) + "조"); }).join("");
-        },
-      }),
-      series: mk.map(function (m) {
-        var data = ct[m[0]];
-        return {
-          name: m[0], type: "line", color: m[1], data: data, showSymbol: false, symbolSize: 5, lineStyle: { width: 2 },
-          endLabel: { show: true, fontFamily: T.mono, fontSize: 11, color: T.ink2, formatter: function (p) { return p.value.toFixed(1); } },
-        };
-      }),
-    }));
+  // 증시 자금: 신용잔고 · 예탁금 추이
+  function drawFunds(T) {
+    var ft = D.fundsTrend; if (!ft) return;
+    [["c-credit", [["코스피", ft.KOSPI, T.kospi], ["코스닥", ft.KOSDAQ, T.kosdaq]]], ["c-deposit", [["투자자예탁금", ft.deposit, T.foreign]]]].forEach(function (g) {
+      var c = mount(g[0]); if (!c) return;
+      c.setOption(Object.assign(base(T), {
+        legend: { show: g[1].length > 1, top: 0, left: 0, icon: "roundRect", itemWidth: 10, itemHeight: 3, textStyle: { color: T.ink2 } },
+        grid: { left: 8, right: 44, top: 30, bottom: 4, containLabel: true },
+        xAxis: catAxis(T, ft.labels, { boundaryGap: false, axisLabel: { color: T.muted, fontSize: 11, fontFamily: T.mono, hideOverlap: true } }),
+        yAxis: Object.assign(valueAxis(T, function (v) { return v + "조"; }), { scale: true }),
+        tooltip: Object.assign(base(T).tooltip, {
+          trigger: "axis", axisPointer: { type: "line", lineStyle: { color: T.muted, type: "dashed" } },
+          formatter: function (ps) {
+            return "<b>" + ps[0].name + "</b><br>" + ps.map(function (p) { return row(p.color, p.seriesName, p.value.toFixed(2) + "조"); }).join("");
+          },
+        }),
+        series: g[1].map(function (m) {
+          return {
+            name: m[0], type: "line", color: m[2], data: m[1], showSymbol: false, symbolSize: 5, lineStyle: { width: 2 },
+            endLabel: { show: true, fontFamily: T.mono, fontSize: 11, color: T.ink2, formatter: function (p) { return p.value.toFixed(1); } },
+          };
+        }),
+      }));
+    });
   }
 
   // 나스닥 급등 상위 — 가로 막대
@@ -414,7 +413,7 @@
     drawSectors(T);
     drawHL(T, "c-highs", D.highGroups, D.highVerdicts);
     drawHL(T, "c-lows", D.lowGroups, D.lowVerdicts);
-    drawCredit(T);
+    drawFunds(T);
     drawUsGainers(T);
     drawUsHighs(T);
   }
