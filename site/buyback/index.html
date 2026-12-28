@@ -330,6 +330,9 @@ table.us-fixed col.c-name { width: 40%; }
 .bb-pick-top { display: flex; justify-content: space-between; gap: 8px; }
 .bb-pick-top .num { color: var(--accent); white-space: nowrap; }
 .bb-pick .bst { background: var(--surface); display: inline-block; }
+.bb-verdict { margin: 0 0 12px; font-size: 16px; line-height: 1.6; }
+.bb-h3 { margin: 18px 0 8px; font-size: 15px; }
+.bb-more { margin-top: 12px; } .bb-more summary { cursor: pointer; font-size: 14px; font-weight: 600; }
 .bb-table tr.bb-hit td { background: var(--accent-soft); }
 .bb-table td { vertical-align: middle; }
 .bb-table td:first-child { white-space: normal; min-width: 180px; }
@@ -472,7 +475,266 @@ table.us-fixed col.c-name { width: 40%; }
     </div>
     <p class="note bb-note"><b>고르는 조건</b>: ① 앞으로 하루 살 금액이 평소 거래대금의 10% 이상 ② 실제로 사고 있음(전체 거래의 5% 이상, 추정) ③ 매입이 끝물이 아님(속도 0.8배 이상, 5거래일 이상 남음) ④ 평소 거래대금 5억 이상 ⑤ 시작 후 20% 넘게 오르지 않음 ⑥ 최근 자사주 처분 결정이 없고 임직원 보상만을 위한 매입이 아님.
       점수는 매입 비중 40 + 소각 목적 25 + 시총 대비 규모 20 + 남은 기간 15점이에요.
-      <br><b>꼭 알아두세요</b>: 자사주 수급만 본 자동 선별이고 실적·업황·가치평가는 보지 않았어요. 이 조건으로 사면 오른다는 검증도 아직 없습니다. 매입이 끝나면 받쳐 주던 힘도 사라져요. 투자 판단은 본인 책임입니다.</p>
+      <br><b>꼭 알아두세요</b>: 자사주 수급만 본 자동 선별이고 실적·업황·가치평가는 보지 않았어요. 지난 성적은 바로 아래 성적표에서 확인하세요. 매입이 끝나면 받쳐 주던 힘도 사라져요. 투자 판단은 본인 책임입니다.</p>
+  </section>
+  <section class="panel" id="track" aria-labelledby="h-track">
+    <div class="panel-head">
+      <div><span class="kicker">Track record</span><h2 id="h-track">이 방식대로 샀다면? 성적표</h2></div>
+      <span class="note">2025.12 ~ 12/24 · 매입 계획 301건을 되짚음</span>
+    </div>
+    <p class="bb-verdict"><b>잃었지만, 지수보다는 덜 잃었어요</b>
+      — 31번 매매에 종목당 100만원씩 넣었다면 총 <b class="num down">-34만원</b>, 같은 날 지수에 넣었다면 <span class="num">-81만원</span></p>
+    <div class="bb-stats">
+      <div><span class="note">평균 수익률</span><b class="num down">-1.1%</b><span class="note">중간값 -0.9%</span></div>
+      <div><span class="note">번 매매 비율</span><b class="num">48%</b><span class="note">31번 중 15번</span></div>
+      <div><span class="note">지수 대비 평균</span><b class="num up">+1.5%p</b><span class="note">지수를 이긴 비율 52%</span></div>
+      <div><span class="note">최고 / 최저</span><b class="num">+15% / -18%</b><span class="note">최고 1건 빼면 평균 -1.7%</span></div>
+    </div>
+    <p class="note bb-note"><b>믿어도 될까?</b> 지수와의 차이가 우연일 수 있는 크기예요. 이 방식이 지수보다 낫다고 말하기는 아직 일러요. 하루 더 기다려 종료 1일 전에 팔았다면 평균 <span class="num">-0.8%</span>였어요.</p><h3 class="bb-h3">지금 보유 중 8곳 <span class="note">평균 +7.4%</span></h3>
+    <div class="tbl-wrap"><table class="bb-table">
+      <thead><tr><th>회사</th><th class="r">수익률</th><th class="r">같은 기간<br>지수</th><th>매수</th><th>현재</th><th>팔 날</th></tr></thead>
+      <tbody><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000165" target="_blank" rel="noopener"><b>대창</b></a> <span class="code">012800</span></td>
+        <td class="r num up"><b>+3.5%</b></td>
+        <td class="r num down">-1.8%</td>
+        <td class="num">12/7<br><span class="co">940원</span></td>
+        <td class="num">12/24<br><span class="co">975원</span></td>
+        <td>12/28</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261022000004" target="_blank" rel="noopener"><b>삼성E&amp;A</b></a> <span class="code">028050</span></td>
+        <td class="r num up"><b>+15.4%</b></td>
+        <td class="r num down">-0.6%</td>
+        <td class="num">12/1<br><span class="co">61,300원</span></td>
+        <td class="num">12/24<br><span class="co">70,900원</span></td>
+        <td>1/20</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030000228" target="_blank" rel="noopener"><b>방림</b></a> <span class="code">003610</span></td>
+        <td class="r num up"><b>+7.2%</b></td>
+        <td class="r num down">-9.3%</td>
+        <td class="num">11/4<br><span class="co">5,870원</span></td>
+        <td class="num">12/24<br><span class="co">6,310원</span></td>
+        <td>1/28</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261103000166" target="_blank" rel="noopener"><b>현대그린푸드</b></a> <span class="code">453340</span></td>
+        <td class="r num down"><b>-1.0%</b></td>
+        <td class="r num up">+9.1%</td>
+        <td class="num">11/25<br><span class="co">20,200원</span></td>
+        <td class="num">12/24<br><span class="co">20,050원</span></td>
+        <td>2/1</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261103000268" target="_blank" rel="noopener"><b>크래프톤</b></a> <span class="code">259960</span></td>
+        <td class="r num down"><b>-5.9%</b></td>
+        <td class="r num down">-6.0%</td>
+        <td class="num">11/5<br><span class="co">209,000원</span></td>
+        <td class="num">12/24<br><span class="co">197,200원</span></td>
+        <td>2/1</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261105000118" target="_blank" rel="noopener"><b>매커스</b></a> <span class="code">093520</span> <span class="mkt">KQ</span></td>
+        <td class="r num up"><b>+55.2%</b></td>
+        <td class="r num up">+15.4%</td>
+        <td class="num">11/9<br><span class="co">22,900원</span></td>
+        <td class="num">12/24<br><span class="co">35,600원</span></td>
+        <td>2/2</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000141" target="_blank" rel="noopener"><b>에스디바이오센서</b></a> <span class="code">137310</span></td>
+        <td class="r num down"><b>-13.9%</b></td>
+        <td class="r num up">+2.9%</td>
+        <td class="num">11/18<br><span class="co">7,340원</span></td>
+        <td class="num">12/24<br><span class="co">6,340원</span></td>
+        <td>2/4</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000372" target="_blank" rel="noopener"><b>멀티캠퍼스</b></a> <span class="code">067280</span> <span class="mkt">KQ</span></td>
+        <td class="r num down"><b>-1.2%</b></td>
+        <td class="r num down">-2.9%</td>
+        <td class="num">12/22<br><span class="co">30,800원</span></td>
+        <td class="num">12/24<br><span class="co">30,500원</span></td>
+        <td>3/12</td></tr></tbody>
+    </table></div><details class="bb-more"><summary>끝난 매매 31건 모두 보기</summary>
+    <div class="tbl-wrap"><table class="bb-table">
+      <thead><tr><th>회사</th><th class="r">수익률</th><th class="r">같은 기간<br>지수</th><th>매수</th><th>매도</th><th>판 이유</th></tr></thead>
+      <tbody><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000020" target="_blank" rel="noopener"><b>제일기획</b></a> <span class="code">030000</span></td>
+        <td class="r num down"><b>-0.9%</b></td>
+        <td class="r num up">+9.6%</td>
+        <td class="num">11/26<br><span class="co">19,250원</span></td>
+        <td class="num">12/23<br><span class="co">19,130원</span></td>
+        <td>거의 다 삼(추정)</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119000369" target="_blank" rel="noopener"><b>강원랜드</b></a> <span class="code">035250</span></td>
+        <td class="r num down"><b>-4.3%</b></td>
+        <td class="r num up">+5.4%</td>
+        <td class="num">11/24<br><span class="co">13,870원</span></td>
+        <td class="num">12/18<br><span class="co">13,310원</span></td>
+        <td>거의 다 삼(추정)</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260922000256" target="_blank" rel="noopener"><b>케이티앤지</b></a> <span class="code">033780</span></td>
+        <td class="r num down"><b>-1.2%</b></td>
+        <td class="r num down">-25.2%</td>
+        <td class="num">9/28<br><span class="co">174,300원</span></td>
+        <td class="num">12/1<br><span class="co">172,700원</span></td>
+        <td>거의 다 삼(추정)</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260922000457" target="_blank" rel="noopener"><b>KSS해운</b></a> <span class="code">044450</span></td>
+        <td class="r num down"><b>-16.2%</b></td>
+        <td class="r num down">-30.9%</td>
+        <td class="num">9/28<br><span class="co">11,900원</span></td>
+        <td class="num">11/24<br><span class="co">10,000원</span></td>
+        <td>결과보고서 제출</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261019000160" target="_blank" rel="noopener"><b>디오</b></a> <span class="code">039840</span> <span class="mkt">KQ</span></td>
+        <td class="r num down"><b>-18.2%</b></td>
+        <td class="r num down">-15.3%</td>
+        <td class="num">10/29<br><span class="co">10,020원</span></td>
+        <td class="num">11/17<br><span class="co">8,220원</span></td>
+        <td>종료 2일 전</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261022000289" target="_blank" rel="noopener"><b>LF</b></a> <span class="code">093050</span></td>
+        <td class="r num down"><b>-4.2%</b></td>
+        <td class="r num down">-8.4%</td>
+        <td class="num">10/26<br><span class="co">21,800원</span></td>
+        <td class="num">11/9<br><span class="co">20,950원</span></td>
+        <td>거의 다 삼(추정)</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260804000268" target="_blank" rel="noopener"><b>현대그린푸드</b></a> <span class="code">453340</span></td>
+        <td class="r num up"><b>+0.5%</b></td>
+        <td class="r num down">-8.0%</td>
+        <td class="num">8/7<br><span class="co">19,200원</span></td>
+        <td class="num">11/2<br><span class="co">19,340원</span></td>
+        <td>종료 2일 전</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260807000241" target="_blank" rel="noopener"><b>현대지에프홀딩스</b></a> <span class="code">005440</span></td>
+        <td class="r num up"><b>+0.9%</b></td>
+        <td class="r num down">-16.1%</td>
+        <td class="num">8/12<br><span class="co">11,870원</span></td>
+        <td class="num">10/23<br><span class="co">12,010원</span></td>
+        <td>거의 다 삼(추정)</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260930000515" target="_blank" rel="noopener"><b>LF</b></a> <span class="code">093050</span></td>
+        <td class="r num down"><b>-10.3%</b></td>
+        <td class="r num down">-19.5%</td>
+        <td class="num">10/6<br><span class="co">24,450원</span></td>
+        <td class="num">10/22<br><span class="co">22,000원</span></td>
+        <td>결과보고서 제출</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260723000604" target="_blank" rel="noopener"><b>IPARK현대산업개발</b></a> <span class="code">294870</span></td>
+        <td class="r num up"><b>+1.2%</b></td>
+        <td class="r num down">-15.8%</td>
+        <td class="num">7/27<br><span class="co">20,850원</span></td>
+        <td class="num">10/20<br><span class="co">21,150원</span></td>
+        <td>결과보고서 제출</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260918000068" target="_blank" rel="noopener"><b>한섬</b></a> <span class="code">020000</span></td>
+        <td class="r num up"><b>+3.4%</b></td>
+        <td class="r num down">-22.5%</td>
+        <td class="num">9/22<br><span class="co">19,070원</span></td>
+        <td class="num">10/20<br><span class="co">19,770원</span></td>
+        <td>종료 2일 전</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260918000321" target="_blank" rel="noopener"><b>엑셈</b></a> <span class="code">205100</span> <span class="mkt">KQ</span></td>
+        <td class="r num up"><b>+0.4%</b></td>
+        <td class="r num up">+5.6%</td>
+        <td class="num">9/22<br><span class="co">7,205원</span></td>
+        <td class="num">10/2<br><span class="co">7,250원</span></td>
+        <td>종료 2일 전</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260709000306" target="_blank" rel="noopener"><b>신원</b></a> <span class="code">009270</span></td>
+        <td class="r num up"><b>+5.1%</b></td>
+        <td class="r num down">-4.9%</td>
+        <td class="num">7/13<br><span class="co">1,073원</span></td>
+        <td class="num">9/8<br><span class="co">1,130원</span></td>
+        <td>결과보고서 제출</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260807000524" target="_blank" rel="noopener"><b>엠씨넥스</b></a> <span class="code">097520</span></td>
+        <td class="r num down"><b>-5.2%</b></td>
+        <td class="r num up">+6.6%</td>
+        <td class="num">8/11<br><span class="co">20,300원</span></td>
+        <td class="num">9/4<br><span class="co">19,300원</span></td>
+        <td>거의 다 삼(추정)</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260602000280" target="_blank" rel="noopener"><b>미원상사</b></a> <span class="code">002840</span></td>
+        <td class="r num up"><b>+11.5%</b></td>
+        <td class="r num up">+12.3%</td>
+        <td class="num">7/29<br><span class="co">123,500원</span></td>
+        <td class="num">9/1<br><span class="co">138,000원</span></td>
+        <td>종료 2일 전</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260720000090" target="_blank" rel="noopener"><b>DMS</b></a> <span class="code">068790</span> <span class="mkt">KQ</span></td>
+        <td class="r num down"><b>-15.9%</b></td>
+        <td class="r num up">+7.7%</td>
+        <td class="num">7/22<br><span class="co">8,570원</span></td>
+        <td class="num">9/1<br><span class="co">7,230원</span></td>
+        <td>결과보고서 제출</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260804000111" target="_blank" rel="noopener"><b>지어소프트</b></a> <span class="code">051160</span> <span class="mkt">KQ</span></td>
+        <td class="r num down"><b>-11.3%</b></td>
+        <td class="r num up">+1.2%</td>
+        <td class="num">8/6<br><span class="co">10,190원</span></td>
+        <td class="num">8/25<br><span class="co">9,060원</span></td>
+        <td>결과보고서 제출</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260729000168" target="_blank" rel="noopener"><b>토비스</b></a> <span class="code">051360</span> <span class="mkt">KQ</span></td>
+        <td class="r num down"><b>-2.2%</b></td>
+        <td class="r num up">+10.1%</td>
+        <td class="num">8/4<br><span class="co">11,500원</span></td>
+        <td class="num">8/21<br><span class="co">11,270원</span></td>
+        <td>결과보고서 제출</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260506000525" target="_blank" rel="noopener"><b>현대그린푸드</b></a> <span class="code">453340</span></td>
+        <td class="r num up"><b>+10.0%</b></td>
+        <td class="r num down">-23.9%</td>
+        <td class="num">6/24<br><span class="co">16,400원</span></td>
+        <td class="num">8/3<br><span class="co">18,080원</span></td>
+        <td>결과보고서 제출</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260706000193" target="_blank" rel="noopener"><b>엑셈</b></a> <span class="code">205100</span> <span class="mkt">KQ</span></td>
+        <td class="r num down"><b>-1.3%</b></td>
+        <td class="r num down">-4.8%</td>
+        <td class="num">7/8<br><span class="co">7,650원</span></td>
+        <td class="num">7/24<br><span class="co">7,570원</span></td>
+        <td>결과보고서 제출</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260625000376" target="_blank" rel="noopener"><b>티쓰리</b></a> <span class="code">204610</span> <span class="mkt">KQ</span></td>
+        <td class="r num up"><b>+15.3%</b></td>
+        <td class="r num down">-10.2%</td>
+        <td class="num">6/29<br><span class="co">2,510원</span></td>
+        <td class="num">7/22<br><span class="co">2,900원</span></td>
+        <td>거의 다 삼(추정)</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260610000289" target="_blank" rel="noopener"><b>웹젠</b></a> <span class="code">069080</span> <span class="mkt">KQ</span></td>
+        <td class="r num up"><b>+8.0%</b></td>
+        <td class="r num down">-22.8%</td>
+        <td class="num">6/12<br><span class="co">10,960원</span></td>
+        <td class="num">7/9<br><span class="co">11,860원</span></td>
+        <td>결과보고서 제출</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000461" target="_blank" rel="noopener"><b>와이즈넛</b></a> <span class="code">096250</span> <span class="mkt">KQ</span></td>
+        <td class="r num up"><b>+14.8%</b></td>
+        <td class="r num down">-14.7%</td>
+        <td class="num">6/22<br><span class="co">6,240원</span></td>
+        <td class="num">7/8<br><span class="co">7,180원</span></td>
+        <td>결과보고서 제출</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000328" target="_blank" rel="noopener"><b>엑셈</b></a> <span class="code">205100</span> <span class="mkt">KQ</span></td>
+        <td class="r num down"><b>-5.1%</b></td>
+        <td class="r num down">-3.5%</td>
+        <td class="num">6/22<br><span class="co">7,500원</span></td>
+        <td class="num">7/1<br><span class="co">7,135원</span></td>
+        <td>거의 다 삼(추정)</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260327000722" target="_blank" rel="noopener"><b>아나패스</b></a> <span class="code">123860</span> <span class="mkt">KQ</span></td>
+        <td class="r num down"><b>-4.4%</b></td>
+        <td class="r num down">-6.3%</td>
+        <td class="num">3/31<br><span class="co">17,110원</span></td>
+        <td class="num">6/18<br><span class="co">16,400원</span></td>
+        <td>결과보고서 제출</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260304001442" target="_blank" rel="noopener"><b>미원상사</b></a> <span class="code">002840</span></td>
+        <td class="r num down"><b>-18.3%</b></td>
+        <td class="r num up">+44.3%</td>
+        <td class="num">3/11<br><span class="co">141,000원</span></td>
+        <td class="num">5/28<br><span class="co">115,500원</span></td>
+        <td>거의 다 삼(추정)</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260129000256" target="_blank" rel="noopener"><b>매커스</b></a> <span class="code">093520</span> <span class="mkt">KQ</span></td>
+        <td class="r num up"><b>+11.4%</b></td>
+        <td class="r num up">+6.0%</td>
+        <td class="num">2/3<br><span class="co">23,550원</span></td>
+        <td class="num">4/24<br><span class="co">26,300원</span></td>
+        <td>종료 2일 전</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260211000382" target="_blank" rel="noopener"><b>현대퓨처넷</b></a> <span class="code">126560</span></td>
+        <td class="r num up"><b>+0.2%</b></td>
+        <td class="r num up">+17.7%</td>
+        <td class="num">2/13<br><span class="co">3,435원</span></td>
+        <td class="num">4/23<br><span class="co">3,450원</span></td>
+        <td>거의 다 삼(추정)</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260211000412" target="_blank" rel="noopener"><b>현대지에프홀딩스</b></a> <span class="code">005440</span></td>
+        <td class="r num down"><b>-4.1%</b></td>
+        <td class="r num up">+14.9%</td>
+        <td class="num">3/27<br><span class="co">14,060원</span></td>
+        <td class="num">4/15<br><span class="co">13,520원</span></td>
+        <td>종료 2일 전</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260123000355" target="_blank" rel="noopener"><b>백산</b></a> <span class="code">035150</span></td>
+        <td class="r num up"><b>+1.6%</b></td>
+        <td class="r num up">+7.9%</td>
+        <td class="num">1/28<br><span class="co">12,720원</span></td>
+        <td class="num">4/7<br><span class="co">12,960원</span></td>
+        <td>거의 다 삼(추정)</td></tr><tr>
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251229000090" target="_blank" rel="noopener"><b>광무</b></a> <span class="code">029480</span> <span class="mkt">KQ</span></td>
+        <td class="r num up"><b>+4.3%</b></td>
+        <td class="r num up">+22.1%</td>
+        <td class="num">1/2<br><span class="co">2,190원</span></td>
+        <td class="num">2/3<br><span class="co">2,290원</span></td>
+        <td>결과보고서 제출</td></tr></tbody>
+    </table></div></details>
+    <p class="note bb-note"><b>매매 방식</b>: 매수 후보 조건에 처음 든 날의 <b>다음 거래일 시가에 사고</b>, 매입 종료 예정일 <b>2거래일 전 종가에 팔아요</b>. 그 전에 회사가 거의 다 샀거나(추정 95%) 결과보고서를 내면 그다음 거래일 시가에 팔아요. 한 매입 계획당 한 번만 사요.
+      세금·수수료 0.25%를 뺐고, 매일 그날까지 알 수 있던 자료로만 골랐어요. 거래가 적은 종목은 실제로는 이 가격에 못 살 수 있어 결과가 더 나쁠 수 있습니다. 과거 성적이 앞으로를 보장하지 않아요.</p>
   </section>
 
   <div class="bb-stats">
@@ -5250,7 +5512,7 @@ table.us-fixed col.c-name { width: 40%; }
 <footer class="site-foot">
   <div class="wrap">
     <span>데이터: 금융감독원 OpenDART, KRX(pykrx)</span>
-    <span>생성: 2026-12-28 10:52 KST</span>
+    <span>생성: 2026-12-28 11:14 KST</span>
   </div>
 </footer>
 <script>
