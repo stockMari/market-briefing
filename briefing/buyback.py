@@ -201,6 +201,7 @@ def collect_buybacks(run_date: date, cfg: dict, log=print) -> dict:
         "plans": plans,
         "pace_rule": {**pace_rule(bc), "relief": bc.get("limit_relief") or None},
         "cancels": simple("cancel"), "disposals": simple("dispose"),
+        "disposal_codes": sorted({f["stock_code"] for f in rows if f["kind"] == "dispose"}),
         "stats": {
             "active": sum(p["status"] == "진행 중" for p in plans),
             "active_amount": sum((p["amount"] or 0) for p in plans if p["status"] == "진행 중"),
@@ -223,7 +224,8 @@ def future_days(after: date, end: date, holidays) -> list[date]:
     return [d for d in days if d.weekday() < 5 and d.isoformat() not in off]
 
 
-def calc_pace(p: dict, last: date, days_done: int, price: float | None, avg_value: float | None, bc: dict) -> dict | None:
+def calc_pace(p: dict, last: date, days_done: int, price: float | None, avg_value: float | None, bc: dict,
+              left: list[date] | None = None) -> dict | None:
     """남은 기간에 하루 얼마씩 사야 하는지. 예) 100억을 20일 → 하루 5억이 원래 속도,
     5일 남았는데 50억이 남았으면 하루 10억 = 2배 → '몰아서 사야 함'.
 
@@ -232,7 +234,8 @@ def calc_pace(p: dict, last: date, days_done: int, price: float | None, avg_valu
         return None
     if re.search("공개매수|장외", p["how"]):
         return None
-    left = future_days(last, date.fromisoformat(p["end"]), bc.get("krx_holidays"))
+    if left is None:
+        left = future_days(last, date.fromisoformat(p["end"]), bc.get("krx_holidays"))
     if not left or not days_done:
         return None
     price = price or (p["amount"] or 0) / p["shares"]      # 현재가가 없으면 공시 단가
@@ -259,31 +262,41 @@ def calc_pace(p: dict, last: date, days_done: int, price: float | None, avg_valu
     }
 
 
+def pick_rule(bc: dict) -> dict:
+    return {"min_value_pct": 10, "min_done_pct": 5, "min_ratio": 0.8, "min_days_left": 5, "min_avg_value_eok": 5,
+            "max_price_chg": 20, **(bc.get("pick") or {})}
+
+
+def is_burn(p: dict) -> bool:
+    why = p.get("why") or ""
+    return "소각" in why and "소각하지" not in why
+
+
+def pick_ok(p: dict, c: dict | None, price_chg: float | None, r: dict) -> bool:
+    """'지금 매수 후보' 조건을 모두 통과하는지. 화면과 성적표(track.py)가 같은 함수를 씀."""
+    if not c or c.get("value_pct") is None or c.get("done_pct") is None or price_chg is None:
+        return False
+    if not (is_burn(p) or re.search("주주|주가|주식가격", p.get("why") or "")):      # 임직원 보상만을 위한 매입은 제외
+        return False
+    return (c["value_pct"] >= r["min_value_pct"] and c["done_pct"] >= r["min_done_pct"] and c["ratio"] >= r["min_ratio"]
+            and c["days_left"] >= r["min_days_left"] and c["avg_value"] >= r["min_avg_value_eok"] * 1e8
+            and price_chg <= r["max_price_chg"] and not c["unseen"])
+
+
 def mark_picks(b: dict, bc: dict) -> dict:
-    """'지금 매수 후보' 고르기: 조건을 모두 만족하는 곳에 점수와 이유를 붙이고, 목록 맨 위로 올림.
+    """후보에 점수를 붙이고 목록 맨 위로 올림.
 
     점수(100) = 매입 비중 40 (평소 거래대금의 30%에서 만점) + 소각 목적 25 + 시총 대비 규모 20 (5%에서 만점)
               + 남은 기간 15 (20거래일에서 만점). 순서를 정하는 용도일 뿐, 수익률이 검증된 점수는 아님."""
-    r = {"min_value_pct": 10, "min_done_pct": 5, "min_ratio": 0.8, "min_days_left": 5, "min_avg_value_eok": 5,
-         "max_price_chg": 20, **(bc.get("pick") or {})}
-    selling = {d["code"] for d in b.get("disposals", [])}
+    r = pick_rule(bc)
+    selling = set(b.get("disposal_codes") or [d["code"] for d in b.get("disposals", [])])
+    part = lambda v, full: min(max(v / full, 0), 1)  # noqa: E731
     for p in b["plans"]:
-        p["pick"] = None
-        c = p.get("pace")
-        if not c or c.get("value_pct") is None or c.get("done_pct") is None or p.get("price_chg") is None:
-            continue
-        why = p.get("why") or ""
-        burn = "소각" in why and "소각하지" not in why
-        if not (burn or re.search("주주|주가|주식가격", why)):      # 임직원 보상만을 위한 매입은 제외
-            continue
-        if (c["value_pct"] < r["min_value_pct"] or c["done_pct"] < r["min_done_pct"] or c["ratio"] < r["min_ratio"]
-                or c["days_left"] < r["min_days_left"] or c["avg_value"] < r["min_avg_value_eok"] * 1e8
-                or p["price_chg"] > r["max_price_chg"] or c["unseen"] or p["code"] in selling):
-            continue
-        part = lambda v, full: min(max(v / full, 0), 1)  # noqa: E731
-        p["pick"] = {"burn": burn, "falling": p["price_chg"] <= -5,
-                     "score": round(40 * part(c["value_pct"], 30) + 25 * burn + 20 * part(p.get("cap_pct") or 0, 5)
-                                    + 15 * part(c["days_left"], 20))}
+        p["pick"], c, chg = None, p.get("pace"), p.get("price_chg")
+        if p.get("code") not in selling and pick_ok(p, c, chg, r):
+            p["pick"] = {"burn": is_burn(p), "falling": chg <= -5,
+                         "score": round(40 * part(c["value_pct"], 30) + 25 * is_burn(p) + 20 * part(p.get("cap_pct") or 0, 5)
+                                        + 15 * part(c["days_left"], 20))}
     b["plans"].sort(key=lambda p: -(p["pick"]["score"] if p["pick"] else -1))   # 나머지는 원래 순서 유지
     b["pick_rule"] = r
     return b

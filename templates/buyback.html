@@ -33,7 +33,46 @@
     {%- else %}<p class="note">지금은 조건을 모두 통과한 곳이 없습니다.</p>{% endif %}
     <p class="note bb-note"><b>고르는 조건</b>: ① 앞으로 하루 살 금액이 평소 거래대금의 {{ k.min_value_pct }}% 이상 ② 실제로 사고 있음(전체 거래의 {{ k.min_done_pct }}% 이상, 추정) ③ 매입이 끝물이 아님(속도 {{ k.min_ratio }}배 이상, {{ k.min_days_left }}거래일 이상 남음) ④ 평소 거래대금 {{ k.min_avg_value_eok }}억 이상 ⑤ 시작 후 {{ k.max_price_chg }}% 넘게 오르지 않음 ⑥ 최근 자사주 처분 결정이 없고 임직원 보상만을 위한 매입이 아님.
       점수는 매입 비중 40 + 소각 목적 25 + 시총 대비 규모 20 + 남은 기간 15점이에요.
-      <br><b>꼭 알아두세요</b>: 자사주 수급만 본 자동 선별이고 실적·업황·가치평가는 보지 않았어요. 이 조건으로 사면 오른다는 검증도 아직 없습니다. 매입이 끝나면 받쳐 주던 힘도 사라져요. 투자 판단은 본인 책임입니다.</p>
+      <br><b>꼭 알아두세요</b>: 자사주 수급만 본 자동 선별이고 실적·업황·가치평가는 보지 않았어요. 지난 성적은 바로 아래 성적표에서 확인하세요. 매입이 끝나면 받쳐 주던 힘도 사라져요. 투자 판단은 본인 책임입니다.</p>
+  </section>
+  {%- endif %}
+
+  {%- if b.track %}{% set t = b.track %}{% set z = t.stats %}
+  {%- macro won(x) %}{{ '{:,.0f}'.format(x) }}원{% endmacro %}
+  {%- macro trade_table(items, held) %}
+    <div class="tbl-wrap"><table class="bb-table">
+      <thead><tr><th>회사</th><th class="r">수익률</th><th class="r">같은 기간<br>지수</th><th>매수</th><th>{{ '현재' if held else '매도' }}</th><th>{{ '팔 날' if held else '판 이유' }}</th></tr></thead>
+      <tbody>{% for x in items %}<tr>
+        <td><a href="{{ x.url }}" target="_blank" rel="noopener"><b>{{ x.name }}</b></a> <span class="code">{{ x.code }}</span>{% if x.market == 'KOSDAQ' %} <span class="mkt">KQ</span>{% endif %}</td>
+        <td class="r num {{ x.ret | sign }}"><b>{{ x.ret | pct(1) }}</b></td>
+        <td class="r num {{ x.bench | sign if x.bench is defined }}">{{ x.bench | pct(1) if x.bench is defined else '–' }}</td>
+        <td class="num">{{ x.buy_date | md }}<br><span class="co">{{ won(x.buy) }}</span></td>
+        <td class="num">{{ x.sell_date | md }}<br><span class="co">{{ won(x.sell) }}</span></td>
+        <td>{{ x.sell_plan | md if held else x.reason }}</td></tr>{% endfor %}</tbody>
+    </table></div>
+  {%- endmacro %}
+  <section class="panel" id="track" aria-labelledby="h-track">
+    <div class="panel-head">
+      <div><span class="kicker">Track record</span><h2 id="h-track">이 방식대로 샀다면? 성적표</h2></div>
+      <span class="note">{{ t.since[:7] | replace('-', '.') }} ~ {{ t.as_of | md }} · 매입 계획 {{ t.tested }}건을 되짚음</span>
+    </div>
+    {%- if z %}
+    <p class="bb-verdict"><b>{% if z.avg > 0 and (z.excess or 0) > 0 %}벌었고, 지수보다도 나았어요{% elif z.avg > 0 %}벌긴 했지만, 지수보다는 못했어요{% elif (z.excess or 0) > 0 %}잃었지만, 지수보다는 덜 잃었어요{% else %}잃었고, 지수보다도 못했어요{% endif %}</b>
+      — {{ z.n }}번 매매에 종목당 100만원씩 넣었다면 총 <b class="num {{ z.avg | sign }}">{{ '{:+,.0f}'.format(z.avg * z.n) }}만원</b>{% if z.bench is not none %}, 같은 날 지수에 넣었다면 <span class="num">{{ '{:+,.0f}'.format(z.bench * z.n) }}만원</span>{% endif %}</p>
+    <div class="bb-stats">
+      <div><span class="note">평균 수익률</span><b class="num {{ z.avg | sign }}">{{ z.avg | pct(1) }}</b><span class="note">중간값 {{ z.median | pct(1) }}</span></div>
+      <div><span class="note">번 매매 비율</span><b class="num">{{ z.win }}%</b><span class="note">{{ z.n }}번 중 {{ t.closed | selectattr('ret', 'gt', 0) | list | length }}번</span></div>
+      <div><span class="note">지수 대비 평균</span><b class="num {{ z.excess | sign }}">{{ z.excess | pct(1) if z.excess is not none else '–' }}p</b><span class="note">지수를 이긴 비율 {{ z.beat }}%</span></div>
+      <div><span class="note">최고 / 최저</span><b class="num">{{ z.best | pct(0) }} / {{ z.worst | pct(0) }}</b><span class="note">최고 1건 빼면 평균 {{ z.avg_wo_best | pct(1) if z.avg_wo_best is not none else '–' }}</span></div>
+    </div>
+    <p class="note bb-note"><b>믿어도 될까?</b> {% if z.n < 30 %}매매가 {{ z.n }}번뿐이라 아직 우연일 수 있어요.{% elif z.t is not none and z.t >= 2 %}지수보다 나은 폭이 우연만으로 보기는 어려운 수준이에요.{% elif z.t is not none and z.t <= -2 %}지수보다 못한 폭이 우연만으로 보기는 어려운 수준이에요.{% else %}지수와의 차이가 우연일 수 있는 크기예요. 이 방식이 지수보다 낫다고 말하기는 아직 일러요.{% endif %}
+      {%- if t.stats_alt %} 하루 더 기다려 종료 1일 전에 팔았다면 평균 <span class="num">{{ t.stats_alt.avg | pct(1) }}</span>였어요.{% endif %}</p>
+    {%- else %}<p class="note">아직 매도까지 끝난 매매가 없습니다.</p>{% endif %}
+    {%- if t.wait %}<p><b>다음 거래일 시가에 살 차례</b>: {% for x in t.wait %}{{ x.name }}{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
+    {%- if t.open %}<h3 class="bb-h3">지금 보유 중 {{ t.open | length }}곳 <span class="note">평균 {{ t.stats_open.avg | pct(1) }}</span></h3>{{ trade_table(t.open, True) }}{% endif %}
+    {%- if t.closed %}<details class="bb-more"><summary>끝난 매매 {{ t.closed | length }}건 모두 보기</summary>{{ trade_table(t.closed, False) }}</details>{% endif %}
+    <p class="note bb-note"><b>매매 방식</b>: 매수 후보 조건에 처음 든 날의 <b>다음 거래일 시가에 사고</b>, 매입 종료 예정일 <b>{{ t.rule.sell_before }}거래일 전 종가에 팔아요</b>. 그 전에 회사가 거의 다 샀거나(추정 {{ t.rule.full_pct }}%) 결과보고서를 내면 그다음 거래일 시가에 팔아요. 한 매입 계획당 한 번만 사요.
+      세금·수수료 {{ t.rule.cost_pct }}%를 뺐고, 매일 그날까지 알 수 있던 자료로만 골랐어요. 거래가 적은 종목은 실제로는 이 가격에 못 살 수 있어 결과가 더 나쁠 수 있습니다. 과거 성적이 앞으로를 보장하지 않아요.</p>
   </section>
   {%- endif %}
 

@@ -318,6 +318,9 @@ table.us-fixed col.c-name { width: 40%; }
 .bb-pick-top { display: flex; justify-content: space-between; gap: 8px; }
 .bb-pick-top .num { color: var(--accent); white-space: nowrap; }
 .bb-pick .bst { background: var(--surface); display: inline-block; }
+.bb-verdict { margin: 0 0 12px; font-size: 16px; line-height: 1.6; }
+.bb-h3 { margin: 18px 0 8px; font-size: 15px; }
+.bb-more { margin-top: 12px; } .bb-more summary { cursor: pointer; font-size: 14px; font-weight: 600; }
 .bb-table tr.bb-hit td { background: var(--accent-soft); }
 .bb-table td { vertical-align: middle; }
 .bb-table td:first-child { white-space: normal; min-width: 180px; }

@@ -123,6 +123,12 @@ def update_buyback(run_date, cfg: dict, site_dir):
         save_buyback(collect_buybacks(run_date, cfg), site_dir)
     except Exception as e:  # noqa: BLE001
         print(f"  ! 자사주 스크리닝 실패: {e}")
+    try:
+        from briefing.site import save_latest
+        from briefing.track import TRACK_FILE, collect_track
+        save_latest(collect_track(run_date, cfg), site_dir, TRACK_FILE)
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! 자사주 성적표 실패, 기존 성적표를 유지합니다: {e}")
 
 
 def update_proxy(run_date, site_dir, wait_new=False):

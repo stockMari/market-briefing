@@ -301,6 +301,8 @@ def build_site(site_dir: Path, preview_path: Path | None = None) -> list[Path]:
         from .buyback import mark_picks
         from .config import load_config
         bb = mark_picks(json.loads(bb_path.read_text(encoding="utf-8")), load_config().get("buyback", {}))
+        tr_path = site_dir / "data" / "buyback" / "track.json"
+        bb["track"] = json.loads(tr_path.read_text(encoding="utf-8")) if tr_path.exists() else None
         out.write_text(_env().get_template("buyback.html").render(b=bb, manifest=man, root="../", standalone=True),
                        encoding="utf-8")
         written.append(out)
