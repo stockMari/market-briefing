@@ -378,6 +378,15 @@ table.us-fixed col.c-name { width: 40%; }
 .px-trend { white-space: nowrap; }
 .sh-table td { vertical-align: middle; }
 .sh-table td:nth-child(2) { white-space: normal; min-width: 170px; }
+.sq-squeeze { --sq: var(--up-fill); } .sq-watch { --sq: #e8a100; } .sq-fuel { --sq: var(--s-foreign); }
+.sh-table tr[class^="sq-"] td { background: color-mix(in srgb, var(--sq) 16%, var(--surface)); }
+.sh-table tr[class^="sq-"] td:first-child { box-shadow: inset 4px 0 0 var(--sq); }
+.sq-tag { font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 99px; border: 1px solid var(--sq); background: var(--surface); white-space: nowrap; }
+.sq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 12px; align-items: start; }
+.sq-box { background: color-mix(in srgb, var(--sq) 14%, var(--surface)); border: 1px solid var(--sq); border-radius: var(--radius); padding: 12px 14px; }
+.sq-top { display: flex; justify-content: space-between; } .sq-box p { margin: 4px 0 0; }
+.sq-box ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 5px; font-size: 14px; }
+.sq-box li { display: flex; justify-content: space-between; gap: 8px; }
 .sh-on { font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .px-more summary { cursor: pointer; font-size: 12px; color: var(--muted); }
 .px-why { list-style: none; margin: 4px 0; padding: 0; display: grid; gap: 4px; font-size: 12.5px; white-space: normal; line-height: 1.5; }
