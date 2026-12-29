@@ -3,7 +3,8 @@
 {%- set rule = s.rule %}
 {%- macro eok(v) %}{% if v is none %}–{% elif v >= 1e12 %}{{ '%.1f' | format(v / 1e12) }}조{% else %}{{ '{:,.0f}'.format(v / 1e8) }}억{% endif %}{% endmacro %}
 {%- set hot = s.rows | selectattr('state', 'equalto', 'squeeze') | sort(attribute='cover_days', reverse=True) | list %}
-{%- set watch = s.rows | selectattr('state', 'equalto', 'watch') | list %}
+{%- set watch = s.rows | selectattr('state', 'equalto', 'watch') | sort(attribute='cover_days', reverse=True) | list %}
+{%- set fuel = s.rows | selectattr('state', 'equalto', 'fuel') | sort(attribute='cover_days', reverse=True) | list %}
 
 <section class="hero">
   <div class="wrap">
@@ -15,7 +16,22 @@
 
 <main>
 <div class="wrap">
-  <p class="headline-bar">{% if hot %}스퀴즈 조짐 {{ hot | length }}개 · {{ hot[:4] | map(attribute='name') | join(', ') }}{% if hot | length > 4 %} 외{% endif %}{% else %}오늘은 스퀴즈 조짐 종목이 없어요{% if watch %} · 지켜볼 종목 {{ watch | length }}개{% endif %}{% endif %}</p>
+  <p class="headline-bar">{% if hot %}스퀴즈 조짐 {{ hot | length }}개 · {{ hot[:4] | map(attribute='name') | join(', ') }}{% if hot | length > 4 %} 외{% endif %}{% else %}오늘은 스퀴즈 조짐 종목이 없어요{% if watch or fuel %} · 날 수 있는 종목 {{ watch | length + fuel | length }}개{% endif %}{% endif %}</p>
+
+  <section class="panel" id="sq" aria-labelledby="h-sq">
+    <div class="panel-head"><div><span class="kicker">Squeeze watch</span><h2 id="h-sq">스퀴즈가 날 수 있는 종목</h2></div><span class="note">아래 표에도 같은 색으로 칠했어요</span></div>
+    <div class="sq-grid">
+    {%- for key, title, desc, items in [('squeeze', '스퀴즈 조짐', '공매도가 많고, 주가와 거래대금이 이미 튀기 시작', hot), ('watch', '지켜보기', '공매도가 많고, 주가나 거래대금 중 하나가 움직임', watch), ('fuel', '많이 쌓임', '공매도가 특히 많지만 아직 조용함. 주가가 뛰면 터질 수 있음', fuel)] %}
+      <div class="sq-box sq-{{ key }}">
+        <div class="sq-top"><b>{{ title }}</b><span class="num">{{ items | length }}개</span></div>
+        <p class="note">{{ desc }}</p>
+        {%- if items %}<ul>{% for r in items %}<li><span><b>{{ r.name }}</b>{% if r.market == 'KOSDAQ' %} <span class="mkt">KQ</span>{% endif %}</span><span class="note num">{{ '%.1f' | format(r.ratio) }}% · {{ '%.0f' | format(r.cover_days) }}일 · <span class="{{ r.chg_5d | sign }}">{{ r.chg_5d | pct(1) }}</span></span></li>{% endfor %}</ul>
+        {%- else %}<p class="note">없음</p>{% endif %}
+      </div>
+    {%- endfor %}
+    </div>
+    <p class="note bb-note">종목 옆 숫자: 잔고 비중 · 다 갚는 데 걸리는 날 · 최근 5일 주가</p>
+  </section>
 
   <p class="note">"스퀴즈 조짐"은 매수 신호가 아니에요. 과거에 확인해 보니 시장보다 낫다고 보기 어려웠어요. <a href="#sh-check">자세히</a></p>
 
@@ -29,7 +45,7 @@
         <button type="button" data-rank="ratio" aria-pressed="true">잔고 비중 순</button>
         <button type="button" data-rank="amount" aria-pressed="false">잔고 금액 순</button>
       </span>
-      <label class="note">보기 <select id="sh-view"><option value="">{{ s.top }}개 모두</option><option value="squeeze">스퀴즈 조짐만</option><option value="watch">조짐 + 지켜보기</option><option value="covering">공매도가 줄고 있는 종목</option></select></label>
+      <label class="note">보기 <select id="sh-view"><option value="">{{ s.top }}개 모두</option><option value="any">색칠된 종목 모두</option><option value="squeeze">스퀴즈 조짐만</option><option value="watch">조짐 + 지켜보기</option><option value="fuel">많이 쌓임만</option><option value="covering">공매도가 줄고 있는 종목</option></select></label>
       <label class="note">순서 <select id="sh-sort"><option value="rank">잔고 순위</option><option value="cover">갚는 날수 긴 순</option><option value="x">거래대금 급증 순</option><option value="value">거래대금 큰 순</option><option value="d1">1일 상승률 순</option><option value="d5">5일 상승률 순</option></select></label>
     </div>
     <p class="note" id="sh-empty" hidden>조건에 맞는 종목이 없습니다.</p>
@@ -41,11 +57,11 @@
         </tr></thead>
         <tbody>
         {%- for r in s.rows %}
-          <tr class="{{ 'px-sig' if r.state == 'squeeze' }}" data-ratio="{{ r.rank_ratio or '' }}" data-amount="{{ r.rank_amount or '' }}" data-state="{{ r.state }}" data-covering="{{ 1 if r.covering else 0 }}"
+          <tr class="{{ 'sq-' ~ r.state if r.state }}" data-ratio="{{ r.rank_ratio or '' }}" data-amount="{{ r.rank_amount or '' }}" data-state="{{ r.state }}" data-covering="{{ 1 if r.covering else 0 }}"
               data-cover="{{ r.cover_days if r.cover_days is not none else -1 }}" data-x="{{ r.value_x if r.value_x is not none else -1 }}" data-value="{{ r.value }}" data-d1="{{ r.chg_1d }}" data-d5="{{ r.chg_5d }}">
             <td class="r num sh-rank">{{ r.rank_ratio or '' }}</td>
             <td><b>{{ r.name }}</b>{% if r.market == 'KOSDAQ' %} <span class="mkt">KQ</span>{% endif %}
-              {%- if r.state == 'squeeze' %} <span class="px-grade g3">스퀴즈 조짐</span>{% elif r.state == 'watch' %} <span class="px-grade g2">지켜보기</span>{% endif %}
+              {%- if r.state == 'squeeze' %} <span class="sq-tag">스퀴즈 조짐</span>{% elif r.state == 'watch' %} <span class="sq-tag">지켜보기</span>{% elif r.state == 'fuel' %} <span class="sq-tag">많이 쌓임</span>{% endif %}
               <br><span class="co">{{ r.code }} · {{ r.sector }}</span></td>
             <td class="r"><b class="num">{{ '%.2f' | format(r.ratio) }}%</b><br><span class="note num" title="{{ s.balance_prev_date | md }} 대비">{% if r.bal_chg_pct is not none %}{{ '▲' if r.bal_chg_pct > 0 else '▼' if r.bal_chg_pct < 0 else '' }}{{ '%.1f' | format(r.bal_chg_pct | abs) }}%{% else %}–{% endif %}</span></td>
             <td class="r num">{{ eok(r.amount) }}</td>
@@ -63,8 +79,9 @@
     </div>
     <div class="bb-note note">
       <p><b>숏스퀴즈</b>: 주가가 오르면 공매도한 쪽이 손실을 막으려고 주식을 되사고, 그 매수가 주가를 더 밀어 올리는 현상이에요.</p>
-      <p><b>스퀴즈 조짐</b>은 아래 3가지를 모두 만족한 종목, <b>지켜보기</b>는 ①과 나머지 중 하나를 만족한 종목이에요. 둘 다 잔고 비중이 {{ rule.min_ratio }}% 이상일 때만 표시해요. '보기'에서 고르면 비중 순위와 금액 순위에 있는 종목을 모두 보여줘요.<br>
+      <p><b>스퀴즈 조짐</b>은 아래 3가지를 모두 만족한 종목, <b>지켜보기</b>는 ①과 나머지 중 하나를 만족한 종목이에요. 이 둘은 잔고 비중이 {{ rule.min_ratio }}% 이상일 때만 표시해요. '보기'에서 고르면 비중 순위와 금액 순위에 있는 종목을 모두 보여줘요.<br>
         ① 갚는 데 {{ rule.cover_days }}일 이상 &nbsp; ② 주가 1일 +{{ rule.up_1d }}% 또는 5일 +{{ rule.up_5d }}% 이상 &nbsp; ③ 거래대금이 평소의 {{ rule.value_x }}배 이상</p>
+      <p><b>많이 쌓임</b>: 잔고 비중 {{ rule.fuel_ratio }}% 이상이고 다 갚는 데 {{ rule.fuel_cover }}일 이상인데, 아직 ②③이 없는 종목이에요. 이미 공매도가 빠르게 줄고 있는 종목은 뺐어요. 주가가 오르지 않으면 스퀴즈도 없고, 공매도가 많은 데는 실적 걱정 같은 이유가 있을 수 있어요. 이 단계는 과거 성적을 확인하지 않았어요.</p>
       <p id="sh-check"><b>과거 확인 결과</b> (2026년 12월에 한 번 확인): "스퀴즈 조짐"이 뜬 다음 거래일 시가에 샀다면, 10일 뒤 수익은 시장 평균보다 약 0.5%p 높았지만 <b>우연일 수 있는 정도</b>였고 절반 넘게 시장보다 못했어요. 더 엄격한 기준 8가지도 뚜렷하게 낫지 않았어요. <b>매수 신호가 아니라 살펴볼 종목을 추리는 용도</b>로 봐주세요.<br>
         <span>기간 2021.5~2023.11(290번)과 2025.4~2026.12(260번) · 비중 2%, 갚는 데 3일, 1일 +5% 또는 5일 +10%, 거래대금 2배 기준 · 수수료와 세금은 빼지 않음</span></p>
       <p><b>잔고 비중</b>: 상장 주식 중 공매도로 팔고 아직 안 갚은 주식의 비율. 아래 ▲▼는 5거래일 전({{ s.balance_prev_date | md }})보다 비중이 늘고 준 정도예요. ▼가 크면 이미 되사는 중일 수 있어요.</p>
@@ -90,7 +107,7 @@
     let n = 0;
     rows.forEach(r => {
       const d = r.dataset, v = view.value;
-      const ok = !v ? d[rank] !== '' : (v === 'covering' ? d.covering === '1' : v === 'watch' ? d.state !== '' : d.state === v);
+      const ok = !v ? d[rank] !== '' : (v === 'covering' ? d.covering === '1' : v === 'any' ? d.state !== '' : v === 'watch' ? (d.state === 'squeeze' || d.state === 'watch') : d.state === v);
       r.hidden = !ok; n += ok;
       r.querySelector('.sh-rank').textContent = d[rank] || '–';
     });

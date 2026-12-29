@@ -262,6 +262,16 @@ def _chart_payload(report: dict) -> dict:
     }
 
 
+def mark_fuel(s: dict, c: dict) -> dict:
+    """공매도 표에 '많이 쌓임'(fuel) 단계 추가: 비중이 크고 갚는 데 오래 걸리는데, 아직 주가가 움직이지 않은 종목."""
+    ratio, cover = c.get("fuel_ratio", 4), c.get("fuel_cover", 5)
+    s["rule"].update(fuel_ratio=ratio, fuel_cover=cover)
+    for r in s["rows"]:
+        if not r["state"] and not r["covering"] and r["ratio"] >= ratio and (r["cover_days"] or 0) >= cover:
+            r["state"] = "fuel"
+    return s
+
+
 def build_site(site_dir: Path, preview_path: Path | None = None) -> list[Path]:
     """data/ 에 쌓인 모든 리포트로 페이지를 다시 만듭니다 (지난 리포트 목록이 항상 최신이 되도록)."""
     global HAS_BUYBACK, HAS_KR_EARN, HAS_PROXY, HAS_SHORTS
@@ -288,6 +298,8 @@ def build_site(site_dir: Path, preview_path: Path | None = None) -> list[Path]:
         out = site_dir / "shorts" / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         sh = json.loads(sh_path.read_text(encoding="utf-8"))
+        from .config import load_config
+        sh = mark_fuel(sh, load_config().get("shorts", {}))
         out.write_text(_env().get_template("shorts.html").render(s=sh, manifest=man, root="../", standalone=True),
                        encoding="utf-8")
         written.append(out)
