@@ -2,13 +2,13 @@
  "label": "2026-W53",
  "start": "2026-12-28",
  "end": "2027-01-01",
- "total": 18,
- "headline": "실적 발표 18건 · 월요일 9건으로 최다",
+ "total": 16,
+ "headline": "실적 발표 16건 · 화요일 9건으로 최다",
  "days": [
   {
    "date": "2026-12-28",
    "dow": "월",
-   "total": 9,
+   "total": 0,
    "bmo": {
     "total": 0,
     "shown": [],
@@ -16,10 +16,10 @@
     "small": 0
    },
    "amc": {
-    "total": 9,
+    "total": 0,
     "shown": [],
     "more": [],
-    "small": 9
+    "small": 0
    },
    "tns": {
     "total": 0,
@@ -33,18 +33,18 @@
   {
    "date": "2026-12-29",
    "dow": "화",
-   "total": 5,
+   "total": 9,
    "bmo": {
-    "total": 3,
+    "total": 0,
     "shown": [],
     "more": [],
-    "small": 3
+    "small": 0
    },
    "amc": {
-    "total": 1,
+    "total": 8,
     "shown": [],
     "more": [],
-    "small": 1
+    "small": 8
    },
    "tns": {
     "total": 1,
@@ -58,12 +58,12 @@
   {
    "date": "2026-12-30",
    "dow": "수",
-   "total": 1,
+   "total": 4,
    "bmo": {
-    "total": 1,
+    "total": 4,
     "shown": [],
     "more": [],
-    "small": 1
+    "small": 4
    },
    "amc": {
     "total": 0,
@@ -210,8 +210,7 @@
      "MS(장전)",
      "WFC(장전)",
      "C(장전)",
-     "BLK(장전)",
-     "IBN"
+     "BLK(장전)"
     ]
    },
    {
@@ -234,5 +233,5 @@
   "watchlist": 33,
   "logo_url": "https://financialmodelingprep.com/image-stock/{ticker}.png"
  },
- "generated_at": "2026-12-29T06:18+09:00"
+ "generated_at": "2026-12-30T06:17+09:00"
 }
