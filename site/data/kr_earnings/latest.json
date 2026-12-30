@@ -1,125 +1,8 @@
 {
- "as_of": "2026-12-30",
+ "as_of": "2026-12-31",
  "lookback_days": 14,
- "generated_at": "2026-12-30T06:20+09:00",
+ "generated_at": "2026-12-31T06:20+09:00",
  "results": [
-  {
-   "period": "26년 4Q",
-   "unit_src": "백만원",
-   "sales": {
-    "cur": 22596.2,
-    "prev_q": 21889.7,
-    "qoq": 3.23,
-    "yago": 16095.3,
-    "yoy": 40.39,
-    "yflag": "",
-    "qflag": ""
-   },
-   "op": {
-    "cur": null,
-    "prev_q": null,
-    "qoq": null,
-    "yago": null,
-    "yoy": null,
-    "yflag": "",
-    "qflag": ""
-   },
-   "net": {
-    "cur": null,
-    "prev_q": null,
-    "qoq": null,
-    "yago": null,
-    "yoy": null,
-    "yflag": "",
-    "qflag": ""
-   },
-   "name": "HD현대중공업",
-   "code": "329180",
-   "market": "KOSPI",
-   "date": "2026-12-16",
-   "consolidated": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801175",
-   "mcap_eok": 297040,
-   "op_margin": null
-  },
-  {
-   "period": "26년 4Q",
-   "unit_src": "백만원",
-   "sales": {
-    "cur": null,
-    "prev_q": null,
-    "qoq": null,
-    "yago": null,
-    "yoy": null,
-    "yflag": "",
-    "qflag": ""
-   },
-   "op": {
-    "cur": null,
-    "prev_q": null,
-    "qoq": null,
-    "yago": null,
-    "yoy": null,
-    "yflag": "",
-    "qflag": ""
-   },
-   "net": {
-    "cur": null,
-    "prev_q": null,
-    "qoq": null,
-    "yago": null,
-    "yoy": null,
-    "yflag": "",
-    "qflag": ""
-   },
-   "name": "HD한국조선해양",
-   "code": "009540",
-   "market": "KOSPI",
-   "date": "2026-12-16",
-   "consolidated": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801247",
-   "mcap_eok": 193211,
-   "op_margin": null
-  },
-  {
-   "period": "26년 4Q",
-   "unit_src": "억원",
-   "sales": {
-    "cur": 13175.0,
-    "prev_q": 13984.0,
-    "qoq": -5.8,
-    "yago": 13114.0,
-    "yoy": 0.5,
-    "yflag": "",
-    "qflag": ""
-   },
-   "op": {
-    "cur": null,
-    "prev_q": null,
-    "qoq": null,
-    "yago": null,
-    "yoy": null,
-    "yflag": "",
-    "qflag": ""
-   },
-   "net": {
-    "cur": null,
-    "prev_q": null,
-    "qoq": null,
-    "yago": null,
-    "yoy": null,
-    "yflag": "",
-    "qflag": ""
-   },
-   "name": "이마트",
-   "code": "139480",
-   "market": "KOSPI",
-   "date": "2026-12-16",
-   "consolidated": false,
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800597",
-   "mcap_eok": 20021,
-   "op_margin": null
-  },
   {
    "period": "26년 4Q",
    "unit_src": "억원",
@@ -156,7 +39,7 @@
    "date": "2026-12-24",
    "consolidated": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800189",
-   "mcap_eok": 7897,
+   "mcap_eok": 7839,
    "op_margin": null
   }
  ],
@@ -193,6 +76,17 @@
    "how": "",
    "earnings": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900267"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "15:30",
+   "name": "현대제철",
+   "code": "004020",
+   "market": "KOSPI",
+   "about": "2026년 3분기 실적 및 주요경영현황 질의응답 진행",
+   "how": "소규모 그룹 미팅",
+   "earnings": true,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800819"
   },
   {
    "date": "2027-01-06",
@@ -233,6 +127,6 @@
   "op_up": 0,
   "op_down": 0,
   "turnaround": 0,
-  "ir_upcoming": 6
+  "ir_upcoming": 7
  }
 }
