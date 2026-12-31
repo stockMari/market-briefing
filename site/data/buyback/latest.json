@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-31",
+ "as_of": "2027-01-01",
  "lookback_days": 180,
- "generated_at": "2026-12-31T06:28+09:00",
+ "generated_at": "2027-01-01T06:24+09:00",
  "plans": [
   {
    "corp_code": "00317681",
@@ -20,7 +20,7 @@
    "why": "자기주식 취득 및 소각을 통한 \n주주가치 제고",
    "status": "진행 중",
    "cap_pct": 15.0,
-   "time_pct": 45,
+   "time_pct": 50,
    "other_corp_net": -12214,
    "other_corp_curve": [
     -34262,
@@ -54,7 +54,7 @@
    "status": "진행 중",
    "cap_pct": 14.26,
    "shares_est": 1324503,
-   "time_pct": 50,
+   "time_pct": 51,
    "other_corp_net": -21,
    "other_corp_curve": [
     0,
@@ -288,7 +288,7 @@
    "status": "진행 중",
    "cap_pct": 12.47,
    "shares_est": 1162790,
-   "time_pct": 38,
+   "time_pct": 39,
    "other_corp_net": 24000,
    "other_corp_curve": [
     215,
@@ -608,7 +608,7 @@
    "status": "진행 중",
    "cap_pct": 8.95,
    "shares_est": 1009081,
-   "time_pct": 21,
+   "time_pct": 22,
    "other_corp_net": 0,
    "other_corp_curve": [
     0,
@@ -690,7 +690,7 @@
    "status": "진행 중",
    "cap_pct": 8.66,
    "shares_est": 447093,
-   "time_pct": 53,
+   "time_pct": 54,
    "other_corp_net": -5759,
    "other_corp_curve": [
     2941,
@@ -961,7 +961,7 @@
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
    "cap_pct": 7.92,
-   "time_pct": 34,
+   "time_pct": 36,
    "other_corp_net": 191844,
    "other_corp_curve": [
     618,
@@ -1028,7 +1028,7 @@
    "status": "진행 중",
    "cap_pct": 7.85,
    "shares_est": 1988071,
-   "time_pct": 85,
+   "time_pct": 86,
    "other_corp_net": -36250,
    "other_corp_curve": [
     -12057,
@@ -1321,7 +1321,7 @@
    "status": "진행 중",
    "cap_pct": 6.95,
    "shares_est": 2249718,
-   "time_pct": 19,
+   "time_pct": 20,
    "other_corp_net": -43208,
    "other_corp_curve": [
     -2976,
@@ -1535,7 +1535,7 @@
    "status": "진행 중",
    "cap_pct": 6.35,
    "shares_est": 527009,
-   "time_pct": 97,
+   "time_pct": 98,
    "other_corp_net": -42470,
    "other_corp_curve": [
     0,
@@ -1858,7 +1858,7 @@
    "why": "주주가치 제고 및 임직원 주식 보상",
    "status": "진행 중",
    "cap_pct": 5.84,
-   "time_pct": 76,
+   "time_pct": 77,
    "other_corp_net": 11908389,
    "other_corp_curve": [
     190904,
@@ -1952,7 +1952,7 @@
    "status": "진행 중",
    "cap_pct": 5.76,
    "shares_est": 1536885,
-   "time_pct": 30,
+   "time_pct": 31,
    "other_corp_net": -27020,
    "other_corp_curve": [
     -142,
@@ -2016,7 +2016,7 @@
    "why": "주식가격 안정 및 주주가치 제고",
    "status": "진행 중",
    "cap_pct": 5.67,
-   "time_pct": 47,
+   "time_pct": 48,
    "other_corp_net": 399655,
    "other_corp_curve": [
     46612,
@@ -2091,7 +2091,7 @@
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
    "cap_pct": 5.3,
-   "time_pct": 22,
+   "time_pct": 24,
    "other_corp_net": 198668,
    "other_corp_curve": [
     11742,
@@ -2281,7 +2281,7 @@
    "status": "진행 중",
    "cap_pct": 5.13,
    "shares_est": 561797,
-   "time_pct": 70,
+   "time_pct": 71,
    "other_corp_net": -9204,
    "other_corp_curve": [
     1,
@@ -2454,7 +2454,7 @@
    "why": "자기주식 취득 후 소각을 통한 주가안정 및 주주가치 제고",
    "status": "진행 중",
    "cap_pct": 4.97,
-   "time_pct": 65,
+   "time_pct": 66,
    "other_corp_net": 1135306,
    "other_corp_curve": [
     31547,
@@ -2542,7 +2542,7 @@
    "status": "진행 중",
    "cap_pct": 4.89,
    "shares_est": 525486,
-   "time_pct": 14,
+   "time_pct": 15,
    "other_corp_net": -37857,
    "other_corp_curve": [
     -21673,
@@ -2606,7 +2606,7 @@
    "status": "진행 중",
    "cap_pct": 4.82,
    "shares_est": 680272,
-   "time_pct": 17,
+   "time_pct": 18,
    "other_corp_net": -288,
    "other_corp_curve": [
     1,
@@ -2781,7 +2781,7 @@
    "why": "주가안정, 주주가치제고 및 임직원 보상",
    "status": "진행 중",
    "cap_pct": 4.76,
-   "time_pct": 87,
+   "time_pct": 88,
    "other_corp_net": 475437,
    "other_corp_curve": [
     11609,
@@ -2882,7 +2882,7 @@
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
    "cap_pct": 4.49,
-   "time_pct": 64,
+   "time_pct": 65,
    "other_corp_net": 192665,
    "other_corp_curve": [
     5709,
@@ -3074,7 +3074,7 @@
    "status": "진행 중",
    "cap_pct": 4.39,
    "shares_est": 546448,
-   "time_pct": 67,
+   "time_pct": 68,
    "other_corp_net": 268668,
    "other_corp_curve": [
     -29,
@@ -3182,7 +3182,7 @@
    "why": "주식가격 안정 및 주주가치 제고",
    "status": "진행 중",
    "cap_pct": 4.36,
-   "time_pct": 70,
+   "time_pct": 71,
    "other_corp_net": 727534,
    "other_corp_curve": [
     30277,
@@ -3273,7 +3273,7 @@
    "status": "진행 중",
    "cap_pct": 4.28,
    "shares_est": 275482,
-   "time_pct": 78,
+   "time_pct": 79,
    "other_corp_net": -16368,
    "other_corp_curve": [
     -227,
@@ -3385,7 +3385,7 @@
    "status": "진행 중",
    "cap_pct": 4.13,
    "shares_est": 1183431,
-   "time_pct": 62,
+   "time_pct": 63,
    "other_corp_net": 3385,
    "other_corp_curve": [
     128,
@@ -3487,7 +3487,7 @@
    "status": "진행 중",
    "cap_pct": 4.07,
    "shares_est": 1907183,
-   "time_pct": 80,
+   "time_pct": 81,
    "other_corp_net": -55187,
    "other_corp_curve": [
     1500,
@@ -3707,7 +3707,7 @@
    "status": "진행 중",
    "cap_pct": 4.01,
    "shares_est": 888099,
-   "time_pct": 27,
+   "time_pct": 28,
    "other_corp_net": 73735,
    "other_corp_curve": [
     -150,
@@ -3872,7 +3872,7 @@
    "why": "주가안정 및 주주가치 향상",
    "status": "진행 중",
    "cap_pct": 3.84,
-   "time_pct": 36,
+   "time_pct": 37,
    "other_corp_net": 224842,
    "other_corp_curve": [
     375,
@@ -4039,7 +4039,7 @@
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
    "cap_pct": 3.78,
-   "time_pct": 86,
+   "time_pct": 87,
    "other_corp_net": 593393,
    "other_corp_curve": [
     327,
@@ -4140,7 +4140,7 @@
    "status": "진행 중",
    "cap_pct": 3.69,
    "shares_est": 281293,
-   "time_pct": 23,
+   "time_pct": 24,
    "other_corp_net": 27216,
    "other_corp_curve": [
     191,
@@ -4196,7 +4196,7 @@
    "status": "진행 중",
    "cap_pct": 3.68,
    "shares_est": 600000,
-   "time_pct": 97,
+   "time_pct": 98,
    "other_corp_net": -4824,
    "other_corp_curve": [
     628,
@@ -4439,7 +4439,7 @@
    "status": "진행 중",
    "cap_pct": 3.63,
    "shares_est": 533689,
-   "time_pct": 31,
+   "time_pct": 32,
    "other_corp_net": -26146,
    "other_corp_curve": [
     0,
@@ -4543,7 +4543,7 @@
    "status": "진행 중",
    "cap_pct": 3.44,
    "shares_est": 294550,
-   "time_pct": 78,
+   "time_pct": 79,
    "other_corp_net": -24819,
    "other_corp_curve": [
     225,
@@ -4703,7 +4703,7 @@
    "status": "진행 중",
    "cap_pct": 3.37,
    "shares_est": 390015,
-   "time_pct": 13,
+   "time_pct": 14,
    "other_corp_net": 3952,
    "other_corp_curve": [
     -410,
@@ -4747,7 +4747,7 @@
    "status": "진행 중",
    "cap_pct": 3.32,
    "shares_est": 900900,
-   "time_pct": 62,
+   "time_pct": 63,
    "other_corp_net": 2575,
    "other_corp_curve": [
     12,
@@ -4952,7 +4952,7 @@
    "status": "진행 중",
    "cap_pct": 3.27,
    "shares_est": 1481481,
-   "time_pct": 58,
+   "time_pct": 59,
    "other_corp_net": -77811,
    "other_corp_curve": [
     100,
@@ -5049,7 +5049,7 @@
    "status": "진행 중",
    "cap_pct": 3.25,
    "shares_est": 797448,
-   "time_pct": 36,
+   "time_pct": 37,
    "other_corp_net": -21576,
    "other_corp_curve": [
     790,
@@ -5165,7 +5165,7 @@
    "why": "주주가치 제고",
    "status": "진행 중",
    "cap_pct": 3.25,
-   "time_pct": 54,
+   "time_pct": 55,
    "other_corp_net": 984994,
    "other_corp_curve": [
     23224,
@@ -5244,7 +5244,7 @@
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
    "cap_pct": 3.23,
-   "time_pct": 79,
+   "time_pct": 80,
    "other_corp_net": 318120,
    "other_corp_curve": [
     10230,
@@ -5341,7 +5341,7 @@
    "status": "진행 중",
    "cap_pct": 3.22,
    "shares_est": 462962,
-   "time_pct": 92,
+   "time_pct": 93,
    "other_corp_net": -18171,
    "other_corp_curve": [
     1004,
@@ -5482,7 +5482,7 @@
    "why": "주주가치 제고",
    "status": "진행 중",
    "cap_pct": 3.22,
-   "time_pct": 48,
+   "time_pct": 49,
    "other_corp_net": 370480,
    "other_corp_curve": [
     38753,
@@ -5559,7 +5559,7 @@
    "status": "진행 중",
    "cap_pct": 3.2,
    "shares_est": 554347,
-   "time_pct": 12,
+   "time_pct": 13,
    "other_corp_net": -1794,
    "other_corp_curve": [
     -119,
@@ -5600,7 +5600,7 @@
    "why": "자기주식 취득 및 소각을 통한 주주가치 제고",
    "status": "진행 중",
    "cap_pct": 3.15,
-   "time_pct": 63,
+   "time_pct": 64,
    "other_corp_net": 1187511,
    "other_corp_curve": [
     32757,
@@ -5685,7 +5685,7 @@
    "why": "주주가치 제고 및 주가안정화",
    "status": "진행 중",
    "cap_pct": 3.14,
-   "time_pct": 43,
+   "time_pct": 44,
    "other_corp_net": 2304685,
    "other_corp_curve": [
     258020,
@@ -5758,7 +5758,7 @@
    "status": "진행 중",
    "cap_pct": 3.13,
    "shares_est": 176366,
-   "time_pct": 44,
+   "time_pct": 45,
    "other_corp_net": 1833,
    "other_corp_curve": [
     686,
@@ -5928,7 +5928,7 @@
    "status": "진행 중",
    "cap_pct": 3.08,
    "shares_est": 163132,
-   "time_pct": 88,
+   "time_pct": 89,
    "other_corp_net": 1904,
    "other_corp_curve": [
     0,
@@ -6065,7 +6065,7 @@
    "status": "진행 중",
    "cap_pct": 3.06,
    "shares_est": 336700,
-   "time_pct": 11,
+   "time_pct": 12,
    "other_corp_net": -2008,
    "other_corp_curve": [
     -949,
@@ -6105,7 +6105,7 @@
    "status": "진행 중",
    "cap_pct": 3.05,
    "shares_est": 519031,
-   "time_pct": 8,
+   "time_pct": 9,
    "other_corp_net": -49713,
    "other_corp_curve": [
     -1006,
@@ -6153,7 +6153,7 @@
    "status": "진행 중",
    "cap_pct": 3.0,
    "shares_est": 630063,
-   "time_pct": 40,
+   "time_pct": 41,
    "other_corp_net": -14668,
    "other_corp_curve": [
     299,
@@ -6231,7 +6231,7 @@
    "why": "주가안정을 통한 주주가치 제고",
    "status": "진행 중",
    "cap_pct": 2.95,
-   "time_pct": 54,
+   "time_pct": 55,
    "other_corp_net": 69471,
    "other_corp_curve": [
     8740,
@@ -6311,7 +6311,7 @@
    "status": "진행 중",
    "cap_pct": 2.94,
    "shares_est": 697674,
-   "time_pct": 51,
+   "time_pct": 52,
    "other_corp_net": 4942,
    "other_corp_curve": [
     699,
@@ -6402,7 +6402,7 @@
    "status": "진행 중",
    "cap_pct": 2.9,
    "shares_est": 238095,
-   "time_pct": 13,
+   "time_pct": 14,
    "other_corp_net": 8748,
    "other_corp_curve": [
     500,
@@ -6567,7 +6567,7 @@
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
    "cap_pct": 2.78,
-   "time_pct": 16,
+   "time_pct": 17,
    "other_corp_net": 32506,
    "other_corp_curve": [
     2527,
@@ -6622,7 +6622,7 @@
    "status": "진행 중",
    "cap_pct": 2.75,
    "shares_est": 1355013,
-   "time_pct": 35,
+   "time_pct": 36,
    "other_corp_net": 164703,
    "other_corp_curve": [
     -4000,
@@ -6736,7 +6736,7 @@
    "why": "주주가치 제고",
    "status": "진행 중",
    "cap_pct": 2.73,
-   "time_pct": 75,
+   "time_pct": 76,
    "other_corp_net": 406629,
    "other_corp_curve": [
     20908,
@@ -6829,7 +6829,7 @@
    "status": "진행 중",
    "cap_pct": 2.71,
    "shares_est": 291375,
-   "time_pct": 24,
+   "time_pct": 25,
    "other_corp_net": -9089,
    "other_corp_curve": [
     -96,
@@ -6928,7 +6928,7 @@
    "status": "진행 중",
    "cap_pct": 2.62,
    "shares_est": 243013,
-   "time_pct": 62,
+   "time_pct": 63,
    "other_corp_net": -20546,
    "other_corp_curve": [
     795,
@@ -7080,7 +7080,7 @@
    "status": "진행 중",
    "cap_pct": 2.6,
    "shares_est": 772797,
-   "time_pct": 72,
+   "time_pct": 73,
    "other_corp_net": 3821,
    "other_corp_curve": [
     2318,
@@ -7196,7 +7196,7 @@
    "status": "진행 중",
    "cap_pct": 2.55,
    "shares_est": 97442,
-   "time_pct": 96,
+   "time_pct": 97,
    "other_corp_net": 784787,
    "other_corp_curve": [
     5133,
@@ -7328,7 +7328,7 @@
    "status": "진행 중",
    "cap_pct": 2.55,
    "shares_est": 347826,
-   "time_pct": 17,
+   "time_pct": 18,
    "other_corp_net": 1000,
    "other_corp_curve": [
     0,
@@ -7376,7 +7376,7 @@
    "why": "임직원 주식보상",
    "status": "진행 중",
    "cap_pct": 2.55,
-   "time_pct": 31,
+   "time_pct": 33,
    "other_corp_net": -973264,
    "other_corp_curve": [
     58168,
@@ -7508,7 +7508,7 @@
    "status": "진행 중",
    "cap_pct": 2.5,
    "shares_est": 952380,
-   "time_pct": 67,
+   "time_pct": 68,
    "other_corp_net": 395,
    "other_corp_curve": [
     772,
@@ -7617,7 +7617,7 @@
    "status": "진행 중",
    "cap_pct": 2.45,
    "shares_est": 495049,
-   "time_pct": 30,
+   "time_pct": 31,
    "other_corp_net": 14950,
    "other_corp_curve": [
     1684,
@@ -7682,7 +7682,7 @@
    "status": "진행 중",
    "cap_pct": 2.4,
    "shares_est": 236127,
-   "time_pct": 1,
+   "time_pct": 2,
    "other_corp_net": -867,
    "other_corp_curve": [
     -1100,
@@ -7759,7 +7759,7 @@
    "status": "진행 중",
    "cap_pct": 2.36,
    "shares_est": 264200,
-   "time_pct": 23,
+   "time_pct": 24,
    "other_corp_net": 126113,
    "other_corp_curve": [
     0,
@@ -7936,7 +7936,7 @@
    "status": "진행 중",
    "cap_pct": 2.31,
    "shares_est": 258264,
-   "time_pct": 17,
+   "time_pct": 18,
    "other_corp_net": 10500,
    "other_corp_curve": [
     0,
@@ -8119,7 +8119,7 @@
    "why": "기업가치 제고를 위한 주주환원정책의 일환으로 자기주식 취득 후 소각",
    "status": "진행 중",
    "cap_pct": 2.27,
-   "time_pct": 67,
+   "time_pct": 68,
    "other_corp_net": 448215,
    "other_corp_curve": [
     36978,
@@ -8206,7 +8206,7 @@
    "why": "기업가치 제고를 위한 주주환원 정책에 따라 자기주식 취득 후 소각",
    "status": "진행 중",
    "cap_pct": 2.25,
-   "time_pct": 84,
+   "time_pct": 85,
    "other_corp_net": 724061,
    "other_corp_curve": [
     32168,
@@ -8305,7 +8305,7 @@
    "status": "진행 중",
    "cap_pct": 2.24,
    "shares_est": 232018,
-   "time_pct": 5,
+   "time_pct": 6,
    "other_corp_net": -19,
    "other_corp_curve": [
     -22,
@@ -8338,7 +8338,7 @@
    "why": "주주가치 제고 목적으로 자기주식 취득 후 소각",
    "status": "진행 중",
    "cap_pct": 2.22,
-   "time_pct": 61,
+   "time_pct": 62,
    "other_corp_net": 321645,
    "other_corp_curve": [
     36244,
@@ -8421,7 +8421,7 @@
    "why": "임직원 성과 보상 및 주가안정",
    "status": "진행 중",
    "cap_pct": 2.21,
-   "time_pct": 71,
+   "time_pct": 73,
    "other_corp_net": 147909,
    "other_corp_curve": [
     666,
@@ -8512,7 +8512,7 @@
    "why": "1. 자기주식 취득 및 소각을 통한 주주가치 제고\n2. 임직원 성과보상 활용을 통한 동기부여 강화",
    "status": "진행 중",
    "cap_pct": 2.19,
-   "time_pct": 9,
+   "time_pct": 10,
    "other_corp_net": 39997,
    "other_corp_curve": [
     0,
@@ -8563,7 +8563,7 @@
    "status": "진행 중",
    "cap_pct": 2.17,
    "shares_est": 218818,
-   "time_pct": 21,
+   "time_pct": 22,
    "other_corp_net": 1738,
    "other_corp_curve": [
     325,
@@ -8616,7 +8616,7 @@
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
    "cap_pct": 2.16,
-   "time_pct": 64,
+   "time_pct": 65,
    "other_corp_net": 235847,
    "other_corp_curve": [
     6384,
@@ -8702,7 +8702,7 @@
    "why": "임직원 주식보상(RSU, 양도제한조건부주식) 재원 마련",
    "status": "진행 중",
    "cap_pct": 2.14,
-   "time_pct": 24,
+   "time_pct": 25,
    "other_corp_net": 159473,
    "other_corp_curve": [
     10001,
@@ -8762,7 +8762,7 @@
    "status": "진행 중",
    "cap_pct": 2.12,
    "shares_est": 348432,
-   "time_pct": 95,
+   "time_pct": 96,
    "other_corp_net": -113798,
    "other_corp_curve": [
     0,
@@ -8990,7 +8990,7 @@
    "status": "진행 중",
    "cap_pct": 2.08,
    "shares_est": 499001,
-   "time_pct": 25,
+   "time_pct": 26,
    "other_corp_net": 0,
    "other_corp_curve": [
     0,
@@ -9048,7 +9048,7 @@
    "why": "주주가치 제고를 위한 자기주식 취득",
    "status": "진행 중",
    "cap_pct": 2.06,
-   "time_pct": 9,
+   "time_pct": 10,
    "other_corp_net": 94870,
    "other_corp_curve": [
     -322963,
@@ -9098,7 +9098,7 @@
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
    "cap_pct": 2.03,
-   "time_pct": 10,
+   "time_pct": 11,
    "other_corp_net": 356446,
    "other_corp_curve": [
     68756,
@@ -9252,7 +9252,7 @@
    "status": "진행 중",
    "cap_pct": 1.89,
    "shares_est": 230769,
-   "time_pct": 16,
+   "time_pct": 17,
    "other_corp_net": 92307,
    "other_corp_curve": [
     -193,
@@ -9300,7 +9300,7 @@
    "status": "진행 중",
    "cap_pct": 1.88,
    "shares_est": 212765,
-   "time_pct": 19,
+   "time_pct": 20,
    "other_corp_net": 1914,
    "other_corp_curve": [
     1100,
@@ -9396,7 +9396,7 @@
    "status": "진행 중",
    "cap_pct": 1.87,
    "shares_est": 1036269,
-   "time_pct": 10,
+   "time_pct": 11,
    "other_corp_net": 22041,
    "other_corp_curve": [
     4248,
@@ -9449,7 +9449,7 @@
    "why": "주가안정 및 주주가치 제고",
    "status": "진행 중",
    "cap_pct": 1.83,
-   "time_pct": 37,
+   "time_pct": 38,
    "other_corp_net": 19011,
    "other_corp_curve": [
     5343,
@@ -9517,7 +9517,7 @@
    "why": "주주환원 정책 및 주주가치 제고",
    "status": "진행 중",
    "cap_pct": 1.75,
-   "time_pct": 92,
+   "time_pct": 93,
    "other_corp_net": 360148,
    "other_corp_curve": [
     2716,
@@ -9620,7 +9620,7 @@
    "status": "진행 중",
    "cap_pct": 1.74,
    "shares_est": 645161,
-   "time_pct": 24,
+   "time_pct": 25,
    "other_corp_net": 40576,
    "other_corp_curve": [
     10,
@@ -9677,7 +9677,7 @@
    "why": "주가안정",
    "status": "진행 중",
    "cap_pct": 1.69,
-   "time_pct": 28,
+   "time_pct": 29,
    "other_corp_net": 49777,
    "other_corp_curve": [
     19715,
@@ -9739,7 +9739,7 @@
    "why": "자기주식 취득을 통한 \n주주환원정책 이행 및 주주가치 제고",
    "status": "진행 중",
    "cap_pct": 1.67,
-   "time_pct": 55,
+   "time_pct": 56,
    "other_corp_net": 530943,
    "other_corp_curve": [
     11756,
@@ -10142,7 +10142,7 @@
    "status": "진행 중",
    "cap_pct": 1.62,
    "shares_est": 702247,
-   "time_pct": 47,
+   "time_pct": 48,
    "other_corp_net": 6817,
    "other_corp_curve": [
     1625,
@@ -10228,7 +10228,7 @@
    "why": "주주가치 제고 및 주가안정화",
    "status": "진행 중",
    "cap_pct": 1.53,
-   "time_pct": 8,
+   "time_pct": 9,
    "other_corp_net": 82850,
    "other_corp_curve": [
     15628,
@@ -10409,7 +10409,7 @@
    "status": "진행 중",
    "cap_pct": 1.45,
    "shares_est": 4437869,
-   "time_pct": 67,
+   "time_pct": 68,
    "other_corp_net": -4716,
    "other_corp_curve": [
     58793,
@@ -10478,7 +10478,7 @@
    "status": "진행 중",
    "cap_pct": 1.42,
    "shares_est": 6016042,
-   "time_pct": 76,
+   "time_pct": 77,
    "other_corp_net": -228345,
    "other_corp_curve": [
     0,
@@ -10838,7 +10838,7 @@
    "status": "진행 중",
    "cap_pct": 1.42,
    "shares_est": 651041,
-   "time_pct": 38,
+   "time_pct": 39,
    "other_corp_net": 8997,
    "other_corp_curve": [
     -14,
@@ -10913,7 +10913,7 @@
    "why": "자기주식 취득 및 소각을 통한 주주가치 제고",
    "status": "진행 중",
    "cap_pct": 1.41,
-   "time_pct": 31,
+   "time_pct": 33,
    "other_corp_net": 81326,
    "other_corp_curve": [
     9004,
@@ -10978,7 +10978,7 @@
    "status": "진행 중",
    "cap_pct": 1.4,
    "shares_est": 141043,
-   "time_pct": 80,
+   "time_pct": 81,
    "other_corp_net": 143068,
    "other_corp_curve": [
     -109,
@@ -11105,7 +11105,7 @@
    "status": "진행 중",
    "cap_pct": 1.39,
    "shares_est": 323101,
-   "time_pct": 12,
+   "time_pct": 13,
    "other_corp_net": -2000,
    "other_corp_curve": [
     0,
@@ -11146,7 +11146,7 @@
    "why": "주주가치 제고 및 임직원 성과 보상",
    "status": "진행 중",
    "cap_pct": 1.36,
-   "time_pct": 45,
+   "time_pct": 46,
    "other_corp_net": 392215,
    "other_corp_curve": [
     70719,
@@ -11219,7 +11219,7 @@
    "why": "주주가치 제고",
    "status": "진행 중",
    "cap_pct": 1.34,
-   "time_pct": 17,
+   "time_pct": 18,
    "other_corp_net": -10137,
    "other_corp_curve": [
     3884,
@@ -11275,7 +11275,7 @@
    "status": "진행 중",
    "cap_pct": 1.31,
    "shares_est": 81967,
-   "time_pct": 80,
+   "time_pct": 81,
    "other_corp_net": -486,
    "other_corp_curve": [
     78,
@@ -11401,7 +11401,7 @@
    "status": "진행 중",
    "cap_pct": 1.3,
    "shares_est": 560000,
-   "time_pct": 23,
+   "time_pct": 24,
    "other_corp_net": -19778,
    "other_corp_curve": [
     -1167,
@@ -11733,7 +11733,7 @@
    "status": "진행 중",
    "cap_pct": 1.15,
    "shares_est": 341296,
-   "time_pct": 81,
+   "time_pct": 82,
    "other_corp_net": 31219,
    "other_corp_curve": [
     -1100,
@@ -11861,7 +11861,7 @@
    "status": "진행 중",
    "cap_pct": 1.14,
    "shares_est": 107066,
-   "time_pct": 28,
+   "time_pct": 29,
    "other_corp_net": -5751,
    "other_corp_curve": [
     -4258,
@@ -12001,7 +12001,7 @@
    "why": "자기주식 취득을 통한 주주환원 및 기업가치 제고",
    "status": "진행 중",
    "cap_pct": 1.12,
-   "time_pct": 71,
+   "time_pct": 72,
    "other_corp_net": 19466,
    "other_corp_curve": [
     760,
@@ -12091,7 +12091,7 @@
    "why": "주주가치 제고를 위한 자기주식 취득",
    "status": "진행 중",
    "cap_pct": 1.1,
-   "time_pct": 22,
+   "time_pct": 24,
    "other_corp_net": 25747,
    "other_corp_curve": [
     2110,
@@ -12150,7 +12150,7 @@
    "status": "진행 중",
    "cap_pct": 1.09,
    "shares_est": 119047,
-   "time_pct": 47,
+   "time_pct": 48,
    "other_corp_net": -156,
    "other_corp_curve": [
     35,
@@ -12237,7 +12237,7 @@
    "status": "진행 중",
    "cap_pct": 1.07,
    "shares_est": 230946,
-   "time_pct": 49,
+   "time_pct": 50,
    "other_corp_net": 27394,
    "other_corp_curve": [
     0,
@@ -12325,7 +12325,7 @@
    "status": "진행 중",
    "cap_pct": 1.06,
    "shares_est": 138504,
-   "time_pct": 92,
+   "time_pct": 93,
    "other_corp_net": -16971,
    "other_corp_curve": [
     0,
@@ -12465,7 +12465,7 @@
    "why": "주주가치 제고를 위한 주식소각",
    "status": "진행 중",
    "cap_pct": 1.05,
-   "time_pct": 37,
+   "time_pct": 39,
    "other_corp_net": 9740,
    "other_corp_curve": [
     0,
@@ -12522,7 +12522,7 @@
    "why": "주주가치 제고를 위한 소각",
    "status": "진행 중",
    "cap_pct": 1.01,
-   "time_pct": 15,
+   "time_pct": 16,
    "other_corp_net": 91131,
    "other_corp_curve": [
     1130,
@@ -12576,7 +12576,7 @@
    "status": "진행 중",
    "cap_pct": 0.98,
    "shares_est": 193610,
-   "time_pct": 54,
+   "time_pct": 55,
    "other_corp_net": -40728,
    "other_corp_curve": [
     -1092,
@@ -12636,7 +12636,7 @@
    "why": "주주환원 및 기업가치 제고",
    "status": "진행 중",
    "cap_pct": 0.82,
-   "time_pct": 73,
+   "time_pct": 74,
    "other_corp_net": -9394,
    "other_corp_curve": [
     980,
@@ -12729,7 +12729,7 @@
    "status": "진행 중",
    "cap_pct": 0.81,
    "shares_est": 154589,
-   "time_pct": 38,
+   "time_pct": 40,
    "other_corp_net": 360,
    "other_corp_curve": [
     938,
@@ -12779,7 +12779,7 @@
    "why": "자기주식 취득 및 소각을 통한 주주가치 제고",
    "status": "진행 중",
    "cap_pct": 0.8,
-   "time_pct": 63,
+   "time_pct": 64,
    "other_corp_net": 176473,
    "other_corp_curve": [
     3170,
@@ -12864,7 +12864,7 @@
    "why": "주주가치 제고 및 임직원 보상",
    "status": "진행 중",
    "cap_pct": 0.77,
-   "time_pct": 41,
+   "time_pct": 42,
    "other_corp_net": 36226,
    "other_corp_curve": [
     -124,
@@ -12935,7 +12935,7 @@
    "why": "자기주식 취득을 통한 주주가치 제고 및\n임직원 보상",
    "status": "진행 중",
    "cap_pct": 0.77,
-   "time_pct": 41,
+   "time_pct": 42,
    "other_corp_net": 64226,
    "other_corp_curve": [
     -24,
@@ -13007,7 +13007,7 @@
    "status": "진행 중",
    "cap_pct": 0.74,
    "shares_est": 387596,
-   "time_pct": 41,
+   "time_pct": 42,
    "other_corp_net": -162565,
    "other_corp_curve": [
     -320,
@@ -13059,7 +13059,7 @@
    "why": "주주가치 제고 및 임직원 주식 보상",
    "status": "진행 중",
    "cap_pct": 0.69,
-   "time_pct": 56,
+   "time_pct": 57,
    "other_corp_net": -770375,
    "other_corp_curve": [
     -32565,
@@ -13402,7 +13402,7 @@
    "status": "진행 중",
    "cap_pct": 0.65,
    "shares_est": 249066,
-   "time_pct": 49,
+   "time_pct": 51,
    "other_corp_net": -6613,
    "other_corp_curve": [
     520,
@@ -13544,7 +13544,7 @@
    "status": "진행 중",
    "cap_pct": 0.61,
    "shares_est": 65189,
-   "time_pct": 20,
+   "time_pct": 21,
    "other_corp_net": 9365,
    "other_corp_curve": [
     34,
@@ -13595,7 +13595,7 @@
    "why": "주가 변동성 완화\n및 자사주 소각을 통한 주주가치 제고",
    "status": "진행 중",
    "cap_pct": 0.6,
-   "time_pct": 9,
+   "time_pct": 10,
    "other_corp_net": 23284,
    "other_corp_curve": [
     4567,
@@ -13646,7 +13646,7 @@
    "status": "진행 중",
    "cap_pct": 0.58,
    "shares_est": 284629,
-   "time_pct": 47,
+   "time_pct": 48,
    "other_corp_net": -83890,
    "other_corp_curve": [
     -96,
@@ -13708,7 +13708,7 @@
    "why": "주가 안정 및 주주가치 제고",
    "status": "진행 중",
    "cap_pct": 0.44,
-   "time_pct": 25,
+   "time_pct": 26,
    "other_corp_net": 26756,
    "other_corp_curve": [
     1989,
@@ -13840,7 +13840,7 @@
    "why": "임원 이연성과급 지급 및\n임직원 주식 보상 재원 마련",
    "status": "진행 중",
    "cap_pct": 0.38,
-   "time_pct": 15,
+   "time_pct": 16,
    "other_corp_net": 11293,
    "other_corp_curve": [
     -1050,
@@ -13893,7 +13893,7 @@
    "why": "임직원 성과보상 재원 마련",
    "status": "진행 중",
    "cap_pct": 0.37,
-   "time_pct": 38,
+   "time_pct": 40,
    "other_corp_net": 39993,
    "other_corp_curve": [
     10017,
@@ -13962,7 +13962,7 @@
    "why": "주식가격의 안정 및 주주가치 제고",
    "status": "진행 중",
    "cap_pct": 0.33,
-   "time_pct": 84,
+   "time_pct": 85,
    "other_corp_net": 14158,
    "other_corp_curve": [
     0,
@@ -14061,7 +14061,7 @@
    "why": "주식가격의 안정",
    "status": "진행 중",
    "cap_pct": 0.31,
-   "time_pct": 69,
+   "time_pct": 70,
    "other_corp_net": 14636,
    "other_corp_curve": [
     0,
@@ -14151,7 +14151,7 @@
    "status": "진행 중",
    "cap_pct": 0.28,
    "shares_est": 66152,
-   "time_pct": 80,
+   "time_pct": 81,
    "other_corp_net": 5455,
    "other_corp_curve": [
     12151,
@@ -14276,7 +14276,7 @@
    "why": "소각 및 우리사주조합 양도",
    "status": "진행 중",
    "cap_pct": 0.22,
-   "time_pct": 24,
+   "time_pct": 25,
    "other_corp_net": -1200,
    "other_corp_curve": [
     0,
@@ -14335,7 +14335,7 @@
    "why": "임직원 주식보상",
    "status": "진행 중",
    "cap_pct": 0.16,
-   "time_pct": 35,
+   "time_pct": 36,
    "other_corp_net": 77950,
    "other_corp_curve": [
     3045,
@@ -14403,7 +14403,7 @@
    "status": "진행 중",
    "cap_pct": 0.13,
    "shares_est": 123456,
-   "time_pct": 11,
+   "time_pct": 12,
    "other_corp_net": -10658,
    "other_corp_curve": [
     3603,
@@ -14442,7 +14442,7 @@
    "why": "기지급된 장기성과 주식 \n지급취소에따른 자기주식 취득",
    "status": "진행 중",
    "cap_pct": 0.0,
-   "time_pct": 18,
+   "time_pct": 19,
    "other_corp_net": 30560,
    "other_corp_curve": [
     890,
@@ -14720,7 +14720,7 @@
    "why": "주식가격 안정 및 주주가치 제고",
    "status": "완료",
    "cap_pct": 10.37,
-   "time_pct": 53,
+   "time_pct": 54,
    "other_corp_net": 198221,
    "other_corp_curve": [
     14283,
@@ -16153,7 +16153,7 @@
    "why": "자기주식 취득 및 소각을 통한 주주가치 제고",
    "status": "완료",
    "cap_pct": 3.4,
-   "time_pct": 55,
+   "time_pct": 57,
    "other_corp_net": 3148682,
    "other_corp_curve": [
     112442,
@@ -16294,7 +16294,7 @@
    "why": "주가 안정 및 주주가치 제고",
    "status": "완료",
    "cap_pct": 2.91,
-   "time_pct": 40,
+   "time_pct": 41,
    "other_corp_net": 2341374,
    "other_corp_curve": [
     5172,
@@ -16441,7 +16441,7 @@
    "why": "주주가치 제고 및 임직원 주식 보상",
    "status": "완료",
    "cap_pct": 2.52,
-   "time_pct": 69,
+   "time_pct": 70,
    "other_corp_net": 15973761,
    "other_corp_curve": [
     243149,
@@ -16981,7 +16981,7 @@
    "why": "주식 소각 또는 종업원에 대한 상여금 지급 등",
    "status": "완료",
    "cap_pct": 2.19,
-   "time_pct": 69,
+   "time_pct": 70,
    "other_corp_net": 1717258,
    "other_corp_curve": [
     205421,
@@ -17801,7 +17801,7 @@
    "why": "주가 안정 및 주주가치 제고",
    "status": "완료",
    "cap_pct": 1.33,
-   "time_pct": 76,
+   "time_pct": 77,
    "other_corp_net": 168176,
    "other_corp_curve": [
     15925,
@@ -17875,7 +17875,7 @@
    "why": "주가안정 및 주주가치제고",
    "status": "완료",
    "cap_pct": 1.25,
-   "time_pct": 41,
+   "time_pct": 43,
    "other_corp_net": 202645,
    "other_corp_curve": [
     -1066,
@@ -17925,7 +17925,7 @@
    "why": "주주환원정책 이행 및 주주가치 제고",
    "status": "완료",
    "cap_pct": 1.19,
-   "time_pct": 69,
+   "time_pct": 70,
    "other_corp_net": 277386,
    "other_corp_curve": [
     1545,
@@ -18045,7 +18045,7 @@
    "why": "임직원 성과보상 및 주가안정",
    "status": "완료",
    "cap_pct": 1.09,
-   "time_pct": 48,
+   "time_pct": 49,
    "other_corp_net": 112221,
    "other_corp_curve": [
     -1927,
@@ -18103,7 +18103,7 @@
    "why": "자기주식 취득 및 소각을 통한 주주환원과 기업가치 제고",
    "status": "완료",
    "cap_pct": 1.08,
-   "time_pct": 60,
+   "time_pct": 62,
    "other_corp_net": 4558741,
    "other_corp_curve": [
     438209,
@@ -18168,7 +18168,7 @@
    "why": "주주가치 제고를 위한 소각",
    "status": "완료",
    "cap_pct": 1.08,
-   "time_pct": 33,
+   "time_pct": 34,
    "other_corp_net": 879017,
    "other_corp_curve": [
     39,
@@ -18390,7 +18390,7 @@
    "why": "주가안정 및 주주가치 제고",
    "status": "완료",
    "cap_pct": 0.97,
-   "time_pct": 98,
+   "time_pct": 99,
    "other_corp_net": 529141,
    "other_corp_curve": [
     158,
@@ -18614,7 +18614,7 @@
    "why": "주가 안정을 통한 주주가치 제고",
    "status": "완료",
    "cap_pct": 0.78,
-   "time_pct": 56,
+   "time_pct": 57,
    "other_corp_net": 251607,
    "other_corp_curve": [
     48,
@@ -19123,7 +19123,7 @@
    "why": "임직원 RSU\n(양도제한조건부주식) 지급 용도",
    "status": "완료",
    "cap_pct": 0.48,
-   "time_pct": 53,
+   "time_pct": 54,
    "other_corp_net": 353213,
    "other_corp_curve": [
     27016,
@@ -19229,7 +19229,7 @@
    "why": "임직원 보상",
    "status": "완료",
    "cap_pct": 0.39,
-   "time_pct": 57,
+   "time_pct": 58,
    "other_corp_net": 225203,
    "other_corp_curve": [
     34,
@@ -19293,7 +19293,7 @@
    "why": "임직원 주식보상",
    "status": "완료",
    "cap_pct": 0.23,
-   "time_pct": 59,
+   "time_pct": 60,
    "other_corp_net": 168054,
    "other_corp_curve": [
     143325,
@@ -19458,7 +19458,7 @@
    "why": "주가 안정 및 주주가치 제고",
    "status": "완료",
    "cap_pct": 0.19,
-   "time_pct": 71,
+   "time_pct": 73,
    "other_corp_net": 476206,
    "other_corp_curve": [
     59042,
@@ -19564,7 +19564,7 @@
    "why": "임직원 주식보상",
    "status": "완료",
    "cap_pct": 0.15,
-   "time_pct": 41,
+   "time_pct": 42,
    "other_corp_net": 491576,
    "other_corp_curve": [
     281940,
@@ -19875,7 +19875,7 @@
    "status": "해지",
    "cap_pct": 21.17,
    "shares_est": 2610966,
-   "time_pct": 93,
+   "time_pct": 94,
    "other_corp_net": -68734,
    "other_corp_curve": [
     -629,
@@ -20184,7 +20184,7 @@
    "status": "해지",
    "cap_pct": 6.91,
    "shares_est": 4128819,
-   "time_pct": 24,
+   "time_pct": 25,
    "other_corp_net": -1899506,
    "other_corp_curve": [
     -44029,
@@ -20242,7 +20242,7 @@
    "status": "해지",
    "cap_pct": 6.22,
    "shares_est": 1164144,
-   "time_pct": 92,
+   "time_pct": 93,
    "other_corp_net": 72120,
    "other_corp_curve": [
     5000,
@@ -20383,7 +20383,7 @@
    "status": "해지",
    "cap_pct": 5.81,
    "shares_est": 302114,
-   "time_pct": 81,
+   "time_pct": 82,
    "other_corp_net": -1882,
    "other_corp_curve": [
     1295,
@@ -20563,7 +20563,7 @@
    "status": "해지",
    "cap_pct": 5.6,
    "shares_est": 333889,
-   "time_pct": 76,
+   "time_pct": 77,
    "other_corp_net": 24291,
    "other_corp_curve": [
     28400,
@@ -20793,7 +20793,7 @@
    "status": "해지",
    "cap_pct": 4.98,
    "shares_est": 823045,
-   "time_pct": 85,
+   "time_pct": 86,
    "other_corp_net": -13081,
    "other_corp_curve": [
     2682,
@@ -21061,7 +21061,7 @@
    "status": "해지",
    "cap_pct": 4.1,
    "shares_est": 830564,
-   "time_pct": 51,
+   "time_pct": 52,
    "other_corp_net": -5350,
    "other_corp_curve": [
     5397,
@@ -21152,7 +21152,7 @@
    "status": "해지",
    "cap_pct": 4.0,
    "shares_est": 297029,
-   "time_pct": 40,
+   "time_pct": 41,
    "other_corp_net": -4744,
    "other_corp_curve": [
     0,
@@ -21339,7 +21339,7 @@
    "status": "해지",
    "cap_pct": 3.21,
    "shares_est": 358680,
-   "time_pct": 51,
+   "time_pct": 52,
    "other_corp_net": -78340,
    "other_corp_curve": [
     605,
@@ -21430,7 +21430,7 @@
    "status": "해지",
    "cap_pct": 3.13,
    "shares_est": 1642036,
-   "time_pct": 51,
+   "time_pct": 52,
    "other_corp_net": -242310,
    "other_corp_curve": [
     862,
@@ -21520,7 +21520,7 @@
    "status": "해지",
    "cap_pct": 3.06,
    "shares_est": 156250,
-   "time_pct": 89,
+   "time_pct": 90,
    "other_corp_net": 0,
    "other_corp_curve": [
     0,
@@ -22011,7 +22011,7 @@
    "status": "해지",
    "cap_pct": 2.37,
    "shares_est": 256937,
-   "time_pct": 12,
+   "time_pct": 13,
    "other_corp_net": -58,
    "other_corp_curve": [
     -50,
@@ -22134,7 +22134,7 @@
    "status": "해지",
    "cap_pct": 2.23,
    "shares_est": 298151,
-   "time_pct": 78,
+   "time_pct": 79,
    "other_corp_net": 75142,
    "other_corp_curve": [
     3767,
@@ -22258,7 +22258,7 @@
    "status": "해지",
    "cap_pct": 2.16,
    "shares_est": 3612716,
-   "time_pct": 58,
+   "time_pct": 59,
    "other_corp_net": -60808,
    "other_corp_curve": [
     -379,
@@ -22369,7 +22369,7 @@
    "status": "해지",
    "cap_pct": 1.91,
    "shares_est": 293427,
-   "time_pct": 89,
+   "time_pct": 90,
    "other_corp_net": -12667,
    "other_corp_curve": [
     0,
@@ -22617,7 +22617,7 @@
    "status": "해지",
    "cap_pct": 1.88,
    "shares_est": 258531,
-   "time_pct": 20,
+   "time_pct": 21,
    "other_corp_net": -7495,
    "other_corp_curve": [
     -6315,
@@ -22738,7 +22738,7 @@
    "status": "해지",
    "cap_pct": 1.81,
    "shares_est": 396432,
-   "time_pct": 81,
+   "time_pct": 82,
    "other_corp_net": -65859,
    "other_corp_curve": [
     150,
@@ -22866,7 +22866,7 @@
    "status": "해지",
    "cap_pct": 1.76,
    "shares_est": 348432,
-   "time_pct": 27,
+   "time_pct": 28,
    "other_corp_net": -24622,
    "other_corp_curve": [
     5374,
@@ -22927,7 +22927,7 @@
    "status": "해지",
    "cap_pct": 1.75,
    "shares_est": 140515,
-   "time_pct": 13,
+   "time_pct": 14,
    "other_corp_net": 3711,
    "other_corp_curve": [
     -1131,
@@ -23046,7 +23046,7 @@
    "status": "해지",
    "cap_pct": 1.61,
    "shares_est": 295420,
-   "time_pct": 32,
+   "time_pct": 33,
    "other_corp_net": -700,
    "other_corp_curve": [
     112,
@@ -23114,7 +23114,7 @@
    "status": "해지",
    "cap_pct": 1.58,
    "shares_est": 377358,
-   "time_pct": 27,
+   "time_pct": 28,
    "other_corp_net": -18889,
    "other_corp_curve": [
     456,
@@ -23253,7 +23253,7 @@
    "status": "해지",
    "cap_pct": 1.54,
    "shares_est": 154320,
-   "time_pct": 19,
+   "time_pct": 20,
    "other_corp_net": -17,
    "other_corp_curve": [
     0,
@@ -23438,7 +23438,7 @@
    "status": "해지",
    "cap_pct": 1.5,
    "shares_est": 162999,
-   "time_pct": 84,
+   "time_pct": 85,
    "other_corp_net": -8766,
    "other_corp_curve": [
     -261,
@@ -23644,7 +23644,7 @@
    "status": "해지",
    "cap_pct": 1.26,
    "shares_est": 314465,
-   "time_pct": 27,
+   "time_pct": 28,
    "other_corp_net": -14379,
    "other_corp_curve": [
     870,
@@ -23794,7 +23794,7 @@
    "status": "해지",
    "cap_pct": 1.16,
    "shares_est": 454545,
-   "time_pct": 68,
+   "time_pct": 69,
    "other_corp_net": -1588,
    "other_corp_curve": [
     0,
@@ -24120,7 +24120,7 @@
    "status": "해지",
    "cap_pct": 0.79,
    "shares_est": 296442,
-   "time_pct": 50,
+   "time_pct": 51,
    "other_corp_net": -70577,
    "other_corp_curve": [
     -241,
@@ -24558,7 +24558,7 @@
    "status": "해지",
    "cap_pct": 0.59,
    "shares_est": 301659,
-   "time_pct": 82,
+   "time_pct": 83,
    "other_corp_net": 21711,
    "other_corp_curve": [
     -700,
@@ -24792,7 +24792,7 @@
    "status": "해지",
    "cap_pct": 0.27,
    "shares_est": 173913,
-   "time_pct": 40,
+   "time_pct": 41,
    "other_corp_net": -20247,
    "other_corp_curve": [
     18548,
@@ -25193,6 +25193,27 @@
  ],
  "disposals": [
   {
+   "name": "우림피티에스",
+   "code": "101170",
+   "market": "KOSDAQ",
+   "date": "2026-12-31",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000533"
+  },
+  {
+   "name": "우림피티에스",
+   "code": "101170",
+   "market": "KOSDAQ",
+   "date": "2026-12-31",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000528"
+  },
+  {
+   "name": "노바텍",
+   "code": "285490",
+   "market": "KOSDAQ",
+   "date": "2026-12-31",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000001"
+  },
+  {
    "name": "한미반도체",
    "code": "042700",
    "market": "KOSPI",
@@ -25450,27 +25471,6 @@
    "market": "KOSDAQ",
    "date": "2026-12-10",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000537"
-  },
-  {
-   "name": "두산퓨얼셀",
-   "code": "336260",
-   "market": "KOSPI",
-   "date": "2026-12-10",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000443"
-  },
-  {
-   "name": "플래티어",
-   "code": "367000",
-   "market": "KOSDAQ",
-   "date": "2026-12-09",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000506"
-  },
-  {
-   "name": "케이씨피드",
-   "code": "025880",
-   "market": "KOSDAQ",
-   "date": "2026-12-09",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000330"
   }
  ],
  "disposal_codes": [
@@ -25553,6 +25553,7 @@
   "095660",
   "096530",
   "098460",
+  "101170",
   "102120",
   "108380",
   "110990",
@@ -25590,6 +25591,7 @@
   "259630",
   "267980",
   "272210",
+  "285490",
   "310210",
   "319400",
   "321260",
@@ -25609,7 +25611,7 @@
  "stats": {
   "active": 181,
   "active_amount": 3370860821245.0,
-  "new_2w": 16,
-  "cancels_2w": 35
+  "new_2w": 12,
+  "cancels_2w": 31
  }
 }
