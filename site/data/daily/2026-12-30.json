@@ -16,7 +16,7 @@
   ]
  },
  "sample": false,
- "generated_at": "2027-01-02T06:29+09:00",
+ "generated_at": "2027-01-02T06:44+09:00",
  "judgment": {
   "individual_excess_pp": 5.0,
   "sector_weak_pct": 0.0,
@@ -108,8 +108,8 @@
    "group": "암호화폐",
    "unit": "$",
    "kind": "price",
-   "close": 47784.6,
-   "change_pct": -3.12,
+   "close": 47584.3,
+   "change_pct": -3.53,
    "change_bp": null,
    "spark": [
     77345.0469,
@@ -171,7 +171,7 @@
     48033.0781,
     49938.2031,
     49323.1875,
-    47784.6016
+    47584.3008
    ],
    "base_date": "2026-12-31",
    "end_date": "2027-01-01"
@@ -181,8 +181,8 @@
    "group": "암호화폐",
    "unit": "$",
    "kind": "price",
-   "close": 1566.96,
-   "change_pct": -1.92,
+   "close": 1564.48,
+   "change_pct": -2.07,
    "change_bp": null,
    "spark": [
     2272.7258,
@@ -244,7 +244,7 @@
     1536.2314,
     1594.5569,
     1597.6094,
-    1566.96
+    1564.48
    ],
    "base_date": "2026-12-31",
    "end_date": "2027-01-01"
