@@ -1,0 +1,335 @@
+{
+ "label": "2027-W01",
+ "start": "2027-01-04",
+ "end": "2027-01-08",
+ "total": 46,
+ "headline": "실적 발표 46건 · 수요일 17건으로 최다 · 비농업 고용",
+ "days": [
+  {
+   "date": "2027-01-04",
+   "dow": "월",
+   "total": 5,
+   "bmo": {
+    "total": 1,
+    "shown": [],
+    "more": [],
+    "small": 1
+   },
+   "amc": {
+    "total": 3,
+    "shown": [],
+    "more": [],
+    "small": 3
+   },
+   "tns": {
+    "total": 1,
+    "shown": [],
+    "more": [],
+    "small": 1
+   },
+   "events": [],
+   "checks": []
+  },
+  {
+   "date": "2027-01-05",
+   "dow": "화",
+   "total": 6,
+   "bmo": {
+    "total": 2,
+    "shown": [
+     {
+      "ticker": "RPM",
+      "company": "RPM International Inc.",
+      "date": "2027-01-05",
+      "slot": "bmo",
+      "mcap_b": 12.5,
+      "eps_est": 1.25,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [],
+    "small": 1
+   },
+   "amc": {
+    "total": 4,
+    "shown": [],
+    "more": [],
+    "small": 4
+   },
+   "tns": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "events": [
+    {
+     "date": "2027-01-05",
+     "time": "10:00",
+     "title": "ISM 제조업 (Dec)",
+     "importance": 2,
+     "key": "ISM 제조업",
+     "country": "US",
+     "tz": "ET"
+    }
+   ],
+   "checks": []
+  },
+  {
+   "date": "2027-01-06",
+   "dow": "수",
+   "total": 17,
+   "bmo": {
+    "total": 5,
+    "shown": [],
+    "more": [],
+    "small": 5
+   },
+   "amc": {
+    "total": 12,
+    "shown": [
+     {
+      "ticker": "STZ",
+      "company": "Constellation Brands, Inc.",
+      "date": "2027-01-06",
+      "slot": "amc",
+      "mcap_b": 21.5,
+      "eps_est": 2.72,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "JEF",
+      "company": "Jefferies Financial Group Inc.",
+      "date": "2027-01-06",
+      "slot": "amc",
+      "mcap_b": 9.2,
+      "eps_est": 0.87,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [],
+    "small": 10
+   },
+   "tns": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "events": [
+    {
+     "date": "2027-01-06",
+     "time": "08:15",
+     "title": "ADP 민간고용 (Dec)",
+     "importance": 2,
+     "key": "ADP",
+     "country": "US",
+     "tz": "ET"
+    }
+   ],
+   "checks": []
+  },
+  {
+   "date": "2027-01-07",
+   "dow": "목",
+   "total": 15,
+   "bmo": {
+    "total": 11,
+    "shown": [
+     {
+      "ticker": "SNX",
+      "company": "TD SYNNEX Corporation",
+      "date": "2027-01-07",
+      "slot": "bmo",
+      "mcap_b": 19.4,
+      "eps_est": 6.01,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     },
+     {
+      "ticker": "AYI",
+      "company": "Acuity Inc.",
+      "date": "2027-01-07",
+      "slot": "bmo",
+      "mcap_b": 9.1,
+      "eps_est": 5.12,
+      "eps_act": null,
+      "surprise": null,
+      "watch": false
+     }
+    ],
+    "more": [],
+    "small": 9
+   },
+   "amc": {
+    "total": 4,
+    "shown": [],
+    "more": [],
+    "small": 4
+   },
+   "tns": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "events": [
+    {
+     "date": "2027-01-07",
+     "time": "10:00",
+     "title": "ISM 서비스업 (Dec)",
+     "importance": 2,
+     "key": "ISM 서비스업",
+     "country": "US",
+     "tz": "ET"
+    },
+    {
+     "date": "2027-01-07",
+     "time": "10:00",
+     "title": "내구재 주문 (Nov)",
+     "importance": 1,
+     "key": "내구재",
+     "country": "US",
+     "tz": "ET"
+    }
+   ],
+   "checks": []
+  },
+  {
+   "date": "2027-01-08",
+   "dow": "금",
+   "total": 3,
+   "bmo": {
+    "total": 2,
+    "shown": [],
+    "more": [],
+    "small": 2
+   },
+   "amc": {
+    "total": 1,
+    "shown": [],
+    "more": [],
+    "small": 1
+   },
+   "tns": {
+    "total": 0,
+    "shown": [],
+    "more": [],
+    "small": 0
+   },
+   "events": [
+    {
+     "date": "2027-01-08",
+     "time": "08:30",
+     "title": "비농업 고용 (Dec)",
+     "importance": 3,
+     "key": "고용",
+     "country": "US",
+     "tz": "ET"
+    },
+    {
+     "date": "2027-01-08",
+     "time": "08:30",
+     "title": "실업률 (Dec)",
+     "importance": 2,
+     "key": "고용",
+     "country": "US",
+     "tz": "ET"
+    },
+    {
+     "date": "2027-01-08",
+     "time": "10:00",
+     "title": "미시간대 소비심리 (Jan)",
+     "importance": 1,
+     "key": "소비심리",
+     "country": "US",
+     "tz": "ET"
+    }
+   ],
+   "checks": []
+  }
+ ],
+ "later": {
+  "start": "2027-01-11",
+  "end": "2027-01-22",
+  "days": [
+   {
+    "date": "2027-01-13",
+    "dow": "수",
+    "events": [
+     "08:30 소비자물가(CPI) (Dec)"
+    ],
+    "earnings": []
+   },
+   {
+    "date": "2027-01-14",
+    "dow": "목",
+    "events": [
+     "08:30 생산자물가(PPI) (Dec)"
+    ],
+    "earnings": [
+     "TSM(장전)",
+     "JPM(장전)",
+     "MS(장전)",
+     "WFC(장전)",
+     "C(장전)",
+     "BLK(장전)"
+    ]
+   },
+   {
+    "date": "2027-01-15",
+    "dow": "금",
+    "events": [
+     "08:30 소매판매 (Dec)"
+    ],
+    "earnings": [
+     "BAC(장전)",
+     "UNH(장전)"
+    ]
+   },
+   {
+    "date": "2027-01-19",
+    "dow": "화",
+    "events": [],
+    "earnings": [
+     "GS(장전)"
+    ]
+   },
+   {
+    "date": "2027-01-21",
+    "dow": "목",
+    "events": [],
+    "earnings": [
+     "GE(장전)",
+     "NFLX(장후)",
+     "SCHW(장전)",
+     "ISRG(장후)",
+     "PLD(장전)"
+    ]
+   },
+   {
+    "date": "2027-01-22",
+    "dow": "금",
+    "events": [],
+    "earnings": [
+     "PG(장전)"
+    ]
+   }
+  ],
+  "min_mcap_b": 100
+ },
+ "filters": {
+  "min_mcap_b": 8,
+  "per_slot": 6,
+  "watchlist": 33,
+  "logo_url": "https://financialmodelingprep.com/image-stock/{ticker}.png"
+ },
+ "generated_at": "2027-01-02T06:29+09:00"
+}
